@@ -1,0 +1,1740 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1877.24 
+tiers? <exists> 
+size = 7 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "word-She-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 63 
+        intervals [1]:
+            xmin = 0 
+            xmax = 59.38 
+            text = "" 
+        intervals [2]:
+            xmin = 59.38 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [3]:
+            xmin = 115.1906451914625 
+            xmax = 115.67033447667623 
+            text = "tɕju55" 
+        intervals [4]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [5]:
+            xmin = 121.82433627453673 
+            xmax = 122.35500760762851 
+            text = "tɕju55" 
+        intervals [6]:
+            xmin = 122.35500760762851 
+            xmax = 123.47059667675032 
+            text = "" 
+        intervals [7]:
+            xmin = 123.47059667675032 
+            xmax = 124.28900979934075 
+            text = "la53 tɕju55" 
+        intervals [8]:
+            xmin = 124.28900979934075 
+            xmax = 137.0172333258438 
+            text = "" 
+        intervals [9]:
+            xmin = 137.0172333258438 
+            xmax = 137.40234176863146 
+            text = "xuaʔ5" 
+        intervals [10]:
+            xmin = 137.40234176863146 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [11]:
+            xmin = 141.7348186245528 
+            xmax = 142.0454621720657 
+            text = "xuaʔ5" 
+        intervals [12]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [13]:
+            xmin = 148.09211336756064 
+            xmax = 148.79485552131484 
+            text = "xɔŋ44 xuaʔ5" 
+        intervals [14]:
+            xmin = 148.79485552131484 
+            xmax = 156.76379869928314 
+            text = "" 
+        intervals [15]:
+            xmin = 156.76379869928314 
+            xmax = 157.43403402934842 
+            text = "xɔŋ44 xuaʔ5" 
+        intervals [16]:
+            xmin = 157.43403402934842 
+            xmax = 165.1891644765617 
+            text = "" 
+        intervals [17]:
+            xmin = 165.1891644765617 
+            xmax = 165.8750379473606 
+            text = "xɔŋ44 xuaʔ5" 
+        intervals [18]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [19]:
+            xmin = 185.69049776979 
+            xmax = 186.20551387128396 
+            text = "tʰa21" 
+        intervals [20]:
+            xmin = 186.20551387128396 
+            xmax = 191.47938224943087 
+            text = "" 
+        intervals [21]:
+            xmin = 191.47938224943087 
+            xmax = 191.95191046254914 
+            text = "tʰa21" 
+        intervals [22]:
+            xmin = 191.95191046254914 
+            xmax = 202.10434356250786 
+            text = "" 
+        intervals [23]:
+            xmin = 202.10434356250786 
+            xmax = 202.58917719784273 
+            text = "tʰa21" 
+        intervals [24]:
+            xmin = 202.58917719784273 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [25]:
+            xmin = 206.17822843114183 
+            xmax = 206.1795786094128 
+            text = "" 
+        intervals [26]:
+            xmin = 206.1795786094128 
+            xmax = 207.08255829946017 
+            text = "liuŋ22 tʰa21" 
+        intervals [27]:
+            xmin = 207.08255829946017 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [28]:
+            xmin = 215.39398159031177 
+            xmax = 216.37920154739416 
+            text = "ljuŋ22 tʰa21" 
+        intervals [29]:
+            xmin = 216.37920154739416 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [30]:
+            xmin = 233.14241644771815 
+            xmax = 233.73179489930172 
+            text = "ɕiu55" 
+        intervals [31]:
+            xmin = 233.73179489930172 
+            xmax = 237.12167193455448 
+            text = "" 
+        intervals [32]:
+            xmin = 237.12167193455448 
+            xmax = 237.64936945727723 
+            text = "ɕiu55" 
+        intervals [33]:
+            xmin = 237.64936945727723 
+            xmax = 242.42492577187636 
+            text = "" 
+        intervals [34]:
+            xmin = 242.42492577187636 
+            xmax = 243.0563648402309 
+            text = "ɕiu55 lʌ0" 
+        intervals [35]:
+            xmin = 243.0563648402309 
+            xmax = 245.19922514080773 
+            text = "" 
+        intervals [36]:
+            xmin = 245.19922514080773 
+            xmax = 245.7795796160991 
+            text = "ɕiu55 lə0" 
+        intervals [37]:
+            xmin = 245.7795796160991 
+            xmax = 259.8560709184881 
+            text = "" 
+        intervals [38]:
+            xmin = 259.8560709184881 
+            xmax = 260.2962461256951 
+            text = "tɕju55" 
+        intervals [39]:
+            xmin = 260.2962461256951 
+            xmax = 265.23387585594264 
+            text = "" 
+        intervals [40]:
+            xmin = 265.23387585594264 
+            xmax = 265.6734187011747 
+            text = "tɕju55" 
+        intervals [41]:
+            xmin = 265.6734187011747 
+            xmax = 273.1187123925158 
+            text = "" 
+        intervals [42]:
+            xmin = 273.1187123925158 
+            xmax = 273.86835187760664 
+            text = "tɕju55 tsue21" 
+        intervals [43]:
+            xmin = 273.86835187760664 
+            xmax = 281.3078086297236 
+            text = "" 
+        intervals [44]:
+            xmin = 281.3078086297236 
+            xmax = 282.01253332372374 
+            text = "tɕju55 tsue212" 
+        intervals [45]:
+            xmin = 282.01253332372374 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [46]:
+            xmin = 289.6491881754086 
+            xmax = 290.1537788497468 
+            text = "ɕiu53" 
+        intervals [47]:
+            xmin = 290.1537788497468 
+            xmax = 292.8363369031926 
+            text = "" 
+        intervals [48]:
+            xmin = 292.8363369031926 
+            xmax = 293.3522734013976 
+            text = "ɕiu53" 
+        intervals [49]:
+            xmin = 293.3522734013976 
+            xmax = 296.0822603225962 
+            text = "" 
+        intervals [50]:
+            xmin = 296.0822603225962 
+            xmax = 296.5975498779172 
+            text = "ɕiu53" 
+        intervals [51]:
+            xmin = 296.5975498779172 
+            xmax = 308.004 
+            text = "" 
+        intervals [52]:
+            xmin = 308.004 
+            xmax = 309.199 
+            text = "ni53 ɕiu53 ni53" 
+        intervals [53]:
+            xmin = 309.199 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [54]:
+            xmin = 327.05226683607304 
+            xmax = 327.2050591619294 
+            text = "tieʔ5" 
+        intervals [55]:
+            xmin = 327.2050591619294 
+            xmax = 585.492 
+            text = "" 
+        intervals [56]:
+            xmin = 585.492 
+            xmax = 586.031 
+            text = "" 
+        intervals [57]:
+            xmin = 586.031 
+            xmax = 646.96 
+            text = "" 
+        intervals [58]:
+            xmin = 646.96 
+            xmax = 647.719 
+            text = "" 
+        intervals [59]:
+            xmin = 647.719 
+            xmax = 786.527 
+            text = "" 
+        intervals [60]:
+            xmin = 786.527 
+            xmax = 786.981 
+            text = "ŋɔ22" 
+        intervals [61]:
+            xmin = 786.981 
+            xmax = 787.25 
+            text = "" 
+        intervals [62]:
+            xmin = 787.25 
+            xmax = 787.868 
+            text = "ŋɔo22" 
+        intervals [63]:
+            xmin = 787.868 
+            xmax = 1877.24 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "def-word-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 53 
+        intervals [1]:
+            xmin = 0 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [2]:
+            xmin = 115.1906451914625 
+            xmax = 115.67033447667623 
+            text = "candle" 
+        intervals [3]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [4]:
+            xmin = 121.82433627453673 
+            xmax = 122.35500760762851 
+            text = "candle" 
+        intervals [5]:
+            xmin = 122.35500760762851 
+            xmax = 123.47059667675032 
+            text = "" 
+        intervals [6]:
+            xmin = 123.47059667675032 
+            xmax = 124.28900979934075 
+            text = "wax candle" 
+        intervals [7]:
+            xmin = 124.28900979934075 
+            xmax = 137.0172333258438 
+            text = "" 
+        intervals [8]:
+            xmin = 137.0172333258438 
+            xmax = 137.40234176863146 
+            text = "law" 
+        intervals [9]:
+            xmin = 137.40234176863146 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [10]:
+            xmin = 141.7348186245528 
+            xmax = 142.0454621720657 
+            text = "method" 
+        intervals [11]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [12]:
+            xmin = 148.09211336756064 
+            xmax = 148.79485552131484 
+            text = "method" 
+        intervals [13]:
+            xmin = 148.79485552131484 
+            xmax = 156.76379869928314 
+            text = "" 
+        intervals [14]:
+            xmin = 156.76379869928314 
+            xmax = 157.43403402934842 
+            text = "method" 
+        intervals [15]:
+            xmin = 157.43403402934842 
+            xmax = 165.1891644765617 
+            text = "" 
+        intervals [16]:
+            xmin = 165.1891644765617 
+            xmax = 165.8750379473606 
+            text = "method" 
+        intervals [17]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [18]:
+            xmin = 185.69049776979 
+            xmax = 186.20551387128396 
+            text = "pagoda" 
+        intervals [19]:
+            xmin = 186.20551387128396 
+            xmax = 191.47938224943087 
+            text = "" 
+        intervals [20]:
+            xmin = 191.47938224943087 
+            xmax = 191.95191046254914 
+            text = "pagoda" 
+        intervals [21]:
+            xmin = 191.95191046254914 
+            xmax = 202.10434356250786 
+            text = "" 
+        intervals [22]:
+            xmin = 202.10434356250786 
+            xmax = 202.58917719784273 
+            text = "pagoda" 
+        intervals [23]:
+            xmin = 202.58917719784273 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [24]:
+            xmin = 206.17822843114183 
+            xmax = 207.08255829946017 
+            text = "Longta" 
+        intervals [25]:
+            xmin = 207.08255829946017 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [26]:
+            xmin = 215.39398159031177 
+            xmax = 216.37920154739416 
+            text = "Longta" 
+        intervals [27]:
+            xmin = 216.37920154739416 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [28]:
+            xmin = 233.14241644771815 
+            xmax = 233.73179489930172 
+            text = "wet" 
+        intervals [29]:
+            xmin = 233.73179489930172 
+            xmax = 237.12167193455448 
+            text = "" 
+        intervals [30]:
+            xmin = 237.12167193455448 
+            xmax = 237.64936945727723 
+            text = "wet" 
+        intervals [31]:
+            xmin = 237.64936945727723 
+            xmax = 242.42492577187636 
+            text = "" 
+        intervals [32]:
+            xmin = 242.42492577187636 
+            xmax = 243.0563648402309 
+            text = "got wet" 
+        intervals [33]:
+            xmin = 243.0563648402309 
+            xmax = 245.19922514080773 
+            text = "" 
+        intervals [34]:
+            xmin = 245.19922514080773 
+            xmax = 245.7795796160991 
+            text = "got wet" 
+        intervals [35]:
+            xmin = 245.7795796160991 
+            xmax = 259.8560709184881 
+            text = "" 
+        intervals [36]:
+            xmin = 259.8560709184881 
+            xmax = 260.2962461256951 
+            text = "bamboo" 
+        intervals [37]:
+            xmin = 260.2962461256951 
+            xmax = 265.23387585594264 
+            text = "" 
+        intervals [38]:
+            xmin = 265.23387585594264 
+            xmax = 265.6734187011747 
+            text = "bamboo" 
+        intervals [39]:
+            xmin = 265.6734187011747 
+            xmax = 273.1187123925158 
+            text = "" 
+        intervals [40]:
+            xmin = 273.1187123925158 
+            xmax = 273.86835187760664 
+            text = "bamboo" 
+        intervals [41]:
+            xmin = 273.86835187760664 
+            xmax = 281.3078086297236 
+            text = "" 
+        intervals [42]:
+            xmin = 281.3078086297236 
+            xmax = 282.01253332372374 
+            text = "bamboo" 
+        intervals [43]:
+            xmin = 282.01253332372374 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [44]:
+            xmin = 289.6491881754086 
+            xmax = 290.1537788497468 
+            text = "ten" 
+        intervals [45]:
+            xmin = 290.1537788497468 
+            xmax = 292.8363369031926 
+            text = "" 
+        intervals [46]:
+            xmin = 292.8363369031926 
+            xmax = 293.3522734013976 
+            text = "ten" 
+        intervals [47]:
+            xmin = 293.3522734013976 
+            xmax = 296.0822603225962 
+            text = "" 
+        intervals [48]:
+            xmin = 296.0822603225962 
+            xmax = 296.5975498779172 
+            text = "ten" 
+        intervals [49]:
+            xmin = 296.5975498779172 
+            xmax = 308.004 
+            text = "" 
+        intervals [50]:
+            xmin = 308.004 
+            xmax = 309.199 
+            text = "twenty-two" 
+        intervals [51]:
+            xmin = 309.199 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [52]:
+            xmin = 327.05226683607304 
+            xmax = 327.2050591619294 
+            text = "fall" 
+        intervals [53]:
+            xmin = 327.2050591619294 
+            xmax = 1877.24 
+            text = "" 
+    item [3]:
+        class = "TextTier" 
+        name = "rhyme-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        points: size = 30 
+        points [1]:
+            number = 137.24293685440236 
+            mark = "s" 
+        points [2]:
+            number = 137.40234176863146 
+            mark = "e" 
+        points [3]:
+            number = 141.85575734448705 
+            mark = "s" 
+        points [4]:
+            number = 142.0454621720657 
+            mark = "e" 
+        points [5]:
+            number = 148.66250938220105 
+            mark = "s" 
+        points [6]:
+            number = 148.79485552131484 
+            mark = "e" 
+        points [7]:
+            number = 157.26688304595862 
+            mark = "s" 
+        points [8]:
+            number = 157.43403402934842 
+            mark = "e" 
+        points [9]:
+            number = 165.73498150221573 
+            mark = "s" 
+        points [10]:
+            number = 165.8750379473606 
+            mark = "e" 
+        points [11]:
+            number = 233.39152098817308 
+            mark = "s" 
+        points [12]:
+            number = 233.73179489930172 
+            mark = "e" 
+        points [13]:
+            number = 237.34831404107638 
+            mark = "s" 
+        points [14]:
+            number = 237.64936945727723 
+            mark = "e" 
+        points [15]:
+            number = 242.69166975892318 
+            mark = "s" 
+        points [16]:
+            number = 242.888840189443 
+            mark = "e" 
+        points [17]:
+            number = 245.43385762238123 
+            mark = "s" 
+        points [18]:
+            number = 245.6126873272862 
+            mark = "e" 
+        points [19]:
+            number = 259.94926199521996 
+            mark = "s" 
+        points [20]:
+            number = 260.2962461256951 
+            mark = "e" 
+        points [21]:
+            number = 265.34545427328055 
+            mark = "s" 
+        points [22]:
+            number = 265.6498355461557 
+            mark = "e" 
+        points [23]:
+            number = 273.1945768316754 
+            mark = "s" 
+        points [24]:
+            number = 273.4315754808277 
+            mark = "e" 
+        points [25]:
+            number = 289.89642782935226 
+            mark = "s" 
+        points [26]:
+            number = 290.1537788497468 
+            mark = "e" 
+        points [27]:
+            number = 293.0684618556843 
+            mark = "s" 
+        points [28]:
+            number = 293.3522734013976 
+            mark = "e" 
+        points [29]:
+            number = 296.338760012356 
+            mark = "s" 
+        points [30]:
+            number = 296.5975498779172 
+            mark = "e" 
+    item [4]:
+        class = "IntervalTier" 
+        name = "character-She-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 66 
+        intervals [1]:
+            xmin = 0 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [2]:
+            xmin = 115.1906451914625 
+            xmax = 115.67033447667623 
+            text = "tɕju55" 
+        intervals [3]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [4]:
+            xmin = 121.82433627453673 
+            xmax = 122.35500760762851 
+            text = "tɕju55" 
+        intervals [5]:
+            xmin = 122.35500760762851 
+            xmax = 123.47059667675032 
+            text = "" 
+        intervals [6]:
+            xmin = 123.47059667675032 
+            xmax = 123.80104351989672 
+            text = "la53" 
+        intervals [7]:
+            xmin = 123.80104351989672 
+            xmax = 123.87331714360975 
+            text = "" 
+        intervals [8]:
+            xmin = 123.87331714360975 
+            xmax = 124.25815874679965 
+            text = "tɕju55" 
+        intervals [9]:
+            xmin = 124.25815874679965 
+            xmax = 137.0172333258438 
+            text = "" 
+        intervals [10]:
+            xmin = 137.0172333258438 
+            xmax = 137.40234176863146 
+            text = "xuaʔ5" 
+        intervals [11]:
+            xmin = 137.40234176863146 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [12]:
+            xmin = 141.7348186245528 
+            xmax = 142.0454621720657 
+            text = "xuaʔ5" 
+        intervals [13]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [14]:
+            xmin = 148.09211336756064 
+            xmax = 148.55248512655913 
+            text = "xɔŋ44" 
+        intervals [15]:
+            xmin = 148.55248512655913 
+            xmax = 148.79485552131484 
+            text = "xuaʔ5" 
+        intervals [16]:
+            xmin = 148.79485552131484 
+            xmax = 156.76379869928314 
+            text = "" 
+        intervals [17]:
+            xmin = 156.76379869928314 
+            xmax = 157.2109469790796 
+            text = "xɔŋ44" 
+        intervals [18]:
+            xmin = 157.2109469790796 
+            xmax = 157.43403402934842 
+            text = "z0104" 
+        intervals [19]:
+            xmin = 157.43403402934842 
+            xmax = 165.1891644765617 
+            text = "" 
+        intervals [20]:
+            xmin = 165.1891644765617 
+            xmax = 165.6422261953678 
+            text = "xɔŋ44" 
+        intervals [21]:
+            xmin = 165.6422261953678 
+            xmax = 165.8750379473606 
+            text = "xuaʔ5" 
+        intervals [22]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [23]:
+            xmin = 185.69049776979 
+            xmax = 186.20551387128396 
+            text = "tʰa21" 
+        intervals [24]:
+            xmin = 186.20551387128396 
+            xmax = 191.47938224943087 
+            text = "" 
+        intervals [25]:
+            xmin = 191.47938224943087 
+            xmax = 191.95191046254914 
+            text = "tʰa21" 
+        intervals [26]:
+            xmin = 191.95191046254914 
+            xmax = 202.10434356250786 
+            text = "" 
+        intervals [27]:
+            xmin = 202.10434356250786 
+            xmax = 202.58917719784273 
+            text = "tʰa21" 
+        intervals [28]:
+            xmin = 202.58917719784273 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [29]:
+            xmin = 206.17822843114183 
+            xmax = 206.70724292185324 
+            text = "liuŋ22" 
+        intervals [30]:
+            xmin = 206.70724292185324 
+            xmax = 207.08255829946017 
+            text = "tʰa21" 
+        intervals [31]:
+            xmin = 207.08255829946017 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [32]:
+            xmin = 215.39398159031177 
+            xmax = 215.95298957623015 
+            text = "ljuŋ22" 
+        intervals [33]:
+            xmin = 215.95298957623015 
+            xmax = 216.37920154739416 
+            text = "tʰa21" 
+        intervals [34]:
+            xmin = 216.37920154739416 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [35]:
+            xmin = 233.14241644771815 
+            xmax = 233.73179489930172 
+            text = "ɕiu55" 
+        intervals [36]:
+            xmin = 233.73179489930172 
+            xmax = 237.12167193455448 
+            text = "" 
+        intervals [37]:
+            xmin = 237.12167193455448 
+            xmax = 237.64936945727723 
+            text = "ɕiu55" 
+        intervals [38]:
+            xmin = 237.64936945727723 
+            xmax = 242.42492577187636 
+            text = "" 
+        intervals [39]:
+            xmin = 242.42492577187636 
+            xmax = 242.888840189443 
+            text = "ɕiu55" 
+        intervals [40]:
+            xmin = 242.888840189443 
+            xmax = 243.0563648402309 
+            text = "lʌ0" 
+        intervals [41]:
+            xmin = 243.0563648402309 
+            xmax = 245.19922514080773 
+            text = "" 
+        intervals [42]:
+            xmin = 245.19922514080773 
+            xmax = 245.6126873272862 
+            text = "ɕiu55" 
+        intervals [43]:
+            xmin = 245.6126873272862 
+            xmax = 245.7795796160991 
+            text = "lə0" 
+        intervals [44]:
+            xmin = 245.7795796160991 
+            xmax = 259.8560709184881 
+            text = "" 
+        intervals [45]:
+            xmin = 259.8560709184881 
+            xmax = 260.2962461256951 
+            text = "tɕju55" 
+        intervals [46]:
+            xmin = 260.2962461256951 
+            xmax = 265.23387585594264 
+            text = "" 
+        intervals [47]:
+            xmin = 265.23387585594264 
+            xmax = 265.6734187011747 
+            text = "tɕju55" 
+        intervals [48]:
+            xmin = 265.6734187011747 
+            xmax = 273.1187123925158 
+            text = "" 
+        intervals [49]:
+            xmin = 273.1187123925158 
+            xmax = 273.4315754808277 
+            text = "tɕju55" 
+        intervals [50]:
+            xmin = 273.4315754808277 
+            xmax = 273.86835187760664 
+            text = "tsue21" 
+        intervals [51]:
+            xmin = 273.86835187760664 
+            xmax = 281.3078086297236 
+            text = "" 
+        intervals [52]:
+            xmin = 281.3078086297236 
+            xmax = 281.54875563307064 
+            text = "tɕju55" 
+        intervals [53]:
+            xmin = 281.54875563307064 
+            xmax = 282.01253332372374 
+            text = "tsue212" 
+        intervals [54]:
+            xmin = 282.01253332372374 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [55]:
+            xmin = 289.6491881754086 
+            xmax = 290.1537788497468 
+            text = "ɕiu53" 
+        intervals [56]:
+            xmin = 290.1537788497468 
+            xmax = 292.8363369031926 
+            text = "" 
+        intervals [57]:
+            xmin = 292.8363369031926 
+            xmax = 293.3522734013976 
+            text = "ɕiu53" 
+        intervals [58]:
+            xmin = 293.3522734013976 
+            xmax = 296.0822603225962 
+            text = "" 
+        intervals [59]:
+            xmin = 296.0822603225962 
+            xmax = 296.5975498779172 
+            text = "ɕiu53" 
+        intervals [60]:
+            xmin = 296.5975498779172 
+            xmax = 308.004 
+            text = "" 
+        intervals [61]:
+            xmin = 308.004 
+            xmax = 308.4513229644162 
+            text = "ni53" 
+        intervals [62]:
+            xmin = 308.4513229644162 
+            xmax = 308.82112827726525 
+            text = "ɕiu53" 
+        intervals [63]:
+            xmin = 308.82112827726525 
+            xmax = 309.199 
+            text = "ni53" 
+        intervals [64]:
+            xmin = 309.199 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [65]:
+            xmin = 327.05226683607304 
+            xmax = 327.2050591619294 
+            text = "tieʔ5" 
+        intervals [66]:
+            xmin = 327.2050591619294 
+            xmax = 1877.24 
+            text = "" 
+    item [5]:
+        class = "IntervalTier" 
+        name = "def-syl-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 66 
+        intervals [1]:
+            xmin = 0 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [2]:
+            xmin = 115.1906451914625 
+            xmax = 115.67033447667623 
+            text = "candle" 
+        intervals [3]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [4]:
+            xmin = 121.82433627453673 
+            xmax = 122.35500760762851 
+            text = "candle" 
+        intervals [5]:
+            xmin = 122.35500760762851 
+            xmax = 123.47059667675032 
+            text = "" 
+        intervals [6]:
+            xmin = 123.47059667675032 
+            xmax = 123.80104351989672 
+            text = "wax" 
+        intervals [7]:
+            xmin = 123.80104351989672 
+            xmax = 123.87331714360975 
+            text = "" 
+        intervals [8]:
+            xmin = 123.87331714360975 
+            xmax = 124.25815874679965 
+            text = "candle" 
+        intervals [9]:
+            xmin = 124.25815874679965 
+            xmax = 137.0172333258438 
+            text = "" 
+        intervals [10]:
+            xmin = 137.0172333258438 
+            xmax = 137.40234176863146 
+            text = "z0104" 
+        intervals [11]:
+            xmin = 137.40234176863146 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [12]:
+            xmin = 141.7348186245528 
+            xmax = 142.0454621720657 
+            text = "z0104" 
+        intervals [13]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [14]:
+            xmin = 148.09211336756064 
+            xmax = 148.55248512655913 
+            text = "square" 
+        intervals [15]:
+            xmin = 148.55248512655913 
+            xmax = 148.79485552131484 
+            text = "z0104" 
+        intervals [16]:
+            xmin = 148.79485552131484 
+            xmax = 156.76379869928314 
+            text = "" 
+        intervals [17]:
+            xmin = 156.76379869928314 
+            xmax = 157.2109469790796 
+            text = "square" 
+        intervals [18]:
+            xmin = 157.2109469790796 
+            xmax = 157.43403402934842 
+            text = "method" 
+        intervals [19]:
+            xmin = 157.43403402934842 
+            xmax = 165.1891644765617 
+            text = "" 
+        intervals [20]:
+            xmin = 165.1891644765617 
+            xmax = 165.6422261953678 
+            text = "square" 
+        intervals [21]:
+            xmin = 165.6422261953678 
+            xmax = 165.8750379473606 
+            text = "z0104" 
+        intervals [22]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [23]:
+            xmin = 185.69049776979 
+            xmax = 186.20551387128396 
+            text = "pagoda" 
+        intervals [24]:
+            xmin = 186.20551387128396 
+            xmax = 191.47938224943087 
+            text = "" 
+        intervals [25]:
+            xmin = 191.47938224943087 
+            xmax = 191.95191046254914 
+            text = "pagoda" 
+        intervals [26]:
+            xmin = 191.95191046254914 
+            xmax = 202.10434356250786 
+            text = "" 
+        intervals [27]:
+            xmin = 202.10434356250786 
+            xmax = 202.58917719784273 
+            text = "pagoda" 
+        intervals [28]:
+            xmin = 202.58917719784273 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [29]:
+            xmin = 206.17822843114183 
+            xmax = 206.70724292185324 
+            text = "dragon" 
+        intervals [30]:
+            xmin = 206.70724292185324 
+            xmax = 207.08255829946017 
+            text = "pagoda" 
+        intervals [31]:
+            xmin = 207.08255829946017 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [32]:
+            xmin = 215.39398159031177 
+            xmax = 215.95298957623015 
+            text = "dragon" 
+        intervals [33]:
+            xmin = 215.95298957623015 
+            xmax = 216.37920154739416 
+            text = "pagoda" 
+        intervals [34]:
+            xmin = 216.37920154739416 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [35]:
+            xmin = 233.14241644771815 
+            xmax = 233.73179489930172 
+            text = "z0095" 
+        intervals [36]:
+            xmin = 233.73179489930172 
+            xmax = 237.12167193455448 
+            text = "" 
+        intervals [37]:
+            xmin = 237.12167193455448 
+            xmax = 237.64936945727723 
+            text = "z0095" 
+        intervals [38]:
+            xmin = 237.64936945727723 
+            xmax = 242.42492577187636 
+            text = "" 
+        intervals [39]:
+            xmin = 242.42492577187636 
+            xmax = 242.888840189443 
+            text = "z0095" 
+        intervals [40]:
+            xmin = 242.888840189443 
+            xmax = 243.0563648402309 
+            text = "le" 
+        intervals [41]:
+            xmin = 243.0563648402309 
+            xmax = 245.19922514080773 
+            text = "" 
+        intervals [42]:
+            xmin = 245.19922514080773 
+            xmax = 245.6126873272862 
+            text = "z0095" 
+        intervals [43]:
+            xmin = 245.6126873272862 
+            xmax = 245.7795796160991 
+            text = "le" 
+        intervals [44]:
+            xmin = 245.7795796160991 
+            xmax = 259.8560709184881 
+            text = "" 
+        intervals [45]:
+            xmin = 259.8560709184881 
+            xmax = 260.2962461256951 
+            text = "z0020" 
+        intervals [46]:
+            xmin = 260.2962461256951 
+            xmax = 265.23387585594264 
+            text = "" 
+        intervals [47]:
+            xmin = 265.23387585594264 
+            xmax = 265.6734187011747 
+            text = "z0020" 
+        intervals [48]:
+            xmin = 265.6734187011747 
+            xmax = 273.1187123925158 
+            text = "" 
+        intervals [49]:
+            xmin = 273.1187123925158 
+            xmax = 273.4315754808277 
+            text = "z0020" 
+        intervals [50]:
+            xmin = 273.4315754808277 
+            xmax = 273.86835187760664 
+            text = "little" 
+        intervals [51]:
+            xmin = 273.86835187760664 
+            xmax = 281.3078086297236 
+            text = "" 
+        intervals [52]:
+            xmin = 281.3078086297236 
+            xmax = 281.54875563307064 
+            text = "bamboo" 
+        intervals [53]:
+            xmin = 281.54875563307064 
+            xmax = 282.01253332372374 
+            text = "little" 
+        intervals [54]:
+            xmin = 282.01253332372374 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [55]:
+            xmin = 289.6491881754086 
+            xmax = 290.1537788497468 
+            text = "z0085" 
+        intervals [56]:
+            xmin = 290.1537788497468 
+            xmax = 292.8363369031926 
+            text = "" 
+        intervals [57]:
+            xmin = 292.8363369031926 
+            xmax = 293.3522734013976 
+            text = "z0085" 
+        intervals [58]:
+            xmin = 293.3522734013976 
+            xmax = 296.0822603225962 
+            text = "" 
+        intervals [59]:
+            xmin = 296.0822603225962 
+            xmax = 296.5975498779172 
+            text = "z0085" 
+        intervals [60]:
+            xmin = 296.5975498779172 
+            xmax = 308.004 
+            text = "" 
+        intervals [61]:
+            xmin = 308.004 
+            xmax = 308.4513229644162 
+            text = "two" 
+        intervals [62]:
+            xmin = 308.4513229644162 
+            xmax = 308.82112827726525 
+            text = "ten" 
+        intervals [63]:
+            xmin = 308.82112827726525 
+            xmax = 309.199 
+            text = "two" 
+        intervals [64]:
+            xmin = 309.199 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [65]:
+            xmin = 327.05226683607304 
+            xmax = 327.2050591619294 
+            text = "fall" 
+        intervals [66]:
+            xmin = 327.2050591619294 
+            xmax = 1877.24 
+            text = "" 
+    item [6]:
+        class = "IntervalTier" 
+        name = "phoneme-She-LXG" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 119 
+        intervals [1]:
+            xmin = 0 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [2]:
+            xmin = 115.1906451914625 
+            xmax = 115.29670840072562 
+            text = "tɕ" 
+        intervals [3]:
+            xmin = 115.29670840072562 
+            xmax = 115.67033447667623 
+            text = "ju" 
+        intervals [4]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [5]:
+            xmin = 121.82433627453673 
+            xmax = 121.93005634005381 
+            text = "tɕ" 
+        intervals [6]:
+            xmin = 121.93005634005381 
+            xmax = 122.35500760762851 
+            text = "ju" 
+        intervals [7]:
+            xmin = 122.35500760762851 
+            xmax = 123.47059667675032 
+            text = "" 
+        intervals [8]:
+            xmin = 123.47059667675032 
+            xmax = 123.55271876149811 
+            text = "l" 
+        intervals [9]:
+            xmin = 123.55271876149811 
+            xmax = 123.80104351989672 
+            text = "a" 
+        intervals [10]:
+            xmin = 123.80104351989672 
+            xmax = 123.87331714360975 
+            text = "" 
+        intervals [11]:
+            xmin = 123.87331714360975 
+            xmax = 123.95547433979637 
+            text = "tɕ" 
+        intervals [12]:
+            xmin = 123.95547433979637 
+            xmax = 124.25815874679965 
+            text = "ju" 
+        intervals [13]:
+            xmin = 124.25815874679965 
+            xmax = 137.0172333258438 
+            text = "" 
+        intervals [14]:
+            xmin = 137.0172333258438 
+            xmax = 137.2518396185765 
+            text = "x" 
+        intervals [15]:
+            xmin = 137.2518396185765 
+            xmax = 137.35934115433005 
+            text = "ua" 
+        intervals [16]:
+            xmin = 137.35934115433005 
+            xmax = 137.40234176863146 
+            text = "ʔ" 
+        intervals [17]:
+            xmin = 137.40234176863146 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [18]:
+            xmin = 141.7348186245528 
+            xmax = 141.8646579198023 
+            text = "x" 
+        intervals [19]:
+            xmin = 141.8646579198023 
+            xmax = 142.0187662422013 
+            text = "ua" 
+        intervals [20]:
+            xmin = 142.0187662422013 
+            xmax = 142.0454621720657 
+            text = "ʔ" 
+        intervals [21]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [22]:
+            xmin = 148.09211336756064 
+            xmax = 148.22044411922099 
+            text = "x" 
+        intervals [23]:
+            xmin = 148.22044411922099 
+            xmax = 148.33660543009486 
+            text = "ɔ" 
+        intervals [24]:
+            xmin = 148.33660543009486 
+            xmax = 148.55248512655913 
+            text = "ŋ" 
+        intervals [25]:
+            xmin = 148.55248512655913 
+            xmax = 148.66758560354376 
+            text = "x" 
+        intervals [26]:
+            xmin = 148.66758560354376 
+            xmax = 148.76518232135558 
+            text = "ua" 
+        intervals [27]:
+            xmin = 148.76518232135558 
+            xmax = 148.79485552131484 
+            text = "ʔ" 
+        intervals [28]:
+            xmin = 148.79485552131484 
+            xmax = 156.76379869928314 
+            text = "" 
+        intervals [29]:
+            xmin = 156.76379869928314 
+            xmax = 156.8787518518234 
+            text = "x" 
+        intervals [30]:
+            xmin = 156.8787518518234 
+            xmax = 157.01026605176352 
+            text = "ɔ" 
+        intervals [31]:
+            xmin = 157.01026605176352 
+            xmax = 157.2109469790796 
+            text = "ŋ" 
+        intervals [32]:
+            xmin = 157.2109469790796 
+            xmax = 157.261604300538 
+            text = "x" 
+        intervals [33]:
+            xmin = 157.261604300538 
+            xmax = 157.39117014196052 
+            text = "ua" 
+        intervals [34]:
+            xmin = 157.39117014196052 
+            xmax = 157.43403402934842 
+            text = "ʔ" 
+        intervals [35]:
+            xmin = 157.43403402934842 
+            xmax = 165.1891644765617 
+            text = "" 
+        intervals [36]:
+            xmin = 165.1891644765617 
+            xmax = 165.29300856737865 
+            text = "x" 
+        intervals [37]:
+            xmin = 165.29300856737865 
+            xmax = 165.43705037076987 
+            text = "ɔ" 
+        intervals [38]:
+            xmin = 165.43705037076987 
+            xmax = 165.6422261953678 
+            text = "ŋ" 
+        intervals [39]:
+            xmin = 165.6422261953678 
+            xmax = 165.73685831038645 
+            text = "x" 
+        intervals [40]:
+            xmin = 165.73685831038645 
+            xmax = 165.8432147582393 
+            text = "ua" 
+        intervals [41]:
+            xmin = 165.8432147582393 
+            xmax = 165.8750379473606 
+            text = "ʔ" 
+        intervals [42]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [43]:
+            xmin = 185.69049776979 
+            xmax = 185.8145432620792 
+            text = "tʰ" 
+        intervals [44]:
+            xmin = 185.8145432620792 
+            xmax = 186.20551387128396 
+            text = "a" 
+        intervals [45]:
+            xmin = 186.20551387128396 
+            xmax = 191.47938224943087 
+            text = "" 
+        intervals [46]:
+            xmin = 191.47938224943087 
+            xmax = 191.59566848937794 
+            text = "tʰ" 
+        intervals [47]:
+            xmin = 191.59566848937794 
+            xmax = 191.95191046254914 
+            text = "a" 
+        intervals [48]:
+            xmin = 191.95191046254914 
+            xmax = 202.10434356250786 
+            text = "" 
+        intervals [49]:
+            xmin = 202.10434356250786 
+            xmax = 202.20278694024083 
+            text = "tʰ" 
+        intervals [50]:
+            xmin = 202.20278694024083 
+            xmax = 202.58917719784273 
+            text = "a" 
+        intervals [51]:
+            xmin = 202.58917719784273 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [52]:
+            xmin = 206.17822843114183 
+            xmax = 206.32680028498936 
+            text = "l" 
+        intervals [53]:
+            xmin = 206.32680028498936 
+            xmax = 206.52983975156363 
+            text = "iu" 
+        intervals [54]:
+            xmin = 206.52983975156363 
+            xmax = 206.70724292185324 
+            text = "ŋ" 
+        intervals [55]:
+            xmin = 206.70724292185324 
+            xmax = 206.80466084773482 
+            text = "tʰ" 
+        intervals [56]:
+            xmin = 206.80466084773482 
+            xmax = 207.08255829946017 
+            text = "a" 
+        intervals [57]:
+            xmin = 207.08255829946017 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [58]:
+            xmin = 215.39398159031177 
+            xmax = 215.49389478236506 
+            text = "l" 
+        intervals [59]:
+            xmin = 215.49389478236506 
+            xmax = 215.7506337442235 
+            text = "ju" 
+        intervals [60]:
+            xmin = 215.7506337442235 
+            xmax = 215.95298957623015 
+            text = "ŋ" 
+        intervals [61]:
+            xmin = 215.95298957623015 
+            xmax = 216.0794619712343 
+            text = "tʰ" 
+        intervals [62]:
+            xmin = 216.0794619712343 
+            xmax = 216.37920154739416 
+            text = "a" 
+        intervals [63]:
+            xmin = 216.37920154739416 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [64]:
+            xmin = 233.14241644771815 
+            xmax = 233.39375469649264 
+            text = "ɕ" 
+        intervals [65]:
+            xmin = 233.39375469649264 
+            xmax = 233.73179489930172 
+            text = "iu" 
+        intervals [66]:
+            xmin = 233.73179489930172 
+            xmax = 237.12167193455448 
+            text = "" 
+        intervals [67]:
+            xmin = 237.12167193455448 
+            xmax = 237.35373168852294 
+            text = "ɕ" 
+        intervals [68]:
+            xmin = 237.35373168852294 
+            xmax = 237.64936945727723 
+            text = "iu" 
+        intervals [69]:
+            xmin = 237.64936945727723 
+            xmax = 242.42492577187636 
+            text = "" 
+        intervals [70]:
+            xmin = 242.42492577187636 
+            xmax = 242.70149013619493 
+            text = "ɕ" 
+        intervals [71]:
+            xmin = 242.70149013619493 
+            xmax = 242.888840189443 
+            text = "iu" 
+        intervals [72]:
+            xmin = 242.888840189443 
+            xmax = 242.92254337362516 
+            text = "l" 
+        intervals [73]:
+            xmin = 242.92254337362516 
+            xmax = 243.0563648402309 
+            text = "ʌ" 
+        intervals [74]:
+            xmin = 243.0563648402309 
+            xmax = 245.19922514080773 
+            text = "" 
+        intervals [75]:
+            xmin = 245.19922514080773 
+            xmax = 245.4382579673656 
+            text = "ɕ" 
+        intervals [76]:
+            xmin = 245.4382579673656 
+            xmax = 245.6126873272862 
+            text = "iu" 
+        intervals [77]:
+            xmin = 245.6126873272862 
+            xmax = 245.6762268478469 
+            text = "l" 
+        intervals [78]:
+            xmin = 245.6762268478469 
+            xmax = 245.7795796160991 
+            text = "e" 
+        intervals [79]:
+            xmin = 245.7795796160991 
+            xmax = 259.8560709184881 
+            text = "" 
+        intervals [80]:
+            xmin = 259.8560709184881 
+            xmax = 259.9554372028873 
+            text = "tɕ" 
+        intervals [81]:
+            xmin = 259.9554372028873 
+            xmax = 260.0556751213602 
+            text = "j" 
+        intervals [82]:
+            xmin = 260.0556751213602 
+            xmax = 260.2962461256951 
+            text = "u" 
+        intervals [83]:
+            xmin = 260.2962461256951 
+            xmax = 265.23387585594264 
+            text = "" 
+        intervals [84]:
+            xmin = 265.23387585594264 
+            xmax = 265.34366919892136 
+            text = "tɕ" 
+        intervals [85]:
+            xmin = 265.34366919892136 
+            xmax = 265.4441921495401 
+            text = "j" 
+        intervals [86]:
+            xmin = 265.4441921495401 
+            xmax = 265.6734187011747 
+            text = "u" 
+        intervals [87]:
+            xmin = 265.6734187011747 
+            xmax = 273.1187123925158 
+            text = "" 
+        intervals [88]:
+            xmin = 273.1187123925158 
+            xmax = 273.1961967761596 
+            text = "tɕ" 
+        intervals [89]:
+            xmin = 273.1961967761596 
+            xmax = 273.27201587814403 
+            text = "j" 
+        intervals [90]:
+            xmin = 273.27201587814403 
+            xmax = 273.4315754808277 
+            text = "u" 
+        intervals [91]:
+            xmin = 273.4315754808277 
+            xmax = 273.52436900862955 
+            text = "ts" 
+        intervals [92]:
+            xmin = 273.52436900862955 
+            xmax = 273.86835187760664 
+            text = "ue" 
+        intervals [93]:
+            xmin = 273.86835187760664 
+            xmax = 281.3078086297236 
+            text = "" 
+        intervals [94]:
+            xmin = 281.3078086297236 
+            xmax = 281.40201347313746 
+            text = "tɕ" 
+        intervals [95]:
+            xmin = 281.40201347313746 
+            xmax = 281.4436810000321 
+            text = "j" 
+        intervals [96]:
+            xmin = 281.4436810000321 
+            xmax = 281.54875563307064 
+            text = "u" 
+        intervals [97]:
+            xmin = 281.54875563307064 
+            xmax = 281.6855338191812 
+            text = "ts" 
+        intervals [98]:
+            xmin = 281.6855338191812 
+            xmax = 282.01253332372374 
+            text = "ue" 
+        intervals [99]:
+            xmin = 282.01253332372374 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [100]:
+            xmin = 289.6491881754086 
+            xmax = 289.8868879145597 
+            text = "ɕ" 
+        intervals [101]:
+            xmin = 289.8868879145597 
+            xmax = 290.1537788497468 
+            text = "iu" 
+        intervals [102]:
+            xmin = 290.1537788497468 
+            xmax = 292.8363369031926 
+            text = "" 
+        intervals [103]:
+            xmin = 292.8363369031926 
+            xmax = 293.07389991543016 
+            text = "ɕ" 
+        intervals [104]:
+            xmin = 293.07389991543016 
+            xmax = 293.26446305114587 
+            text = "iu" 
+        intervals [105]:
+            xmin = 293.26446305114587 
+            xmax = 296.0822603225962 
+            text = "" 
+        intervals [106]:
+            xmin = 296.0822603225962 
+            xmax = 296.338760012356 
+            text = "ɕ" 
+        intervals [107]:
+            xmin = 296.338760012356 
+            xmax = 296.5975498779172 
+            text = "iu" 
+        intervals [108]:
+            xmin = 296.5975498779172 
+            xmax = 308.004 
+            text = "" 
+        intervals [109]:
+            xmin = 308.004 
+            xmax = 308.1491649648932 
+            text = "n" 
+        intervals [110]:
+            xmin = 308.1491649648932 
+            xmax = 308.4513229644162 
+            text = "i" 
+        intervals [111]:
+            xmin = 308.4513229644162 
+            xmax = 308.5911274119567 
+            text = "ɕ" 
+        intervals [112]:
+            xmin = 308.5911274119567 
+            xmax = 308.82112827726525 
+            text = "iu" 
+        intervals [113]:
+            xmin = 308.82112827726525 
+            xmax = 308.8977952323681 
+            text = "n" 
+        intervals [114]:
+            xmin = 308.8977952323681 
+            xmax = 309.199 
+            text = "i" 
+        intervals [115]:
+            xmin = 309.199 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [116]:
+            xmin = 327.05226683607304 
+            xmax = 327.07479940372207 
+            text = "" 
+        intervals [117]:
+            xmin = 327.07479940372207 
+            xmax = 327.17114442113575 
+            text = "ie" 
+        intervals [118]:
+            xmin = 327.17114442113575 
+            xmax = 327.2050591619294 
+            text = "ʔ" 
+        intervals [119]:
+            xmin = 327.2050591619294 
+            xmax = 1877.24 
+            text = "" 
+    item [7]:
+        class = "IntervalTier" 
+        name = "notes" 
+        xmin = 0 
+        xmax = 1877.24 
+        intervals: size = 33 
+        intervals [1]:
+            xmin = 0 
+            xmax = 54.937 
+            text = "" 
+        intervals [2]:
+            xmin = 54.937 
+            xmax = 59.38 
+            text = """candle"" and ""bamboo"" are homonyms in Mandarin, but written differently." 
+        intervals [3]:
+            xmin = 59.38 
+            xmax = 115.1906451914625 
+            text = "" 
+        intervals [4]:
+            xmin = 115.1906451914625 
+            xmax = 115.67033447667623 
+            text = "sounds like glide" 
+        intervals [5]:
+            xmin = 115.67033447667623 
+            xmax = 121.82433627453673 
+            text = "" 
+        intervals [6]:
+            xmin = 121.82433627453673 
+            xmax = 122.35500760762851 
+            text = "tone contour look like 553. Falls at the end. Could it be the remnant of glottal stop?" 
+        intervals [7]:
+            xmin = 122.35500760762851 
+            xmax = 137.34037029507942 
+            text = "" 
+        intervals [8]:
+            xmin = 137.34037029507942 
+            xmax = 137.40929775035667 
+            text = "both creakiness and F2-3 pinge. glottal and velar closure at the same time?" 
+        intervals [9]:
+            xmin = 137.40929775035667 
+            xmax = 141.7348186245528 
+            text = "" 
+        intervals [10]:
+            xmin = 141.7348186245528 
+            xmax = 142.0454621720657 
+            text = "only glottal closure" 
+        intervals [11]:
+            xmin = 142.0454621720657 
+            xmax = 148.09211336756064 
+            text = "" 
+        intervals [12]:
+            xmin = 148.09211336756064 
+            xmax = 148.79485552131484 
+            text = "not sure xɔŋ44 or xɔŋ22. Could not find in You (2002), Tone1 in Luoyuan Shehua (Yubao)" 
+        intervals [13]:
+            xmin = 148.79485552131484 
+            xmax = 165.6422261953678 
+            text = "" 
+        intervals [14]:
+            xmin = 165.6422261953678 
+            xmax = 165.8750379473606 
+            text = "both velar and glottal closure" 
+        intervals [15]:
+            xmin = 165.8750379473606 
+            xmax = 185.69049776979 
+            text = "" 
+        intervals [16]:
+            xmin = 185.69049776979 
+            xmax = 186.20551387128396 
+            text = "borrowed from Mandarin? or Min" 
+        intervals [17]:
+            xmin = 186.20551387128396 
+            xmax = 206.17822843114183 
+            text = "" 
+        intervals [18]:
+            xmin = 206.17822843114183 
+            xmax = 206.30784554515688 
+            text = "pre-voicing before /l/. Elsewhere?" 
+        intervals [19]:
+            xmin = 206.30784554515688 
+            xmax = 215.39398159031177 
+            text = "" 
+        intervals [20]:
+            xmin = 215.39398159031177 
+            xmax = 215.95298957623015 
+            text = "like a glide here." 
+        intervals [21]:
+            xmin = 215.95298957623015 
+            xmax = 233.14241644771815 
+            text = "" 
+        intervals [22]:
+            xmin = 233.14241644771815 
+            xmax = 233.73179489930172 
+            text = "also slight drop at very end, like `candle'. If not in tone 1 contours, could be effect of loss of glottal coda." 
+        intervals [23]:
+            xmin = 233.73179489930172 
+            xmax = 242.92254337362516 
+            text = "" 
+        intervals [24]:
+            xmin = 242.92254337362516 
+            xmax = 243.0563648402309 
+            text = "glottal at the end. Vowel sounds like ʌ" 
+        intervals [25]:
+            xmin = 243.0563648402309 
+            xmax = 265.4441921495401 
+            text = "" 
+        intervals [26]:
+            xmin = 265.4441921495401 
+            xmax = 265.6734187011747 
+            text = "sounds more like unrounded high back vowel /ɯ/" 
+        intervals [27]:
+            xmin = 265.6734187011747 
+            xmax = 289.6491881754086 
+            text = "" 
+        intervals [28]:
+            xmin = 289.6491881754086 
+            xmax = 290.1537788497468 
+            text = "creakiness at the end. Could be effect of pitch drop." 
+        intervals [29]:
+            xmin = 290.1537788497468 
+            xmax = 327.05226683607304 
+            text = "" 
+        intervals [30]:
+            xmin = 327.05226683607304 
+            xmax = 327.2050591619294 
+            text = "sounds like ie, formants also suggest slight change. Syllable is short, though not sure what closure" 
+        intervals [31]:
+            xmin = 327.2050591619294 
+            xmax = 794.371 
+            text = "" 
+        intervals [32]:
+            xmin = 794.371 
+            xmax = 795.728 
+            text = "In all other Shehua varieties, they share the same tone. Maybe in Longta they have different tones, or consultant did not understand my question correctly?" 
+        intervals [33]:
+            xmin = 795.728 
+            xmax = 1877.24 
+            text = "" 
