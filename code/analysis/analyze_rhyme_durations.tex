@@ -1,0 +1,1035 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Rhyme Durations by Speaker and Syllable},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Rhyme Durations by Speaker and Syllable}
+\author{}
+\date{\vspace{-2.5em}}
+
+\begin{document}
+\maketitle
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{rhyme }\OtherTok{\textless{}{-}} \FunctionTok{read.csv}\NormalTok{(}
+  \StringTok{"../../data/processed/rhyme\_durations.csv"}\NormalTok{,}
+  \AttributeTok{fileEncoding =} \StringTok{"UTF{-}8"}\NormalTok{,}
+  \AttributeTok{stringsAsFactors =} \ConstantTok{FALSE}
+\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Mean rhyme durations}\label{mean-rhyme-durations}
+
+Durations are in seconds. Each speaker's overall mean is calculated
+across all of their recorded tokens with measured durations. The
+\texttt{n\_tokens} column gives the number of durations averaged in each
+row.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{mean\_and\_count }\OtherTok{\textless{}{-}} \ControlFlowTok{function}\NormalTok{(durations) \{}
+  \FunctionTok{c}\NormalTok{(}\AttributeTok{mean\_duration =} \FunctionTok{mean}\NormalTok{(durations), }\AttributeTok{n\_tokens =} \FunctionTok{length}\NormalTok{(durations))}
+\NormalTok{\}}
+
+\NormalTok{syllable\_means }\OtherTok{\textless{}{-}} \FunctionTok{aggregate}\NormalTok{(}
+\NormalTok{  duration }\SpecialCharTok{\textasciitilde{}}\NormalTok{ speaker }\SpecialCharTok{+}\NormalTok{ syllable.id }\SpecialCharTok{+}\NormalTok{ checkedness }\SpecialCharTok{+}\NormalTok{ coda,}
+  \AttributeTok{data =}\NormalTok{ rhyme,}
+  \AttributeTok{FUN =}\NormalTok{ mean\_and\_count}
+\NormalTok{)}
+\NormalTok{syllable\_means }\OtherTok{\textless{}{-}} \FunctionTok{cbind}\NormalTok{(syllable\_means[}\FunctionTok{setdiff}\NormalTok{(}\FunctionTok{names}\NormalTok{(syllable\_means), }\StringTok{"duration"}\NormalTok{)],}
+                        \FunctionTok{as.data.frame}\NormalTok{(syllable\_means}\SpecialCharTok{$}\NormalTok{duration))}
+\NormalTok{syllable\_means }\OtherTok{\textless{}{-}}\NormalTok{ syllable\_means[}\FunctionTok{order}\NormalTok{(syllable\_means}\SpecialCharTok{$}\NormalTok{speaker, syllable\_means}\SpecialCharTok{$}\NormalTok{syllable.id), ]}
+
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(syllable\_means, }\AttributeTok{caption =} \StringTok{"Mean rhyme duration by speaker and syllable"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{longtable}[]{@{}lllrlrr@{}}
+\caption{Mean rhyme duration by speaker and syllable}\tabularnewline
+\toprule\noalign{}
+& speaker & syllable.id & checkedness & coda & mean\_duration &
+n\_tokens \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+& speaker & syllable.id & checkedness & coda & mean\_duration &
+n\_tokens \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+56 & LQD & s0008 & 0 & ŋ & 0.2956601 & 1 \\
+11 & LQD & s0016 & 0 & 0 & 0.1695243 & 2 \\
+15 & LQD & s0018 & 0 & 0 & 0.1920423 & 2 \\
+18 & LQD & s0019 & 0 & 0 & 0.2266742 & 1 \\
+21 & LQD & s0020 & 0 & 0 & 0.2638506 & 2 \\
+28 & LQD & s0024 & 0 & 0 & 0.2361276 & 4 \\
+33 & LQD & s0028 & 0 & 0 & 0.4561068 & 1 \\
+36 & LQD & s0030 & 0 & 0 & 0.1491048 & 1 \\
+60 & LQD & s0031 & 0 & ŋ & 0.2569577 & 5 \\
+52 & LQD & s0032 & 0 & n & 0.1734080 & 1 \\
+53 & LQD & s0033 & 0 & n & 0.2066982 & 3 \\
+38 & LQD & s0035 & 0 & 0 & 0.2072457 & 4 \\
+39 & LQD & s0036 & 0 & 0 & 0.2864540 & 2 \\
+40 & LQD & s0037 & 0 & 0 & 0.1723648 & 2 \\
+41 & LQD & s0038 & 0 & 0 & 0.1991162 & 2 \\
+42 & LQD & s0039 & 0 & 0 & 0.2196319 & 2 \\
+43 & LQD & s0040 & 0 & 0 & 0.2960180 & 2 \\
+44 & LQD & s0041 & 0 & 0 & 0.2931545 & 2 \\
+45 & LQD & s0042 & 0 & 0 & 0.2950070 & 1 \\
+46 & LQD & s0043 & 0 & 0 & 0.2620428 & 3 \\
+47 & LQD & s0044 & 0 & 0 & 0.2066016 & 1 \\
+48 & LQD & s0045 & 0 & 0 & 0.1358413 & 1 \\
+49 & LQD & s0046 & 0 & 0 & 0.2264022 & 1 \\
+50 & LQD & s0047 & 0 & 0 & 0.3006084 & 2 \\
+86 & LQD & z0001 & 1 & t & 0.1032635 & 5 \\
+144 & LQD & z0002 & 1 & ʔ & 0.0932757 & 1 \\
+89 & LQD & z0003 & 1 & t & 0.1539971 & 1 \\
+147 & LQD & z0004 & 1 & ʔ & 0.1725403 & 5 \\
+92 & LQD & z0005 & 1 & t & 0.1067763 & 5 \\
+150 & LQD & z0006 & 1 & ʔ & 0.1524016 & 3 \\
+153 & LQD & z0007 & 1 & ʔ & 0.2046304 & 4 \\
+156 & LQD & z0008 & 1 & ʔ & 0.2142880 & 1 \\
+95 & LQD & z0010 & 1 & t & 0.1295179 & 7 \\
+98 & LQD & z0011 & 1 & t & 0.0732004 & 3 \\
+159 & LQD & z0012 & 1 & ʔ & 0.2111475 & 2 \\
+162 & LQD & z0013 & 1 & ʔ & 0.1586764 & 1 \\
+101 & LQD & z0014 & 1 & t & 0.0856829 & 3 \\
+165 & LQD & z0015 & 1 & ʔ & 0.3010911 & 3 \\
+104 & LQD & z0016 & 1 & t & 0.0939578 & 1 \\
+61 & LQD & z0017 & 1 & p & 0.1396635 & 3 \\
+63 & LQD & z0018 & 1 & p & 0.2594876 & 5 \\
+168 & LQD & z0019 & 1 & ʔ & 0.1687196 & 4 \\
+171 & LQD & z0020 & 1 & ʔ & 0.1444240 & 8 \\
+174 & LQD & z0021 & 1 & ʔ & 0.2378725 & 4 \\
+178 & LQD & z0023 & 1 & ʔ & 0.2685435 & 4 \\
+66 & LQD & z0024 & 1 & p & 0.3514283 & 1 \\
+69 & LQD & z0026 & 1 & p & 0.0853580 & 1 \\
+183 & LQD & z0027 & 1 & ʔ & 0.2871502 & 2 \\
+185 & LQD & z0028 & 1 & ʔ & 0.0941747 & 2 \\
+187 & LQD & z0029 & 1 & ʔ & 0.0872570 & 5 \\
+107 & LQD & z0030 & 1 & t & 0.1228937 & 3 \\
+111 & LQD & z0032 & 1 & t & 0.2935171 & 2 \\
+112 & LQD & z0033 & 1 & t & 0.1511352 & 3 \\
+115 & LQD & z0035 & 1 & t & 0.2300060 & 2 \\
+191 & LQD & z0037 & 1 & ʔ & 0.2795464 & 1 \\
+193 & LQD & z0038 & 1 & ʔ & 0.2200359 & 6 \\
+198 & LQD & z0040 & 1 & ʔ & 0.1845787 & 2 \\
+202 & LQD & z0043 & 1 & ʔ & 0.1616097 & 3 \\
+205 & LQD & z0045 & 1 & ʔ & 0.1760521 & 3 \\
+118 & LQD & z0047 & 1 & t & 0.1124220 & 4 \\
+211 & LQD & z0051 & 1 & ʔ & 0.3204655 & 4 \\
+121 & LQD & z0052 & 1 & t & 0.0771396 & 1 \\
+214 & LQD & z0053 & 1 & ʔ & 0.0736293 & 2 \\
+216 & LQD & z0055 & 1 & ʔ & 0.1758939 & 2 \\
+219 & LQD & z0057 & 1 & ʔ & 0.1898097 & 2 \\
+220 & LQD & z0058 & 1 & ʔ & 0.2191358 & 2 \\
+222 & LQD & z0059 & 1 & ʔ & 0.1282436 & 2 \\
+123 & LQD & z0060 & 1 & t & 0.0665646 & 1 \\
+73 & LQD & z0061 & 1 & p & 0.2234437 & 2 \\
+225 & LQD & z0064 & 1 & ʔ & 0.1989467 & 2 \\
+229 & LQD & z0067 & 1 & ʔ & 0.1698906 & 1 \\
+232 & LQD & z0068 & 1 & ʔ & 0.1553594 & 2 \\
+235 & LQD & z0069 & 1 & ʔ & 0.2039641 & 2 \\
+76 & LQD & z0070 & 1 & p & 0.1832286 & 2 \\
+238 & LQD & z0072 & 1 & ʔ & 0.2679918 & 2 \\
+242 & LQD & z0076 & 1 & ʔ & 0.1601319 & 1 \\
+244 & LQD & z0078 & 1 & ʔ & 0.1841706 & 1 \\
+247 & LQD & z0079 & 1 & ʔ & 0.1826069 & 2 \\
+127 & LQD & z0081 & 1 & t & 0.1450795 & 2 \\
+250 & LQD & z0082 & 1 & ʔ & 0.2844885 & 2 \\
+130 & LQD & z0083 & 1 & t & 0.1063778 & 1 \\
+133 & LQD & z0084 & 1 & t & 0.1045002 & 2 \\
+78 & LQD & z0085 & 1 & p & 0.2362417 & 2 \\
+253 & LQD & z0086 & 1 & ʔ & 0.2489769 & 2 \\
+256 & LQD & z0090 & 1 & ʔ & 0.2254011 & 2 \\
+259 & LQD & z0091 & 1 & ʔ & 0.2035731 & 2 \\
+136 & LQD & z0094 & 1 & t & 0.1462107 & 2 \\
+83 & LQD & z0095 & 1 & p & 0.3835363 & 1 \\
+262 & LQD & z0097 & 1 & ʔ & 0.3783988 & 1 \\
+264 & LQD & z0098 & 1 & ʔ & 0.1894072 & 2 \\
+139 & LQD & z0100 & 1 & t & 0.1413051 & 3 \\
+57 & LQF & s0008 & 0 & ŋ & 0.1918787 & 2 \\
+12 & LQF & s0016 & 0 & 0 & 0.2550504 & 4 \\
+14 & LQF & s0017 & 0 & 0 & 0.1369001 & 4 \\
+16 & LQF & s0018 & 0 & 0 & 0.2772613 & 4 \\
+19 & LQF & s0019 & 0 & 0 & 0.2101037 & 7 \\
+22 & LQF & s0020 & 0 & 0 & 0.2447543 & 4 \\
+24 & LQF & s0021 & 0 & 0 & 0.2324742 & 5 \\
+25 & LQF & s0022 & 0 & 0 & 0.2213416 & 3 \\
+26 & LQF & s0023 & 0 & 0 & 0.4038296 & 3 \\
+29 & LQF & s0024 & 0 & 0 & 0.2372389 & 2 \\
+31 & LQF & s0026 & 0 & 0 & 0.3198313 & 3 \\
+87 & LQF & z0001 & 1 & t & 0.2178113 & 6 \\
+145 & LQF & z0002 & 1 & ʔ & 0.1475082 & 1 \\
+90 & LQF & z0003 & 1 & t & 0.3061611 & 3 \\
+148 & LQF & z0004 & 1 & ʔ & 0.1952972 & 3 \\
+93 & LQF & z0005 & 1 & t & 0.1551468 & 4 \\
+151 & LQF & z0006 & 1 & ʔ & 0.1499929 & 8 \\
+154 & LQF & z0007 & 1 & ʔ & 0.1481307 & 1 \\
+157 & LQF & z0008 & 1 & ʔ & 0.1581303 & 6 \\
+96 & LQF & z0010 & 1 & t & 0.1141591 & 5 \\
+99 & LQF & z0011 & 1 & t & 0.0938600 & 9 \\
+160 & LQF & z0012 & 1 & ʔ & 0.3022774 & 1 \\
+163 & LQF & z0013 & 1 & ʔ & 0.3019553 & 5 \\
+102 & LQF & z0014 & 1 & t & 0.1328011 & 3 \\
+166 & LQF & z0015 & 1 & ʔ & 0.1778415 & 4 \\
+105 & LQF & z0016 & 1 & t & 0.0726964 & 2 \\
+64 & LQF & z0018 & 1 & p & 0.2899149 & 10 \\
+169 & LQF & z0019 & 1 & ʔ & 0.1917992 & 3 \\
+172 & LQF & z0020 & 1 & ʔ & 0.1255185 & 2 \\
+176 & LQF & z0022 & 1 & ʔ & 0.2000667 & 2 \\
+179 & LQF & z0023 & 1 & ʔ & 0.2243836 & 3 \\
+67 & LQF & z0024 & 1 & p & 0.2299051 & 7 \\
+181 & LQF & z0025 & 1 & ʔ & 0.3044789 & 3 \\
+184 & LQF & z0027 & 1 & ʔ & 0.2969412 & 3 \\
+186 & LQF & z0028 & 1 & ʔ & 0.1609976 & 2 \\
+188 & LQF & z0029 & 1 & ʔ & 0.0920302 & 4 \\
+108 & LQF & z0030 & 1 & t & 0.1017860 & 4 \\
+110 & LQF & z0031 & 1 & t & 0.1271915 & 4 \\
+113 & LQF & z0033 & 1 & t & 0.1052702 & 4 \\
+116 & LQF & z0035 & 1 & t & 0.2368887 & 4 \\
+190 & LQF & z0036 & 1 & ʔ & 0.2078054 & 1 \\
+194 & LQF & z0038 & 1 & ʔ & 0.2963735 & 5 \\
+196 & LQF & z0039 & 1 & ʔ & 0.2930520 & 3 \\
+199 & LQF & z0040 & 1 & ʔ & 0.1888455 & 7 \\
+201 & LQF & z0041 & 1 & ʔ & 0.1605690 & 2 \\
+203 & LQF & z0043 & 1 & ʔ & 0.1067329 & 6 \\
+206 & LQF & z0045 & 1 & ʔ & 0.0958016 & 5 \\
+71 & LQF & z0046 & 1 & p & 0.2211579 & 4 \\
+119 & LQF & z0047 & 1 & t & 0.1173463 & 1 \\
+208 & LQF & z0048 & 1 & ʔ & 0.1874487 & 2 \\
+209 & LQF & z0049 & 1 & ʔ & 0.2888981 & 3 \\
+212 & LQF & z0051 & 1 & ʔ & 0.2973602 & 5 \\
+215 & LQF & z0053 & 1 & ʔ & 0.0867738 & 3 \\
+217 & LQF & z0055 & 1 & ʔ & 0.2052528 & 2 \\
+221 & LQF & z0058 & 1 & ʔ & 0.2720193 & 2 \\
+223 & LQF & z0059 & 1 & ʔ & 0.1062073 & 2 \\
+124 & LQF & z0060 & 1 & t & 0.1263597 & 4 \\
+74 & LQF & z0061 & 1 & p & 0.2853064 & 3 \\
+226 & LQF & z0064 & 1 & ʔ & 0.1860625 & 4 \\
+230 & LQF & z0067 & 1 & ʔ & 0.2229614 & 3 \\
+233 & LQF & z0068 & 1 & ʔ & 0.1366919 & 5 \\
+236 & LQF & z0069 & 1 & ʔ & 0.1531269 & 2 \\
+126 & LQF & z0071 & 1 & t & 0.1103887 & 3 \\
+239 & LQF & z0072 & 1 & ʔ & 0.2456688 & 3 \\
+243 & LQF & z0076 & 1 & ʔ & 0.1924194 & 1 \\
+245 & LQF & z0078 & 1 & ʔ & 0.1708900 & 2 \\
+248 & LQF & z0079 & 1 & ʔ & 0.2221306 & 5 \\
+128 & LQF & z0081 & 1 & t & 0.1480621 & 4 \\
+251 & LQF & z0082 & 1 & ʔ & 0.4285769 & 1 \\
+131 & LQF & z0083 & 1 & t & 0.1945447 & 2 \\
+134 & LQF & z0084 & 1 & t & 0.1809882 & 8 \\
+79 & LQF & z0085 & 1 & p & 0.2584582 & 3 \\
+254 & LQF & z0086 & 1 & ʔ & 0.3082199 & 3 \\
+81 & LQF & z0088 & 1 & p & 0.2994568 & 2 \\
+257 & LQF & z0090 & 1 & ʔ & 0.2617572 & 3 \\
+260 & LQF & z0091 & 1 & ʔ & 0.2979854 & 4 \\
+137 & LQF & z0094 & 1 & t & 0.2305801 & 4 \\
+84 & LQF & z0095 & 1 & p & 0.2557921 & 3 \\
+263 & LQF & z0097 & 1 & ʔ & 0.2588815 & 1 \\
+265 & LQF & z0098 & 1 & ʔ & 0.2382006 & 2 \\
+140 & LQF & z0100 & 1 & t & 0.1171417 & 5 \\
+142 & LQF & z0102 & 1 & t & 0.0779971 & 1 \\
+1 & LXG & s0001 & 0 & 0 & 0.4080761 & 1 \\
+2 & LXG & s0002 & 0 & 0 & 0.1949376 & 1 \\
+54 & LXG & s0003 & 0 & ŋ & 0.3759962 & 1 \\
+3 & LXG & s0005 & 0 & 0 & 0.3573158 & 5 \\
+55 & LXG & s0006 & 0 & ŋ & 0.3084297 & 2 \\
+4 & LXG & s0007 & 0 & 0 & 0.1730418 & 1 \\
+58 & LXG & s0008 & 0 & ŋ & 0.2565404 & 3 \\
+5 & LXG & s0009 & 0 & 0 & 0.2963772 & 6 \\
+6 & LXG & s0010 & 0 & 0 & 0.1575675 & 1 \\
+7 & LXG & s0011 & 0 & 0 & 0.2641634 & 3 \\
+8 & LXG & s0012 & 0 & 0 & 0.2364967 & 3 \\
+59 & LXG & s0013 & 0 & ŋ & 0.3579244 & 3 \\
+9 & LXG & s0014 & 0 & 0 & 0.2211547 & 1 \\
+10 & LXG & s0015 & 0 & 0 & 0.3749565 & 1 \\
+13 & LXG & s0016 & 0 & 0 & 0.2646059 & 2 \\
+17 & LXG & s0018 & 0 & 0 & 0.2181545 & 1 \\
+20 & LXG & s0019 & 0 & 0 & 0.2733413 & 4 \\
+23 & LXG & s0020 & 0 & 0 & 0.3604176 & 2 \\
+27 & LXG & s0023 & 0 & 0 & 0.3704630 & 1 \\
+30 & LXG & s0024 & 0 & 0 & 0.2863451 & 3 \\
+32 & LXG & s0027 & 0 & 0 & 0.2325848 & 2 \\
+34 & LXG & s0028 & 0 & 0 & 0.4386250 & 4 \\
+35 & LXG & s0029 & 0 & 0 & 0.2142082 & 2 \\
+37 & LXG & s0030 & 0 & 0 & 0.3103168 & 2 \\
+88 & LXG & z0001 & 1 & t & 0.2534339 & 6 \\
+146 & LXG & z0002 & 1 & ʔ & 0.2378724 & 5 \\
+91 & LXG & z0003 & 1 & t & 0.3465417 & 3 \\
+149 & LXG & z0004 & 1 & ʔ & 0.2035993 & 7 \\
+94 & LXG & z0005 & 1 & t & 0.1314277 & 5 \\
+152 & LXG & z0006 & 1 & ʔ & 0.2509842 & 6 \\
+155 & LXG & z0007 & 1 & ʔ & 0.2839408 & 4 \\
+158 & LXG & z0008 & 1 & ʔ & 0.2476321 & 2 \\
+97 & LXG & z0010 & 1 & t & 0.1328633 & 2 \\
+100 & LXG & z0011 & 1 & t & 0.0903027 & 8 \\
+161 & LXG & z0012 & 1 & ʔ & 0.2817309 & 1 \\
+164 & LXG & z0013 & 1 & ʔ & 0.3520944 & 1 \\
+103 & LXG & z0014 & 1 & t & 0.1713084 & 3 \\
+167 & LXG & z0015 & 1 & ʔ & 0.1890672 & 1 \\
+106 & LXG & z0016 & 1 & t & 0.1146680 & 2 \\
+62 & LXG & z0017 & 1 & p & 0.2371556 & 1 \\
+65 & LXG & z0018 & 1 & p & 0.3383761 & 8 \\
+170 & LXG & z0019 & 1 & ʔ & 0.1800577 & 2 \\
+173 & LXG & z0020 & 1 & ʔ & 0.2561956 & 8 \\
+175 & LXG & z0021 & 1 & ʔ & 0.3899708 & 1 \\
+177 & LXG & z0022 & 1 & ʔ & 0.2700960 & 1 \\
+180 & LXG & z0023 & 1 & ʔ & 0.3445078 & 2 \\
+68 & LXG & z0024 & 1 & p & 0.2557792 & 10 \\
+182 & LXG & z0025 & 1 & ʔ & 0.2390583 & 3 \\
+70 & LXG & z0026 & 1 & p & 0.3275906 & 2 \\
+189 & LXG & z0029 & 1 & ʔ & 0.1135020 & 2 \\
+109 & LXG & z0030 & 1 & t & 0.1524017 & 4 \\
+114 & LXG & z0033 & 1 & t & 0.1182875 & 1 \\
+117 & LXG & z0035 & 1 & t & 0.2709241 & 2 \\
+192 & LXG & z0037 & 1 & ʔ & 0.3428333 & 1 \\
+195 & LXG & z0038 & 1 & ʔ & 0.2469596 & 2 \\
+197 & LXG & z0039 & 1 & ʔ & 0.2143374 & 4 \\
+200 & LXG & z0040 & 1 & ʔ & 0.2664445 & 4 \\
+204 & LXG & z0043 & 1 & ʔ & 0.1798747 & 2 \\
+207 & LXG & z0045 & 1 & ʔ & 0.2408354 & 1 \\
+72 & LXG & z0046 & 1 & p & 0.2659120 & 2 \\
+120 & LXG & z0047 & 1 & t & 0.1775409 & 2 \\
+210 & LXG & z0049 & 1 & ʔ & 0.2866342 & 1 \\
+213 & LXG & z0051 & 1 & ʔ & 0.3049678 & 4 \\
+122 & LXG & z0052 & 1 & t & 0.1008597 & 3 \\
+218 & LXG & z0055 & 1 & ʔ & 0.2672277 & 2 \\
+224 & LXG & z0059 & 1 & ʔ & 0.1162670 & 2 \\
+125 & LXG & z0060 & 1 & t & 0.1184128 & 1 \\
+75 & LXG & z0061 & 1 & p & 0.2668048 & 1 \\
+227 & LXG & z0064 & 1 & ʔ & 0.2253394 & 3 \\
+228 & LXG & z0066 & 1 & ʔ & 0.3391790 & 2 \\
+231 & LXG & z0067 & 1 & ʔ & 0.2444379 & 1 \\
+234 & LXG & z0068 & 1 & ʔ & 0.1569988 & 4 \\
+237 & LXG & z0069 & 1 & ʔ & 0.3035033 & 2 \\
+77 & LXG & z0070 & 1 & p & 0.2916673 & 3 \\
+240 & LXG & z0072 & 1 & ʔ & 0.1917160 & 1 \\
+241 & LXG & z0074 & 1 & ʔ & 0.1807205 & 2 \\
+246 & LXG & z0078 & 1 & ʔ & 0.1956422 & 3 \\
+249 & LXG & z0079 & 1 & ʔ & 0.2311008 & 4 \\
+129 & LXG & z0081 & 1 & t & 0.0704543 & 7 \\
+252 & LXG & z0082 & 1 & ʔ & 0.2511730 & 1 \\
+132 & LXG & z0083 & 1 & t & 0.0797564 & 1 \\
+135 & LXG & z0084 & 1 & t & 0.1033554 & 3 \\
+80 & LXG & z0085 & 1 & p & 0.2848917 & 6 \\
+255 & LXG & z0086 & 1 & ʔ & 0.2575949 & 5 \\
+82 & LXG & z0088 & 1 & p & 0.3210616 & 1 \\
+258 & LXG & z0090 & 1 & ʔ & 0.2932127 & 1 \\
+261 & LXG & z0091 & 1 & ʔ & 0.2363088 & 2 \\
+138 & LXG & z0094 & 1 & t & 0.1857640 & 3 \\
+85 & LXG & z0095 & 1 & p & 0.2406757 & 6 \\
+266 & LXG & z0098 & 1 & ʔ & 0.2344220 & 9 \\
+141 & LXG & z0100 & 1 & t & 0.1310257 & 10 \\
+51 & LXG & z0103 & 1 & k & 0.1710334 & 2 \\
+143 & LXG & z0104 & 1 & t & 0.1553781 & 4 \\
+\end{longtable}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{speaker\_means }\OtherTok{\textless{}{-}} \FunctionTok{aggregate}\NormalTok{(duration }\SpecialCharTok{\textasciitilde{}}\NormalTok{ speaker, }\AttributeTok{data =}\NormalTok{ rhyme, }\AttributeTok{FUN =}\NormalTok{ mean\_and\_count)}
+\NormalTok{speaker\_means }\OtherTok{\textless{}{-}} \FunctionTok{cbind}\NormalTok{(speaker\_means[}\StringTok{"speaker"}\NormalTok{], }\FunctionTok{as.data.frame}\NormalTok{(speaker\_means}\SpecialCharTok{$}\NormalTok{duration))}
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(speaker\_means, }\AttributeTok{caption =} \StringTok{"Mean rhyme duration by speaker"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Mean rhyme duration by speaker}\tabularnewline
+\toprule\noalign{}
+speaker & mean\_duration & n\_tokens \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+speaker & mean\_duration & n\_tokens \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+LQD & 0.1914659 & 218 \\
+LQF & 0.2017770 & 291 \\
+LXG & 0.2345323 & 276 \\
+\end{longtable}
+
+\subsection{Checked syllable counts}\label{checked-syllable-counts}
+
+\texttt{checked\_syllables} counts distinct syllable IDs for each
+speaker. \texttt{checked\_tokens} counts all recorded productions of
+those syllables.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{checked }\OtherTok{\textless{}{-}}\NormalTok{ rhyme}\SpecialCharTok{$}\NormalTok{checkedness }\SpecialCharTok{==} \DecValTok{1}
+\NormalTok{checked\_types }\OtherTok{\textless{}{-}} \FunctionTok{unique}\NormalTok{(rhyme[checked, }\FunctionTok{c}\NormalTok{(}\StringTok{"speaker"}\NormalTok{, }\StringTok{"syllable.id"}\NormalTok{)])}
+
+
+\NormalTok{unchecked }\OtherTok{\textless{}{-}}\NormalTok{ rhyme}\SpecialCharTok{$}\NormalTok{checkedness }\SpecialCharTok{==} \DecValTok{0}
+\NormalTok{unchecked\_types }\OtherTok{\textless{}{-}} \FunctionTok{unique}\NormalTok{(rhyme[unchecked, }\FunctionTok{c}\NormalTok{(}\StringTok{"speaker"}\NormalTok{, }\StringTok{"syllable.id"}\NormalTok{)])}
+
+\NormalTok{speakers }\OtherTok{\textless{}{-}} \FunctionTok{sort}\NormalTok{(}\FunctionTok{unique}\NormalTok{(rhyme}\SpecialCharTok{$}\NormalTok{speaker))}
+\NormalTok{checked\_counts }\OtherTok{\textless{}{-}} \FunctionTok{data.frame}\NormalTok{(}
+  \AttributeTok{speaker =}\NormalTok{ speakers,}
+  \AttributeTok{checked\_syllables =} \FunctionTok{as.integer}\NormalTok{(}\FunctionTok{table}\NormalTok{(}\FunctionTok{factor}\NormalTok{(checked\_types}\SpecialCharTok{$}\NormalTok{speaker, }\AttributeTok{levels =}\NormalTok{ speakers))),}
+  \AttributeTok{unchecked\_syllables =} \FunctionTok{as.integer}\NormalTok{(}\FunctionTok{table}\NormalTok{(}\FunctionTok{factor}\NormalTok{(unchecked\_types}\SpecialCharTok{$}\NormalTok{speaker, }\AttributeTok{levels =}\NormalTok{ speakers))),}
+  \AttributeTok{checked\_tokens =} \FunctionTok{as.integer}\NormalTok{(}\FunctionTok{table}\NormalTok{(}\FunctionTok{factor}\NormalTok{(rhyme}\SpecialCharTok{$}\NormalTok{speaker[checked], }\AttributeTok{levels =}\NormalTok{ speakers)))}
+\NormalTok{)}
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(checked\_counts)}
+\end{Highlighting}
+\end{Shaded}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrrr@{}}
+\toprule\noalign{}
+speaker & checked\_syllables & unchecked\_syllables & checked\_tokens \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+LQD & 67 & 24 & 170 \\
+LQF & 71 & 11 & 250 \\
+LXG & 69 & 24 & 221 \\
+\end{longtable}
+}
+
+\subsection{LXG rhyme duration
+comparisons}\label{lxg-rhyme-duration-comparisons}
+
+Both comparisons use Welch t-tests with one mean duration per syllable
+ID. The \texttt{p} and \texttt{ʔ} codas are pooled. Open syllables have
+coda \texttt{0} in the CSV.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lxg }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(syllable\_means, speaker }\SpecialCharTok{==} \StringTok{"LXG"}\NormalTok{)}
+\NormalTok{t\_coda\_lxg }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lxg, checkedness }\SpecialCharTok{==} \DecValTok{1} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{==} \StringTok{"t"}\NormalTok{)}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\CommentTok{\# \textbackslash{}u0294 = ʔ}
+\NormalTok{p\_or\_glottal\_lxg }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lxg, checkedness }\SpecialCharTok{==} \DecValTok{1} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"p"}\NormalTok{, }\StringTok{"\textbackslash{}u0294"}\NormalTok{))}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\NormalTok{open\_coda\_lxg }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lxg, checkedness }\SpecialCharTok{==} \DecValTok{0} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{==} \StringTok{"0"}\NormalTok{)}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{t versus p/ʔ}\label{t-versus-pux294}
+
+The groups contain 19 and 49 syllables, respectively.
+
+The one-sided alternative is that the mean duration for \texttt{t} is
+more than 60 ms shorter than the mean for \texttt{p/ʔ}. The test uses a
+null boundary of −0.060 seconds for the difference in that order.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{t.test}\NormalTok{(t\_coda\_lxg, p\_or\_glottal\_lxg, }\AttributeTok{alternative =} \StringTok{"less"}\NormalTok{, }\AttributeTok{mu =} \SpecialCharTok{{-}}\FloatTok{0.060}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## 
+##  Welch Two Sample t-test
+## 
+## data:  t_coda_lxg and p_or_glottal_lxg
+## t = -2.289, df = 28.096, p-value = 0.0149
+## alternative hypothesis: true difference in means is less than -0.06
+## 95 percent confidence interval:
+##         -Inf -0.07073143
+## sample estimates:
+## mean of x mean of y 
+## 0.1528793 0.2546521
+\end{verbatim}
+
+\subsubsection{p/ʔ versus open
+syllables}\label{pux294-versus-open-syllables}
+
+The groups contain 49 and 20 syllables, respectively. The alternative
+hypothesis is that the mean difference (\texttt{p/ʔ} minus open) falls
+strictly between −30 and +30 ms. Both one-sided Welch tests must have
+p-values below 0.05 to conclude equivalence.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{margin }\OtherTok{\textless{}{-}} \FloatTok{0.030}
+\NormalTok{lower\_test }\OtherTok{\textless{}{-}} \FunctionTok{t.test}\NormalTok{(p\_or\_glottal\_lxg, open\_coda\_lxg, }\AttributeTok{alternative =} \StringTok{"greater"}\NormalTok{, }\AttributeTok{mu =} \SpecialCharTok{{-}}\NormalTok{margin)}
+\NormalTok{upper\_test }\OtherTok{\textless{}{-}} \FunctionTok{t.test}\NormalTok{(p\_or\_glottal\_lxg, open\_coda\_lxg, }\AttributeTok{alternative =} \StringTok{"less"}\NormalTok{, }\AttributeTok{mu =}\NormalTok{ margin)}
+
+\NormalTok{equivalence\_results }\OtherTok{\textless{}{-}} \FunctionTok{data.frame}\NormalTok{(}
+  \AttributeTok{mean\_difference =} \FunctionTok{mean}\NormalTok{(p\_or\_glottal\_lxg) }\SpecialCharTok{{-}} \FunctionTok{mean}\NormalTok{(open\_coda\_lxg),}
+  \AttributeTok{p\_above\_lower\_bound =}\NormalTok{ lower\_test}\SpecialCharTok{$}\NormalTok{p.value,}
+  \AttributeTok{p\_below\_upper\_bound =}\NormalTok{ upper\_test}\SpecialCharTok{$}\NormalTok{p.value,}
+  \AttributeTok{equivalence\_p\_value =} \FunctionTok{max}\NormalTok{(lower\_test}\SpecialCharTok{$}\NormalTok{p.value, upper\_test}\SpecialCharTok{$}\NormalTok{p.value)}
+\NormalTok{)}
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(equivalence\_results)}
+\end{Highlighting}
+\end{Shaded}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2632}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2632}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2632}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+mean\_difference
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+p\_above\_lower\_bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+p\_below\_upper\_bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+equivalence\_p\_value
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+-0.0280053 & 0.4602221 & 0.0033536 & 0.4602221 \\
+\end{longtable}
+}
+
+\subsection{LQF rhyme duration
+comparisons}\label{lqf-rhyme-duration-comparisons}
+
+These comparisons use one mean duration per syllable ID, with \texttt{p}
+and \texttt{ʔ} pooled and coda \texttt{0} marking open syllables.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lqf }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(syllable\_means, speaker }\SpecialCharTok{==} \StringTok{"LQF"}\NormalTok{)}
+\NormalTok{t\_coda\_lqf }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lqf, checkedness }\SpecialCharTok{==} \DecValTok{1} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{==} \StringTok{"t"}\NormalTok{)}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\CommentTok{\# \textbackslash{}u0294 = ʔ}
+\NormalTok{p\_or\_glottal\_lqf }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lqf, checkedness }\SpecialCharTok{==} \DecValTok{1} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"p"}\NormalTok{, }\StringTok{"\textbackslash{}u0294"}\NormalTok{))}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\NormalTok{open\_coda\_lqf }\OtherTok{\textless{}{-}} \FunctionTok{subset}\NormalTok{(lqf, checkedness }\SpecialCharTok{==} \DecValTok{0} \SpecialCharTok{\&}\NormalTok{ coda }\SpecialCharTok{==} \StringTok{"0"}\NormalTok{)}\SpecialCharTok{$}\NormalTok{mean\_duration}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{t versus p/ʔ}\label{t-versus-pux294-1}
+
+The groups contain 20 and 51 syllables, respectively. The one-sided
+Welch test asks whether the mean for \texttt{t} is more than 60 ms
+shorter than the mean for \texttt{p/ʔ}.
+
+\subsubsection{p/ʔ versus open
+syllables}\label{pux294-versus-open-syllables-1}
+
+The groups contain 51 and 10 syllables, respectively. The equivalence
+test asks whether the mean difference (\texttt{p/ʔ} minus open) falls
+strictly between −30 and +30 ms. Both one-sided Welch tests must have
+p-values below 0.05 to conclude equivalence.
+
+\subsection{Linear mixed-effects model of rhyme
+duration}\label{linear-mixed-effects-model-of-rhyme-duration}
+
+The model uses individual rhyme durations in seconds. Speaker, tone, and
+coda enter as categorical fixed effects. Random intercepts account for
+repeated tokens of the same syllable ID and for tokens from the same
+recording file. The reference levels are LXG, H tone, and \texttt{t}
+coda.
+
+In this dataset, H and L occur with a separate set of codas from the
+numbered tones. This overlap pattern prevents the model from estimating
+all tone and coda contrasts independently. The fixed-effect table shows
+any dropped coefficients as \texttt{NA}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{model\_data }\OtherTok{\textless{}{-}} \FunctionTok{transform}\NormalTok{(}
+\NormalTok{  rhyme,}
+  \AttributeTok{speaker =} \FunctionTok{relevel}\NormalTok{(}\FunctionTok{factor}\NormalTok{(speaker), }\AttributeTok{ref =} \StringTok{"LXG"}\NormalTok{),}
+  \AttributeTok{tone =} \FunctionTok{relevel}\NormalTok{(}\FunctionTok{factor}\NormalTok{(tone), }\AttributeTok{ref =} \StringTok{"H"}\NormalTok{),}
+  \AttributeTok{coda =} \FunctionTok{relevel}\NormalTok{(}\FunctionTok{factor}\NormalTok{(coda), }\AttributeTok{ref =} \StringTok{"t"}\NormalTok{)}
+\NormalTok{)}
+
+\NormalTok{rhyme\_model }\OtherTok{\textless{}{-}}\NormalTok{ lme4}\SpecialCharTok{::}\FunctionTok{lmer}\NormalTok{(}
+\NormalTok{  duration }\SpecialCharTok{\textasciitilde{}}\NormalTok{ speaker }\SpecialCharTok{+}\NormalTok{ tone }\SpecialCharTok{+}\NormalTok{ coda }\SpecialCharTok{+}\NormalTok{ (}\DecValTok{1} \SpecialCharTok{|}\NormalTok{ syllable.id) }\SpecialCharTok{+}\NormalTok{ (}\DecValTok{1} \SpecialCharTok{|}\NormalTok{ filename),}
+  \AttributeTok{data =}\NormalTok{ model\_data}
+\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## fixed-effect model matrix is rank deficient so dropping 1 column / coefficient
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{summary}\NormalTok{(rhyme\_model)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## Linear mixed model fit by REML ['lmerMod']
+## Formula: duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename)
+##    Data: model_data
+## 
+## REML criterion at convergence: -1841.1
+## 
+## Scaled residuals: 
+##     Min      1Q  Median      3Q     Max 
+## -2.6669 -0.6136 -0.0989  0.4782  4.7392 
+## 
+## Random effects:
+##  Groups      Name        Variance  Std.Dev.
+##  syllable.id (Intercept) 0.0025063 0.05006 
+##  filename    (Intercept) 0.0004481 0.02117 
+##  Residual                0.0040146 0.06336 
+## Number of obs: 785, groups:  syllable.id, 127; filename, 10
+## 
+## Fixed effects:
+##              Estimate Std. Error t value
+## (Intercept)  0.167251   0.016755   9.982
+## speakerLQD  -0.031143   0.018137  -1.717
+## speakerLQF  -0.020608   0.019658  -1.048
+## tone21       0.210262   0.068206   3.083
+## tone213      0.145782   0.039119   3.727
+## tone22       0.150583   0.034230   4.399
+## tone31       0.122465   0.068460   1.789
+## tone44       0.133239   0.033809   3.941
+## tone53       0.096623   0.044289   2.182
+## toneL        0.008294   0.013190   0.629
+## coda0       -0.027211   0.031109  -0.875
+## codak       -0.003232   0.069247  -0.047
+## codan       -0.063422   0.061885  -1.025
+## codap        0.098881   0.021829   4.530
+## codaʔ        0.067911   0.014695   4.621
+\end{verbatim}
+
+\begin{verbatim}
+## 
+## Correlation matrix not shown by default, as p = 15 > 12.
+## Use print(x, correlation=TRUE)  or
+##     vcov(x)        if you need it
+\end{verbatim}
+
+\begin{verbatim}
+## fit warnings:
+## fixed-effect model matrix is rank deficient so dropping 1 column / coefficient
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(}
+  \FunctionTok{data.frame}\NormalTok{(}\AttributeTok{estimate\_seconds =}\NormalTok{ lme4}\SpecialCharTok{::}\FunctionTok{fixef}\NormalTok{(rhyme\_model, }\AttributeTok{add.dropped =} \ConstantTok{TRUE}\NormalTok{)),}
+  \AttributeTok{col.names =} \StringTok{"Estimate (seconds)"}\NormalTok{,}
+  \AttributeTok{caption =} \StringTok{"Fixed{-}effect estimates, including any dropped coefficients"}
+\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{longtable}[]{@{}lr@{}}
+\caption{Fixed-effect estimates, including any dropped
+coefficients}\tabularnewline
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+(Intercept) & 0.1672514 \\
+speakerLQD & -0.0311432 \\
+speakerLQF & -0.0206079 \\
+tone21 & 0.2102617 \\
+tone213 & 0.1457817 \\
+tone22 & 0.1505832 \\
+tone31 & 0.1224650 \\
+tone44 & 0.1332395 \\
+tone53 & 0.0966225 \\
+toneL & 0.0082941 \\
+coda0 & -0.0272110 \\
+codak & -0.0032318 \\
+codan & -0.0634225 \\
+codaŋ & NA \\
+codap & 0.0988807 \\
+codaʔ & 0.0679110 \\
+\end{longtable}
+
+\subsubsection{Speaker by coda}\label{speaker-by-coda}
+
+This model asks whether coda differences vary by speaker while adjusting
+for tone. It adds the speaker-by-coda interaction to the additive model.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{speaker\_coda\_model }\OtherTok{\textless{}{-}} \FunctionTok{update}\NormalTok{(rhyme\_model, . }\SpecialCharTok{\textasciitilde{}}\NormalTok{ . }\SpecialCharTok{+}\NormalTok{ speaker}\SpecialCharTok{:}\NormalTok{coda)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{summary}\NormalTok{(speaker\_coda\_model)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## Linear mixed model fit by REML ['lmerMod']
+## Formula: 
+## duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename) +  
+##     speaker:coda
+##    Data: model_data
+## 
+## REML criterion at convergence: -1807.9
+## 
+## Scaled residuals: 
+##     Min      1Q  Median      3Q     Max 
+## -2.5958 -0.5941 -0.0793  0.4978  4.4590 
+## 
+## Random effects:
+##  Groups      Name        Variance  Std.Dev.
+##  syllable.id (Intercept) 0.0025143 0.05014 
+##  filename    (Intercept) 0.0004792 0.02189 
+##  Residual                0.0039827 0.06311 
+## Number of obs: 785, groups:  syllable.id, 127; filename, 10
+## 
+## Fixed effects:
+##                   Estimate Std. Error t value
+## (Intercept)       0.153218   0.017783   8.616
+## speakerLQD       -0.019096   0.021230  -0.900
+## speakerLQF        0.007120   0.022201   0.321
+## tone21            0.222118   0.071387   3.111
+## tone213           0.159918   0.042655   3.749
+## tone22            0.166790   0.038602   4.321
+## tone31            0.141614   0.071553   1.979
+## tone44            0.145701   0.039427   3.695
+## tone53            0.108231   0.048516   2.231
+## toneL             0.008381   0.013202   0.635
+## coda0            -0.022827   0.036537  -0.625
+## codak             0.013009   0.069529   0.187
+## codan            -0.075121   0.064790  -1.159
+## codap             0.119038   0.024230   4.913
+## codaʔ             0.088724   0.017129   5.180
+## speakerLQD:coda0 -0.021072   0.022311  -0.944
+## speakerLQF:coda0 -0.027664   0.021620  -1.280
+## speakerLQD:codaŋ  0.017573   0.053103   0.331
+## speakerLQF:codaŋ -0.116700   0.056507  -2.065
+## speakerLQD:codap -0.024900   0.023123  -1.077
+## speakerLQF:codap -0.036393   0.019444  -1.872
+## speakerLQD:codaʔ -0.016016   0.015410  -1.039
+## speakerLQF:codaʔ -0.040421   0.014132  -2.860
+\end{verbatim}
+
+\begin{verbatim}
+## 
+## Correlation matrix not shown by default, as p = 23 > 12.
+## Use print(x, correlation=TRUE)  or
+##     vcov(x)        if you need it
+\end{verbatim}
+
+\begin{verbatim}
+## fit warnings:
+## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients
+\end{verbatim}
+
+\subsubsection{Speaker by tone}\label{speaker-by-tone}
+
+This model asks whether tone differences vary by speaker while adjusting
+for coda. It adds the speaker-by-tone interaction to the additive model.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{speaker\_tone\_model }\OtherTok{\textless{}{-}} \FunctionTok{update}\NormalTok{(rhyme\_model, . }\SpecialCharTok{\textasciitilde{}}\NormalTok{ . }\SpecialCharTok{+}\NormalTok{ speaker}\SpecialCharTok{:}\NormalTok{tone)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{summary}\NormalTok{(speaker\_tone\_model)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## Linear mixed model fit by REML ['lmerMod']
+## Formula: 
+## duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename) +  
+##     speaker:tone
+##    Data: model_data
+## 
+## REML criterion at convergence: -1800.3
+## 
+## Scaled residuals: 
+##     Min      1Q  Median      3Q     Max 
+## -2.7542 -0.6014 -0.0933  0.4757  4.6792 
+## 
+## Random effects:
+##  Groups      Name        Variance  Std.Dev.
+##  syllable.id (Intercept) 0.0026038 0.05103 
+##  filename    (Intercept) 0.0005171 0.02274 
+##  Residual                0.0039870 0.06314 
+## Number of obs: 785, groups:  syllable.id, 127; filename, 10
+## 
+## Fixed effects:
+##                     Estimate Std. Error t value
+## (Intercept)         0.160720   0.017611   9.126
+## speakerLQD         -0.016244   0.020218  -0.803
+## speakerLQF         -0.012307   0.021617  -0.569
+## tone21              0.216557   0.069337   3.123
+## tone213             0.146949   0.042021   3.497
+## tone22              0.167918   0.036883   4.553
+## tone31              0.114088   0.069722   1.636
+## tone44              0.139094   0.040177   3.462
+## tone53              0.111353   0.053051   2.099
+## toneL               0.024729   0.015441   1.601
+## coda0              -0.026253   0.031834  -0.825
+## codak               0.004021   0.070069   0.057
+## codan              -0.042563   0.068601  -0.620
+## codap               0.098724   0.022160   4.455
+## codaʔ               0.067330   0.014915   4.514
+## speakerLQD:tone213 -0.029539   0.040795  -0.724
+## speakerLQF:tone213  0.037012   0.038097   0.972
+## speakerLQD:tone22  -0.019899   0.027345  -0.728
+## speakerLQF:tone22  -0.043315   0.027580  -1.571
+## speakerLQD:tone44  -0.009964   0.036334  -0.274
+## speakerLQF:tone44  -0.022075   0.069088  -0.320
+## speakerLQD:tone53  -0.010716   0.059439  -0.180
+## speakerLQF:tone53  -0.024350   0.037293  -0.653
+## speakerLQD:toneL   -0.033126   0.014147  -2.342
+## speakerLQF:toneL   -0.018700   0.012544  -1.491
+\end{verbatim}
+
+\begin{verbatim}
+## 
+## Correlation matrix not shown by default, as p = 25 > 12.
+## Use print(x, correlation=TRUE)  or
+##     vcov(x)        if you need it
+\end{verbatim}
+
+\begin{verbatim}
+## fit warnings:
+## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients
+\end{verbatim}
+
+The table shows which coefficients each interaction model can estimate.
+Dropped coefficients appear as \texttt{NA}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(}
+  \FunctionTok{data.frame}\NormalTok{(}\AttributeTok{estimate\_seconds =}\NormalTok{ lme4}\SpecialCharTok{::}\FunctionTok{fixef}\NormalTok{(speaker\_coda\_model, }\AttributeTok{add.dropped =} \ConstantTok{TRUE}\NormalTok{)),}
+  \AttributeTok{col.names =} \StringTok{"Estimate (seconds)"}\NormalTok{,}
+  \AttributeTok{caption =} \StringTok{"Speaker{-}by{-}coda model fixed effects"}
+\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{longtable}[]{@{}lr@{}}
+\caption{Speaker-by-coda model fixed effects}\tabularnewline
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+(Intercept) & 0.1532179 \\
+speakerLQD & -0.0190962 \\
+speakerLQF & 0.0071200 \\
+tone21 & 0.2221184 \\
+tone213 & 0.1599177 \\
+tone22 & 0.1667905 \\
+tone31 & 0.1416136 \\
+tone44 & 0.1457007 \\
+tone53 & 0.1082305 \\
+toneL & 0.0083809 \\
+coda0 & -0.0228267 \\
+codak & 0.0130092 \\
+codan & -0.0751207 \\
+codaŋ & NA \\
+codap & 0.1190378 \\
+codaʔ & 0.0887242 \\
+speakerLQD:coda0 & -0.0210718 \\
+speakerLQF:coda0 & -0.0276644 \\
+speakerLQD:codak & NA \\
+speakerLQF:codak & NA \\
+speakerLQD:codan & NA \\
+speakerLQF:codan & NA \\
+speakerLQD:codaŋ & 0.0175729 \\
+speakerLQF:codaŋ & -0.1166998 \\
+speakerLQD:codap & -0.0249005 \\
+speakerLQF:codap & -0.0363928 \\
+speakerLQD:codaʔ & -0.0160165 \\
+speakerLQF:codaʔ & -0.0404206 \\
+\end{longtable}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(}
+  \FunctionTok{data.frame}\NormalTok{(}\AttributeTok{estimate\_seconds =}\NormalTok{ lme4}\SpecialCharTok{::}\FunctionTok{fixef}\NormalTok{(speaker\_tone\_model, }\AttributeTok{add.dropped =} \ConstantTok{TRUE}\NormalTok{)),}
+  \AttributeTok{col.names =} \StringTok{"Estimate (seconds)"}\NormalTok{,}
+  \AttributeTok{caption =} \StringTok{"Speaker{-}by{-}tone model fixed effects"}
+\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{longtable}[]{@{}lr@{}}
+\caption{Speaker-by-tone model fixed effects}\tabularnewline
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+& Estimate (seconds) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+(Intercept) & 0.1607200 \\
+speakerLQD & -0.0162441 \\
+speakerLQF & -0.0123071 \\
+tone21 & 0.2165565 \\
+tone213 & 0.1469488 \\
+tone22 & 0.1679181 \\
+tone31 & 0.1140883 \\
+tone44 & 0.1390935 \\
+tone53 & 0.1113534 \\
+toneL & 0.0247292 \\
+coda0 & -0.0262532 \\
+codak & 0.0040209 \\
+codan & -0.0425634 \\
+codaŋ & NA \\
+codap & 0.0987239 \\
+codaʔ & 0.0673301 \\
+speakerLQD:tone21 & NA \\
+speakerLQF:tone21 & NA \\
+speakerLQD:tone213 & -0.0295388 \\
+speakerLQF:tone213 & 0.0370123 \\
+speakerLQD:tone22 & -0.0198987 \\
+speakerLQF:tone22 & -0.0433150 \\
+speakerLQD:tone31 & NA \\
+speakerLQF:tone31 & NA \\
+speakerLQD:tone44 & -0.0099638 \\
+speakerLQF:tone44 & -0.0220749 \\
+speakerLQD:tone53 & -0.0107160 \\
+speakerLQF:tone53 & -0.0243503 \\
+speakerLQD:toneL & -0.0331257 \\
+speakerLQF:toneL & -0.0186999 \\
+\end{longtable}
+
+\end{document}

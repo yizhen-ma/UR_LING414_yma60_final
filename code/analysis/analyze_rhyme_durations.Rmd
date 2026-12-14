@@ -1,0 +1,212 @@
+---
+title: "Rhyme Durations by Speaker and Syllable"
+output:
+  html_document: default
+  pdf_document: default
+---
+
+```{r load-data}
+rhyme <- read.csv(
+  "../../data/processed/rhyme_durations.csv",
+  fileEncoding = "UTF-8",
+  stringsAsFactors = FALSE
+)
+```
+
+## Mean rhyme durations
+
+Durations are in seconds. Each speaker's overall mean is calculated across all of their recorded tokens with measured durations. The `n_tokens` column gives the number of durations averaged in each row.
+
+```{r duration-summaries}
+mean_and_count <- function(durations) {
+  c(mean_duration = mean(durations), n_tokens = length(durations))
+}
+
+syllable_means <- aggregate(
+  duration ~ speaker + syllable.id + checkedness + coda,
+  data = rhyme,
+  FUN = mean_and_count
+)
+syllable_means <- cbind(syllable_means[setdiff(names(syllable_means), "duration")],
+                        as.data.frame(syllable_means$duration))
+syllable_means <- syllable_means[order(syllable_means$speaker, syllable_means$syllable.id), ]
+
+#knitr::kable(syllable_means, caption = "Mean rhyme duration by speaker and syllable")
+
+speaker_means <- aggregate(duration ~ speaker, data = rhyme, FUN = mean_and_count)
+speaker_means <- cbind(speaker_means["speaker"], as.data.frame(speaker_means$duration))
+knitr::kable(speaker_means, caption = "Mean rhyme duration by speaker")
+```
+
+## Checked syllable counts
+
+`checked_syllables` counts distinct syllable IDs for each speaker. `checked_tokens` counts all recorded productions of those syllables.
+
+```{r checked-counts}
+checked <- rhyme$checkedness == 1
+checked_types <- unique(rhyme[checked, c("speaker", "syllable.id")])
+
+
+unchecked <- rhyme$checkedness == 0
+unchecked_types <- unique(rhyme[unchecked, c("speaker", "syllable.id")])
+
+speakers <- sort(unique(rhyme$speaker))
+checked_counts <- data.frame(
+  speaker = speakers,
+  checked_syllables = as.integer(table(factor(checked_types$speaker, levels = speakers))),
+  unchecked_syllables = as.integer(table(factor(unchecked_types$speaker, levels = speakers))),
+  checked_tokens = as.integer(table(factor(rhyme$speaker[checked], levels = speakers)))
+)
+knitr::kable(checked_counts)
+```
+
+## LXG rhyme duration comparisons
+
+Both comparisons use Welch t-tests with one mean duration per syllable ID. The `p` and `ʔ` codas are pooled. Open syllables have coda `0` in the CSV.
+
+```{r lxg-groups}
+lxg <- subset(syllable_means, speaker == "LXG")
+t_coda_lxg <- subset(lxg, checkedness == 1 & coda == "t")$mean_duration
+# \u0294 = ʔ
+p_or_glottal_lxg <- subset(lxg, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
+open_coda_lxg <- subset(lxg, checkedness == 0 & coda == "0")$mean_duration
+```
+
+### t versus p/ʔ
+
+The groups contain `r length(t_coda_lxg)` and `r length(p_or_glottal_lxg)` syllables, respectively.
+
+The one-sided alternative is that the mean duration for `t` is more than 60 ms shorter than the mean for `p/ʔ`. The test uses a null boundary of −0.060 seconds for the difference in that order.
+
+```{r t-vs-p-glottal-lxg}
+t.test(t_coda_lxg, p_or_glottal_lxg, alternative = "less", mu = -0.060)
+```
+
+### p/ʔ versus open syllables
+
+The groups contain `r length(p_or_glottal_lxg)` and `r length(open_coda_lxg)` syllables, respectively. The alternative hypothesis is that the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
+
+```{r p-glottal-vs-open-lxg}
+margin <- 0.030
+lower_test <- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = "greater", mu = -margin)
+upper_test <- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = "less", mu = margin)
+
+equivalence_results <- data.frame(
+  mean_difference = mean(p_or_glottal_lxg) - mean(open_coda_lxg),
+  p_above_lower_bound = lower_test$p.value,
+  p_below_upper_bound = upper_test$p.value,
+  equivalence_p_value = max(lower_test$p.value, upper_test$p.value)
+)
+knitr::kable(equivalence_results)
+```
+
+## LQF rhyme duration comparisons
+
+These comparisons use one mean duration per syllable ID, with `p` and `ʔ` pooled and coda `0` marking open syllables.
+
+```{r lqf-groups}
+lqf <- subset(syllable_means, speaker == "LQF")
+t_coda_lqf <- subset(lqf, checkedness == 1 & coda == "t")$mean_duration
+# \u0294 = ʔ
+p_or_glottal_lqf <- subset(lqf, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
+open_coda_lqf <- subset(lqf, checkedness == 0 & coda == "0")$mean_duration
+```
+
+### t versus p/ʔ
+
+The groups contain `r length(t_coda_lqf)` and `r length(p_or_glottal_lqf)` syllables, respectively. The one-sided Welch test asks whether the mean for `t` is more than 60 ms shorter than the mean for `p/ʔ`.
+
+```{r lqf-t-vs-p-glottal, ref.label="t-vs-p-glottal"}
+t.test(t_coda_lqf, p_or_glottal_lqf, alternative = "less", mu = -0.060)
+t.test(t_coda_lqf, p_or_glottal_lqf)
+```
+
+### p/ʔ versus open syllables
+
+The groups contain `r length(p_or_glottal_lqf)` and `r length(open_coda_lqf)` syllables, respectively. The equivalence test asks whether the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
+
+```{r lqf-p-glottal-vs-open, ref.label="p-glottal-vs-open"}
+margin <- 0.030
+lower_test <- t.test(p_or_glottal_lqf, open_coda_lqf, alternative = "greater", mu = -margin)
+upper_test <- t.test(p_or_glottal_lqf, open_coda_lqf, alternative = "less", mu = margin)
+
+equivalence_results <- data.frame(
+  mean_difference = mean(p_or_glottal_lqf) - mean(open_coda_lqf),
+  p_above_lower_bound = lower_test$p.value,
+  p_below_upper_bound = upper_test$p.value,
+  equivalence_p_value = max(lower_test$p.value, upper_test$p.value)
+)
+knitr::kable(equivalence_results)
+```
+
+## Linear mixed-effects model of rhyme duration
+
+The model uses individual rhyme durations in seconds. Speaker, tone, and coda enter as categorical fixed effects. Random intercepts account for repeated tokens of the same syllable ID and for tokens from the same recording file. The reference levels are LXG, H tone, and `t` coda.
+
+In this dataset, H and L occur with a separate set of codas from the numbered tones. This overlap pattern prevents the model from estimating all tone and coda contrasts independently. The fixed-effect table shows any dropped coefficients as `NA`.
+
+```{r rhyme-duration-mixed-model}
+model_data <- transform(
+  rhyme,
+  speaker = relevel(factor(speaker), ref = "LXG"),
+  tone = relevel(factor(tone), ref = "H"),
+  coda = relevel(factor(coda), ref = "t")
+)
+
+rhyme_model <- lme4::lmer(
+  duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename),
+  data = model_data
+)
+
+summary(rhyme_model)
+knitr::kable(
+  data.frame(estimate_seconds = lme4::fixef(rhyme_model, add.dropped = TRUE)),
+  col.names = "Estimate (seconds)",
+  caption = "Fixed-effect estimates, including any dropped coefficients"
+)
+```
+
+### Speaker by coda
+
+This model asks whether coda differences vary by speaker while adjusting for tone. It adds the speaker-by-coda interaction to the additive model.
+
+```{r rhyme-duration-speaker-coda}
+speaker_coda_model <- update(rhyme_model, . ~ . + speaker:coda)
+summary(speaker_coda_model)
+```
+
+### Speaker by tone
+
+This model asks whether tone differences vary by speaker while adjusting for coda. It adds the speaker-by-tone interaction to the additive model.
+
+```{r rhyme-duration-speaker-tone}
+speaker_tone_model <- update(rhyme_model, . ~ . + speaker:tone)
+summary(speaker_tone_model)
+```
+
+The table shows which coefficients each interaction model can estimate. Dropped coefficients appear as `NA`.
+
+```{r rhyme-duration-interaction-estimates}
+knitr::kable(
+  data.frame(estimate_seconds = lme4::fixef(speaker_coda_model, add.dropped = TRUE)),
+  col.names = "Estimate (seconds)",
+  caption = "Speaker-by-coda model fixed effects"
+)
+knitr::kable(
+  data.frame(estimate_seconds = lme4::fixef(speaker_tone_model, add.dropped = TRUE)),
+  col.names = "Estimate (seconds)",
+  caption = "Speaker-by-tone model fixed effects"
+)
+```
+
+```{r}
+ru_model <- lme4::lmer(
+  duration ~ speaker * coda + speaker * tone +
+    (1 | syllable.id) + (1 | filename),
+  data = subset(model_data, checkedness == 1)
+)
+
+ru_model <- lmerTest::as_lmerModLmerTest(ru_model)
+
+summary(ru_model)
+```
