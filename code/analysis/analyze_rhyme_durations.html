@@ -370,7 +370,7 @@ each row.</p>
 }
 
 syllable_means &lt;- aggregate(
-  duration ~ speaker + syllable.id + checkedness + coda,
+  duration ~ speaker + syllable.id + checkedness + tone + coda,
   data = rhyme,
   FUN = mean_and_count
 )
@@ -394,19 +394,19 @@ knitr::kable(speaker_means, caption = &quot;Mean rhyme duration by speaker&quot;
 </thead>
 <tbody>
 <tr class="odd">
-<td align="left">LQD</td>
-<td align="right">0.1914659</td>
-<td align="right">218</td>
+<td align="left">A</td>
+<td align="right">0.2508968</td>
+<td align="right">435</td>
 </tr>
 <tr class="even">
-<td align="left">LQF</td>
-<td align="right">0.2017770</td>
-<td align="right">291</td>
+<td align="left">B</td>
+<td align="right">0.2284921</td>
+<td align="right">451</td>
 </tr>
 <tr class="odd">
-<td align="left">LXG</td>
-<td align="right">0.2349958</td>
-<td align="right">274</td>
+<td align="left">C</td>
+<td align="right">0.1914659</td>
+<td align="right">218</td>
 </tr>
 </tbody>
 </table>
@@ -423,87 +423,112 @@ checked_types &lt;- unique(rhyme[checked, c(&quot;speaker&quot;, &quot;syllable.
 unchecked &lt;- rhyme$checkedness == 0
 unchecked_types &lt;- unique(rhyme[unchecked, c(&quot;speaker&quot;, &quot;syllable.id&quot;)])
 
+open &lt;- rhyme$coda == 0
+open_types &lt;- unique(rhyme[open, c(&quot;speaker&quot;, &quot;syllable.id&quot;)])
+
+level_contour &lt;- rhyme$tone == &quot;22&quot; | rhyme$tone == &quot;44&quot;
+level_contour_types &lt;- unique(rhyme[level_contour, c(&quot;speaker&quot;, &quot;syllable.id&quot;)])
+
 speakers &lt;- sort(unique(rhyme$speaker))
 checked_counts &lt;- data.frame(
   speaker = speakers,
   checked_syllables = as.integer(table(factor(checked_types$speaker, levels = speakers))),
   unchecked_syllables = as.integer(table(factor(unchecked_types$speaker, levels = speakers))),
+  open_syllables = as.integer(table(factor(open_types$speaker, levels = speakers))),
+  level_contour_syllables = as.integer(table(factor(level_contour_types$speaker, levels = speakers))),
   checked_tokens = as.integer(table(factor(rhyme$speaker[checked], levels = speakers)))
 )
 knitr::kable(checked_counts)</code></pre>
 <table>
+<colgroup>
+<col width="8%" />
+<col width="18%" />
+<col width="20%" />
+<col width="15%" />
+<col width="24%" />
+<col width="15%" />
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">speaker</th>
 <th align="right">checked_syllables</th>
 <th align="right">unchecked_syllables</th>
+<th align="right">open_syllables</th>
+<th align="right">level_contour_syllables</th>
 <th align="right">checked_tokens</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td align="left">LQD</td>
-<td align="right">67</td>
-<td align="right">24</td>
-<td align="right">170</td>
+<td align="left">A</td>
+<td align="right">77</td>
+<td align="right">42</td>
+<td align="right">37</td>
+<td align="right">33</td>
+<td align="right">314</td>
 </tr>
 <tr class="even">
-<td align="left">LQF</td>
-<td align="right">71</td>
-<td align="right">11</td>
-<td align="right">250</td>
+<td align="left">B</td>
+<td align="right">77</td>
+<td align="right">40</td>
+<td align="right">36</td>
+<td align="right">31</td>
+<td align="right">321</td>
 </tr>
 <tr class="odd">
-<td align="left">LXG</td>
-<td align="right">68</td>
+<td align="left">C</td>
+<td align="right">67</td>
 <td align="right">24</td>
-<td align="right">219</td>
+<td align="right">20</td>
+<td align="right">16</td>
+<td align="right">170</td>
 </tr>
 </tbody>
 </table>
 </div>
-<div id="lxg-rhyme-duration-comparisons" class="section level2">
-<h2>LXG rhyme duration comparisons</h2>
+<div id="a-rhyme-duration-comparisons" class="section level2">
+<h2>A rhyme duration comparisons</h2>
 <p>Both comparisons use Welch t-tests with one mean duration per
 syllable ID. The <code>p</code> and <code>ʔ</code> codas are pooled.
 Open syllables have coda <code>0</code> in the CSV.</p>
-<pre class="r"><code>lxg &lt;- subset(syllable_means, speaker == &quot;LXG&quot;)
-t_coda_lxg &lt;- subset(lxg, checkedness == 1 &amp; coda == &quot;t&quot;)$mean_duration
+<pre class="r"><code>A &lt;- subset(syllable_means, speaker == &quot;A&quot;)
+t_coda_A &lt;- subset(A, checkedness == 1 &amp; coda == &quot;t&quot;)$mean_duration
 # \u0294 = ʔ
-p_or_glottal_lxg &lt;- subset(lxg, checkedness == 1 &amp; coda %in% c(&quot;p&quot;, &quot;\u0294&quot;))$mean_duration
-open_coda_lxg &lt;- subset(lxg, checkedness == 0 &amp; coda == &quot;0&quot;)$mean_duration</code></pre>
+p_or_glottal_A &lt;- subset(A, checkedness == 1 &amp; coda %in% c(&quot;p&quot;, &quot;\u0294&quot;))$mean_duration
+open_coda_A &lt;- subset(A, checkedness == 0 &amp; coda == &quot;0&quot;)$mean_duration
+level_contour_A &lt;- subset(A, tone == &quot;44&quot; | tone == &quot;22&quot;)$mean_duration</code></pre>
 <div id="t-versus-pʔ" class="section level3">
 <h3>t versus p/ʔ</h3>
-<p>The groups contain 19 and 49 syllables, respectively.</p>
+<p>The groups contain 21 and 56 syllables, respectively.</p>
 <p>The one-sided alternative is that the mean duration for
 <code>t</code> is more than 60 ms shorter than the mean for
 <code>p/ʔ</code>. The test uses a null boundary of −0.060 seconds for
 the difference in that order.</p>
-<pre class="r"><code>t.test(t_coda_lxg, p_or_glottal_lxg, alternative = &quot;less&quot;, mu = -0.060)</code></pre>
+<pre class="r"><code>t.test(t_coda_A, p_or_glottal_A, alternative = &quot;less&quot;, mu = -0.060)</code></pre>
 <pre><code>## 
 ##  Welch Two Sample t-test
 ## 
-## data:  t_coda_lxg and p_or_glottal_lxg
-## t = -2.289, df = 28.096, p-value = 0.0149
+## data:  t_coda_A and p_or_glottal_A
+## t = -2.1982, df = 37.423, p-value = 0.0171
 ## alternative hypothesis: true difference in means is less than -0.06
 ## 95 percent confidence interval:
-##         -Inf -0.07073143
+##         -Inf -0.06878043
 ## sample estimates:
 ## mean of x mean of y 
-## 0.1528793 0.2546521</code></pre>
+## 0.1521322 0.2498607</code></pre>
 </div>
 <div id="pʔ-versus-open-syllables" class="section level3">
 <h3>p/ʔ versus open syllables</h3>
-<p>The groups contain 49 and 20 syllables, respectively. The alternative
+<p>The groups contain 56 and 37 syllables, respectively. The alternative
 hypothesis is that the mean difference (<code>p/ʔ</code> minus open)
 falls strictly between −30 and +30 ms. Both one-sided Welch tests must
 have p-values below 0.05 to conclude equivalence.</p>
 <pre class="r"><code>margin &lt;- 0.030
-lower_test &lt;- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = &quot;greater&quot;, mu = -margin)
-upper_test &lt;- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = &quot;less&quot;, mu = margin)
+lower_test &lt;- t.test(p_or_glottal_A, open_coda_A, alternative = &quot;greater&quot;, mu = -margin)
+upper_test &lt;- t.test(p_or_glottal_A, open_coda_A, alternative = &quot;less&quot;, mu = margin)
 
 equivalence_results &lt;- data.frame(
-  mean_difference = mean(p_or_glottal_lxg) - mean(open_coda_lxg),
+  mean_difference = mean(p_or_glottal_A) - mean(open_coda_A),
   p_above_lower_bound = lower_test$p.value,
   p_below_upper_bound = upper_test$p.value,
   equivalence_p_value = max(lower_test$p.value, upper_test$p.value)
@@ -526,34 +551,46 @@ knitr::kable(equivalence_results)</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td align="right">-0.0280053</td>
-<td align="right">0.4602221</td>
-<td align="right">0.0033536</td>
-<td align="right">0.4602221</td>
+<td align="right">-0.0643609</td>
+<td align="right">0.9780772</td>
+<td align="right">2e-07</td>
+<td align="right">0.9780772</td>
 </tr>
 </tbody>
 </table>
+<pre class="r"><code>t.test(p_or_glottal_A, open_coda_A)</code></pre>
+<pre><code>## 
+##  Welch Two Sample t-test
+## 
+## data:  p_or_glottal_A and open_coda_A
+## t = -3.8488, df = 66.274, p-value = 0.0002696
+## alternative hypothesis: true difference in means is not equal to 0
+## 95 percent confidence interval:
+##  -0.09774566 -0.03097614
+## sample estimates:
+## mean of x mean of y 
+## 0.2498607 0.3142216</code></pre>
 </div>
 </div>
-<div id="lqf-rhyme-duration-comparisons" class="section level2">
-<h2>LQF rhyme duration comparisons</h2>
+<div id="b-rhyme-duration-comparisons" class="section level2">
+<h2>B rhyme duration comparisons</h2>
 <p>These comparisons use one mean duration per syllable ID, with
 <code>p</code> and <code>ʔ</code> pooled and coda <code>0</code> marking
 open syllables.</p>
-<pre class="r"><code>lqf &lt;- subset(syllable_means, speaker == &quot;LQF&quot;)
-t_coda_lqf &lt;- subset(lqf, checkedness == 1 &amp; coda == &quot;t&quot;)$mean_duration
+<pre class="r"><code>B &lt;- subset(syllable_means, speaker == &quot;B&quot;)
+t_coda_B &lt;- subset(B, checkedness == 1 &amp; coda == &quot;t&quot;)$mean_duration
 # \u0294 = ʔ
-p_or_glottal_lqf &lt;- subset(lqf, checkedness == 1 &amp; coda %in% c(&quot;p&quot;, &quot;\u0294&quot;))$mean_duration
-open_coda_lqf &lt;- subset(lqf, checkedness == 0 &amp; coda == &quot;0&quot;)$mean_duration</code></pre>
+p_or_glottal_B &lt;- subset(B, checkedness == 1 &amp; coda %in% c(&quot;p&quot;, &quot;\u0294&quot;))$mean_duration
+open_coda_B &lt;- subset(B, checkedness == 0 &amp; coda == &quot;0&quot;)$mean_duration</code></pre>
 <div id="t-versus-pʔ-1" class="section level3">
 <h3>t versus p/ʔ</h3>
-<p>The groups contain 20 and 51 syllables, respectively. The one-sided
+<p>The groups contain 22 and 55 syllables, respectively. The one-sided
 Welch test asks whether the mean for <code>t</code> is more than 60 ms
 shorter than the mean for <code>p/ʔ</code>.</p>
 </div>
 <div id="pʔ-versus-open-syllables-1" class="section level3">
 <h3>p/ʔ versus open syllables</h3>
-<p>The groups contain 51 and 10 syllables, respectively. The equivalence
+<p>The groups contain 55 and 36 syllables, respectively. The equivalence
 test asks whether the mean difference (<code>p/ʔ</code> minus open)
 falls strictly between −30 and +30 ms. Both one-sided Welch tests must
 have p-values below 0.05 to conclude equivalence.</p>
@@ -561,61 +598,61 @@ have p-values below 0.05 to conclude equivalence.</p>
 </div>
 <div id="linear-mixed-effects-model-of-rhyme-duration" class="section level2">
 <h2>Linear mixed-effects model of rhyme duration</h2>
-<p>The model uses individual rhyme durations in seconds. Speaker, tone,
-and coda enter as categorical fixed effects. Random intercepts account
-for repeated tokens of the same syllable ID and for tokens from the same
-recording file. The reference levels are LXG, H tone, and <code>t</code>
-coda.</p>
+<p>The models use one mean rhyme duration in seconds per speaker and
+syllable ID, averaging that speaker’s tokens across recording files.
+Each speaker–syllable mean receives equal weight. Speaker, tone, and
+coda enter as categorical fixed effects. A syllable ID random intercept
+accounts for the same syllable appearing across speakers. The reference
+levels are A, H tone, and <code>t</code> coda.</p>
 <p>In this dataset, H and L occur with a separate set of codas from the
 numbered tones. This overlap pattern prevents the model from estimating
 all tone and coda contrasts independently. The fixed-effect table shows
 any dropped coefficients as <code>NA</code>.</p>
 <pre class="r"><code>model_data &lt;- transform(
-  rhyme,
-  speaker = relevel(factor(speaker), ref = &quot;LXG&quot;),
+  syllable_means,
+  speaker = relevel(factor(speaker), ref = &quot;A&quot;),
   tone = relevel(factor(tone), ref = &quot;H&quot;),
   coda = relevel(factor(coda), ref = &quot;t&quot;)
 )
 
 rhyme_model &lt;- lme4::lmer(
-  duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename),
+  mean_duration ~ speaker + tone + coda + (1 | syllable.id),
   data = model_data
 )</code></pre>
 <pre><code>## fixed-effect model matrix is rank deficient so dropping 1 column / coefficient</code></pre>
 <pre class="r"><code>summary(rhyme_model)</code></pre>
 <pre><code>## Linear mixed model fit by REML [&#39;lmerMod&#39;]
-## Formula: duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename)
+## Formula: mean_duration ~ speaker + tone + coda + (1 | syllable.id)
 ##    Data: model_data
 ## 
-## REML criterion at convergence: -1838.5
+## REML criterion at convergence: -777.8
 ## 
 ## Scaled residuals: 
 ##     Min      1Q  Median      3Q     Max 
-## -2.6653 -0.6143 -0.0991  0.4786  4.7367 
+## -3.0555 -0.5307 -0.0423  0.5122  3.1941 
 ## 
 ## Random effects:
-##  Groups      Name        Variance  Std.Dev.
-##  syllable.id (Intercept) 0.0025052 0.05005 
-##  filename    (Intercept) 0.0004478 0.02116 
-##  Residual                0.0040188 0.06339 
-## Number of obs: 783, groups:  syllable.id, 126; filename, 10
+##  Groups      Name        Variance Std.Dev.
+##  syllable.id (Intercept) 0.002548 0.05048 
+##  Residual                0.002605 0.05103 
+## Number of obs: 327, groups:  syllable.id, 159
 ## 
 ## Fixed effects:
 ##              Estimate Std. Error t value
-## (Intercept)  0.167250   0.016753   9.983
-## speakerLQD  -0.031149   0.018134  -1.718
-## speakerLQF  -0.020609   0.019654  -1.049
-## tone21       0.210258   0.068206   3.083
-## tone213      0.145774   0.039121   3.726
-## tone22       0.150583   0.034231   4.399
-## tone31       0.122450   0.068461   1.789
-## tone44       0.133236   0.033810   3.941
-## tone53       0.096623   0.044291   2.182
-## toneL        0.008296   0.013189   0.629
-## coda0       -0.027202   0.031110  -0.874
-## codan       -0.063419   0.061891  -1.025
-## codap        0.098883   0.021827   4.530
-## codaʔ        0.067911   0.014694   4.622</code></pre>
+## (Intercept)  0.157740   0.013551  11.640
+## speakerB    -0.015587   0.007089  -2.199
+## speakerC    -0.044327   0.007651  -5.794
+## tone21       0.263718   0.050726   5.199
+## tone213      0.146085   0.036204   4.035
+## tone22       0.206113   0.029627   6.957
+## tone31       0.123705   0.077626   1.594
+## tone44       0.182188   0.029202   6.239
+## tone53       0.121655   0.041647   2.921
+## toneL        0.010987   0.013784   0.797
+## coda0       -0.029872   0.026205  -1.140
+## codan       -0.040431   0.053211  -0.760
+## codap        0.117372   0.023222   5.054
+## codaʔ        0.078639   0.015420   5.100</code></pre>
 <pre><code>## 
 ## Correlation matrix not shown by default, as p = 14 &gt; 12.
 ## Use print(x, correlation=TRUE)  or
@@ -639,51 +676,51 @@ coefficients</caption>
 <tbody>
 <tr class="odd">
 <td align="left">(Intercept)</td>
-<td align="right">0.1672501</td>
+<td align="right">0.1577399</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD</td>
-<td align="right">-0.0311495</td>
+<td align="left">speakerB</td>
+<td align="right">-0.0155871</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF</td>
-<td align="right">-0.0206093</td>
+<td align="left">speakerC</td>
+<td align="right">-0.0443273</td>
 </tr>
 <tr class="even">
 <td align="left">tone21</td>
-<td align="right">0.2102583</td>
+<td align="right">0.2637178</td>
 </tr>
 <tr class="odd">
 <td align="left">tone213</td>
-<td align="right">0.1457744</td>
+<td align="right">0.1460851</td>
 </tr>
 <tr class="even">
 <td align="left">tone22</td>
-<td align="right">0.1505831</td>
+<td align="right">0.2061135</td>
 </tr>
 <tr class="odd">
 <td align="left">tone31</td>
-<td align="right">0.1224496</td>
+<td align="right">0.1237048</td>
 </tr>
 <tr class="even">
 <td align="left">tone44</td>
-<td align="right">0.1332361</td>
+<td align="right">0.1821876</td>
 </tr>
 <tr class="odd">
 <td align="left">tone53</td>
-<td align="right">0.0966228</td>
+<td align="right">0.1216546</td>
 </tr>
 <tr class="even">
 <td align="left">toneL</td>
-<td align="right">0.0082957</td>
+<td align="right">0.0109869</td>
 </tr>
 <tr class="odd">
 <td align="left">coda0</td>
-<td align="right">-0.0272019</td>
+<td align="right">-0.0298717</td>
 </tr>
 <tr class="even">
 <td align="left">codan</td>
-<td align="right">-0.0634186</td>
+<td align="right">-0.0404308</td>
 </tr>
 <tr class="odd">
 <td align="left">codaŋ</td>
@@ -691,11 +728,11 @@ coefficients</caption>
 </tr>
 <tr class="even">
 <td align="left">codap</td>
-<td align="right">0.0988833</td>
+<td align="right">0.1173724</td>
 </tr>
 <tr class="odd">
 <td align="left">codaʔ</td>
-<td align="right">0.0679106</td>
+<td align="right">0.0786392</td>
 </tr>
 </tbody>
 </table>
@@ -705,57 +742,56 @@ coefficients</caption>
 adjusting for tone. It adds the speaker-by-coda interaction to the
 additive model.</p>
 <pre class="r"><code>speaker_coda_model &lt;- update(rhyme_model, . ~ . + speaker:coda)</code></pre>
-<pre><code>## fixed-effect model matrix is rank deficient so dropping 3 columns / coefficients</code></pre>
+<pre><code>## fixed-effect model matrix is rank deficient so dropping 2 columns / coefficients</code></pre>
 <pre class="r"><code>summary(speaker_coda_model)</code></pre>
 <pre><code>## Linear mixed model fit by REML [&#39;lmerMod&#39;]
 ## Formula: 
-## duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename) +  
-##     speaker:coda
+## mean_duration ~ speaker + tone + coda + (1 | syllable.id) + speaker:coda
 ##    Data: model_data
 ## 
-## REML criterion at convergence: -1805.2
+## REML criterion at convergence: -736.9
 ## 
 ## Scaled residuals: 
 ##     Min      1Q  Median      3Q     Max 
-## -2.5942 -0.5947 -0.0792  0.5005  4.4566 
+## -2.9355 -0.5093 -0.0632  0.4848  3.1886 
 ## 
 ## Random effects:
-##  Groups      Name        Variance  Std.Dev.
-##  syllable.id (Intercept) 0.0025133 0.05013 
-##  filename    (Intercept) 0.0004789 0.02188 
-##  Residual                0.0039868 0.06314 
-## Number of obs: 783, groups:  syllable.id, 126; filename, 10
+##  Groups      Name        Variance Std.Dev.
+##  syllable.id (Intercept) 0.002519 0.05019 
+##  Residual                0.002650 0.05148 
+## Number of obs: 327, groups:  syllable.id, 159
 ## 
 ## Fixed effects:
-##                   Estimate Std. Error t value
-## (Intercept)       0.153216   0.017782   8.616
-## speakerLQD       -0.019098   0.021230  -0.900
-## speakerLQF        0.007118   0.022200   0.321
-## tone21            0.222125   0.071389   3.111
-## tone213           0.159918   0.042659   3.749
-## tone22            0.166799   0.038607   4.320
-## tone31            0.141608   0.071556   1.979
-## tone44            0.145707   0.039432   3.695
-## tone53            0.108239   0.048521   2.231
-## toneL             0.008382   0.013201   0.635
-## coda0            -0.022828   0.036542  -0.625
-## codan            -0.075127   0.064798  -1.159
-## codap             0.119041   0.024230   4.913
-## codaʔ             0.088724   0.017131   5.179
-## speakerLQD:coda0 -0.021074   0.022321  -0.944
-## speakerLQF:coda0 -0.027661   0.021629  -1.279
-## speakerLQD:codaŋ  0.017544   0.053118   0.330
-## speakerLQF:codaŋ -0.116717   0.056534  -2.065
-## speakerLQD:codap -0.024909   0.023134  -1.077
-## speakerLQF:codap -0.036389   0.019454  -1.871
-## speakerLQD:codaʔ -0.016020   0.015418  -1.039
-## speakerLQF:codaʔ -0.040420   0.014139  -2.859</code></pre>
+##                 Estimate Std. Error t value
+## (Intercept)     0.148256   0.015840   9.360
+## speakerB       -0.004779   0.015979  -0.299
+## speakerC       -0.025097   0.016464  -1.524
+## tone21          0.253016   0.059540   4.250
+## tone213         0.173747   0.041418   4.195
+## tone22          0.226812   0.036919   6.144
+## tone31          0.161049   0.081504   1.976
+## tone44          0.201114   0.036320   5.537
+## tone53          0.140510   0.046947   2.993
+## toneL           0.010672   0.013768   0.775
+## coda0          -0.037134   0.033422  -1.111
+## codan          -0.106853   0.065727  -1.626
+## codap           0.129203   0.028004   4.614
+## codaʔ           0.089911   0.019019   4.727
+## speakerB:coda0 -0.006918   0.021220  -0.326
+## speakerC:coda0 -0.039828   0.024009  -1.659
+## speakerB:codan  0.133827   0.104580   1.280
+## speakerB:codaŋ -0.053563   0.049835  -1.075
+## speakerC:codaŋ -0.012137   0.054977  -0.221
+## speakerB:codap -0.010778   0.029563  -0.365
+## speakerC:codap -0.026325   0.029834  -0.882
+## speakerB:codaʔ -0.015830   0.019314  -0.820
+## speakerC:codaʔ -0.018661   0.020008  -0.933</code></pre>
 <pre><code>## 
-## Correlation matrix not shown by default, as p = 22 &gt; 12.
+## Correlation matrix not shown by default, as p = 23 &gt; 12.
 ## Use print(x, correlation=TRUE)  or
 ##     vcov(x)        if you need it</code></pre>
 <pre><code>## fit warnings:
-## fixed-effect model matrix is rank deficient so dropping 3 columns / coefficients</code></pre>
+## fixed-effect model matrix is rank deficient so dropping 2 columns / coefficients</code></pre>
 </div>
 <div id="speaker-by-tone" class="section level3">
 <h3>Speaker by tone</h3>
@@ -763,59 +799,58 @@ additive model.</p>
 adjusting for coda. It adds the speaker-by-tone interaction to the
 additive model.</p>
 <pre class="r"><code>speaker_tone_model &lt;- update(rhyme_model, . ~ . + speaker:tone)</code></pre>
-<pre><code>## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients</code></pre>
+<pre><code>## fixed-effect model matrix is rank deficient so dropping 4 columns / coefficients</code></pre>
 <pre class="r"><code>summary(speaker_tone_model)</code></pre>
 <pre><code>## Linear mixed model fit by REML [&#39;lmerMod&#39;]
 ## Formula: 
-## duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename) +  
-##     speaker:tone
+## mean_duration ~ speaker + tone + coda + (1 | syllable.id) + speaker:tone
 ##    Data: model_data
 ## 
-## REML criterion at convergence: -1797.7
+## REML criterion at convergence: -732.5
 ## 
 ## Scaled residuals: 
-##     Min      1Q  Median      3Q     Max 
-## -2.7526 -0.6050 -0.0933  0.4787  4.6768 
+##      Min       1Q   Median       3Q      Max 
+## -2.83282 -0.49541 -0.05455  0.47419  3.01592 
 ## 
 ## Random effects:
-##  Groups      Name        Variance  Std.Dev.
-##  syllable.id (Intercept) 0.0026027 0.05102 
-##  filename    (Intercept) 0.0005168 0.02273 
-##  Residual                0.0039912 0.06318 
-## Number of obs: 783, groups:  syllable.id, 126; filename, 10
+##  Groups      Name        Variance Std.Dev.
+##  syllable.id (Intercept) 0.002570 0.05070 
+##  Residual                0.002597 0.05096 
+## Number of obs: 327, groups:  syllable.id, 159
 ## 
 ## Fixed effects:
-##                     Estimate Std. Error t value
-## (Intercept)         0.160718   0.017610   9.127
-## speakerLQD         -0.016249   0.020216  -0.804
-## speakerLQF         -0.012308   0.021613  -0.569
-## tone21              0.216548   0.069336   3.123
-## tone213             0.146939   0.042024   3.497
-## tone22              0.167921   0.036886   4.552
-## tone31              0.114068   0.069722   1.636
-## tone44              0.139077   0.040180   3.461
-## tone53              0.111347   0.053059   2.099
-## toneL               0.024731   0.015442   1.602
-## coda0              -0.026241   0.031835  -0.824
-## codan              -0.042554   0.068611  -0.620
-## codap               0.098727   0.022158   4.456
-## codaʔ               0.067330   0.014914   4.515
-## speakerLQD:tone213 -0.029544   0.040811  -0.724
-## speakerLQF:tone213  0.036999   0.038113   0.971
-## speakerLQD:tone22  -0.019919   0.027356  -0.728
-## speakerLQF:tone22  -0.043308   0.027592  -1.570
-## speakerLQD:tone44  -0.009944   0.036342  -0.274
-## speakerLQF:tone44  -0.022072   0.069092  -0.319
-## speakerLQD:tone53  -0.010715   0.059464  -0.180
-## speakerLQF:tone53  -0.024344   0.037310  -0.652
-## speakerLQD:toneL   -0.033128   0.014154  -2.341
-## speakerLQF:toneL   -0.018700   0.012550  -1.490</code></pre>
+##                   Estimate Std. Error t value
+## (Intercept)       0.153679   0.014391  10.679
+## speakerB         -0.018235   0.010950  -1.665
+## speakerC         -0.025823   0.011322  -2.281
+## tone21            0.196270   0.072674   2.701
+## tone213           0.153859   0.039057   3.939
+## tone22            0.211868   0.032557   6.508
+## tone31            0.108068   0.077968   1.386
+## tone44            0.196682   0.031724   6.200
+## tone53            0.109917   0.056165   1.957
+## toneL             0.018539   0.016780   1.105
+## coda0            -0.028678   0.026361  -1.088
+## codan            -0.033388   0.057676  -0.579
+## codap             0.115911   0.023294   4.976
+## codaʔ             0.078074   0.015464   5.049
+## speakerB:tone21   0.088345   0.067219   1.314
+## speakerB:tone213  0.028738   0.047477   0.605
+## speakerC:tone213 -0.039876   0.042006  -0.949
+## speakerB:tone22   0.004417   0.024255   0.182
+## speakerC:tone22  -0.034650   0.028267  -1.226
+## speakerB:tone44  -0.012925   0.023099  -0.560
+## speakerC:tone44  -0.048445   0.030496  -1.589
+## speakerB:tone53   0.024218   0.053797   0.450
+## speakerC:tone53  -0.004183   0.058766  -0.071
+## speakerB:toneL    0.006483   0.016942   0.383
+## speakerC:toneL   -0.033347   0.017602  -1.895</code></pre>
 <pre><code>## 
-## Correlation matrix not shown by default, as p = 24 &gt; 12.
+## Correlation matrix not shown by default, as p = 25 &gt; 12.
 ## Use print(x, correlation=TRUE)  or
 ##     vcov(x)        if you need it</code></pre>
 <pre><code>## fit warnings:
-## fixed-effect model matrix is rank deficient so dropping 5 columns / coefficients</code></pre>
+## fixed-effect model matrix is rank deficient so dropping 4 columns / coefficients</code></pre>
 <p>The table shows which coefficients each interaction model can
 estimate. Dropped coefficients appear as <code>NA</code>.</p>
 <pre class="r"><code>knitr::kable(
@@ -834,51 +869,51 @@ estimate. Dropped coefficients appear as <code>NA</code>.</p>
 <tbody>
 <tr class="odd">
 <td align="left">(Intercept)</td>
-<td align="right">0.1532158</td>
+<td align="right">0.1482559</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD</td>
-<td align="right">-0.0190982</td>
+<td align="left">speakerB</td>
+<td align="right">-0.0047787</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF</td>
-<td align="right">0.0071184</td>
+<td align="left">speakerC</td>
+<td align="right">-0.0250966</td>
 </tr>
 <tr class="even">
 <td align="left">tone21</td>
-<td align="right">0.2221249</td>
+<td align="right">0.2530161</td>
 </tr>
 <tr class="odd">
 <td align="left">tone213</td>
-<td align="right">0.1599184</td>
+<td align="right">0.1737468</td>
 </tr>
 <tr class="even">
 <td align="left">tone22</td>
-<td align="right">0.1667994</td>
+<td align="right">0.2268122</td>
 </tr>
 <tr class="odd">
 <td align="left">tone31</td>
-<td align="right">0.1416081</td>
+<td align="right">0.1610487</td>
 </tr>
 <tr class="even">
 <td align="left">tone44</td>
-<td align="right">0.1457067</td>
+<td align="right">0.2011140</td>
 </tr>
 <tr class="odd">
 <td align="left">tone53</td>
-<td align="right">0.1082393</td>
+<td align="right">0.1405101</td>
 </tr>
 <tr class="even">
 <td align="left">toneL</td>
-<td align="right">0.0083825</td>
+<td align="right">0.0106725</td>
 </tr>
 <tr class="odd">
 <td align="left">coda0</td>
-<td align="right">-0.0228280</td>
+<td align="right">-0.0371344</td>
 </tr>
 <tr class="even">
 <td align="left">codan</td>
-<td align="right">-0.0751270</td>
+<td align="right">-0.1068530</td>
 </tr>
 <tr class="odd">
 <td align="left">codaŋ</td>
@@ -886,51 +921,51 @@ estimate. Dropped coefficients appear as <code>NA</code>.</p>
 </tr>
 <tr class="even">
 <td align="left">codap</td>
-<td align="right">0.1190409</td>
+<td align="right">0.1292027</td>
 </tr>
 <tr class="odd">
 <td align="left">codaʔ</td>
-<td align="right">0.0887240</td>
+<td align="right">0.0899106</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:coda0</td>
-<td align="right">-0.0210736</td>
+<td align="left">speakerB:coda0</td>
+<td align="right">-0.0069179</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:coda0</td>
-<td align="right">-0.0276613</td>
+<td align="left">speakerC:coda0</td>
+<td align="right">-0.0398279</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:codan</td>
+<td align="left">speakerB:codan</td>
+<td align="right">0.1338270</td>
+</tr>
+<tr class="odd">
+<td align="left">speakerC:codan</td>
 <td align="right">NA</td>
 </tr>
+<tr class="even">
+<td align="left">speakerB:codaŋ</td>
+<td align="right">-0.0535627</td>
+</tr>
 <tr class="odd">
-<td align="left">speakerLQF:codan</td>
-<td align="right">NA</td>
+<td align="left">speakerC:codaŋ</td>
+<td align="right">-0.0121370</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:codaŋ</td>
-<td align="right">0.0175438</td>
+<td align="left">speakerB:codap</td>
+<td align="right">-0.0107784</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:codaŋ</td>
-<td align="right">-0.1167165</td>
+<td align="left">speakerC:codap</td>
+<td align="right">-0.0263245</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:codap</td>
-<td align="right">-0.0249091</td>
+<td align="left">speakerB:codaʔ</td>
+<td align="right">-0.0158299</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:codap</td>
-<td align="right">-0.0363895</td>
-</tr>
-<tr class="even">
-<td align="left">speakerLQD:codaʔ</td>
-<td align="right">-0.0160196</td>
-</tr>
-<tr class="odd">
-<td align="left">speakerLQF:codaʔ</td>
-<td align="right">-0.0404200</td>
+<td align="left">speakerC:codaʔ</td>
+<td align="right">-0.0186614</td>
 </tr>
 </tbody>
 </table>
@@ -950,51 +985,51 @@ estimate. Dropped coefficients appear as <code>NA</code>.</p>
 <tbody>
 <tr class="odd">
 <td align="left">(Intercept)</td>
-<td align="right">0.1607184</td>
+<td align="right">0.1536789</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD</td>
-<td align="right">-0.0162490</td>
+<td align="left">speakerB</td>
+<td align="right">-0.0182351</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF</td>
-<td align="right">-0.0123084</td>
+<td align="left">speakerC</td>
+<td align="right">-0.0258226</td>
 </tr>
 <tr class="even">
 <td align="left">tone21</td>
-<td align="right">0.2165484</td>
+<td align="right">0.1962702</td>
 </tr>
 <tr class="odd">
 <td align="left">tone213</td>
-<td align="right">0.1469394</td>
+<td align="right">0.1538589</td>
 </tr>
 <tr class="even">
 <td align="left">tone22</td>
-<td align="right">0.1679211</td>
+<td align="right">0.2118684</td>
 </tr>
 <tr class="odd">
 <td align="left">tone31</td>
-<td align="right">0.1140681</td>
+<td align="right">0.1080679</td>
 </tr>
 <tr class="even">
 <td align="left">tone44</td>
-<td align="right">0.1390767</td>
+<td align="right">0.1966818</td>
 </tr>
 <tr class="odd">
 <td align="left">tone53</td>
-<td align="right">0.1113474</td>
+<td align="right">0.1099173</td>
 </tr>
 <tr class="even">
 <td align="left">toneL</td>
-<td align="right">0.0247311</td>
+<td align="right">0.0185390</td>
 </tr>
 <tr class="odd">
 <td align="left">coda0</td>
-<td align="right">-0.0262407</td>
+<td align="right">-0.0286785</td>
 </tr>
 <tr class="even">
 <td align="left">codan</td>
-<td align="right">-0.0425537</td>
+<td align="right">-0.0333879</td>
 </tr>
 <tr class="odd">
 <td align="left">codaŋ</td>
@@ -1002,73 +1037,72 @@ estimate. Dropped coefficients appear as <code>NA</code>.</p>
 </tr>
 <tr class="even">
 <td align="left">codap</td>
-<td align="right">0.0987265</td>
+<td align="right">0.1159111</td>
 </tr>
 <tr class="odd">
 <td align="left">codaʔ</td>
-<td align="right">0.0673298</td>
+<td align="right">0.0780736</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:tone21</td>
-<td align="right">NA</td>
+<td align="left">speakerB:tone21</td>
+<td align="right">0.0883453</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:tone21</td>
-<td align="right">NA</td>
-</tr>
-<tr class="even">
-<td align="left">speakerLQD:tone213</td>
-<td align="right">-0.0295438</td>
-</tr>
-<tr class="odd">
-<td align="left">speakerLQF:tone213</td>
-<td align="right">0.0369993</td>
-</tr>
-<tr class="even">
-<td align="left">speakerLQD:tone22</td>
-<td align="right">-0.0199185</td>
-</tr>
-<tr class="odd">
-<td align="left">speakerLQF:tone22</td>
-<td align="right">-0.0433085</td>
-</tr>
-<tr class="even">
-<td align="left">speakerLQD:tone31</td>
-<td align="right">NA</td>
-</tr>
-<tr class="odd">
-<td align="left">speakerLQF:tone31</td>
+<td align="left">speakerC:tone21</td>
 <td align="right">NA</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:tone44</td>
-<td align="right">-0.0099441</td>
+<td align="left">speakerB:tone213</td>
+<td align="right">0.0287380</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:tone44</td>
-<td align="right">-0.0220725</td>
+<td align="left">speakerC:tone213</td>
+<td align="right">-0.0398763</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:tone53</td>
-<td align="right">-0.0107152</td>
+<td align="left">speakerB:tone22</td>
+<td align="right">0.0044166</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:tone53</td>
-<td align="right">-0.0243435</td>
+<td align="left">speakerC:tone22</td>
+<td align="right">-0.0346495</td>
 </tr>
 <tr class="even">
-<td align="left">speakerLQD:toneL</td>
-<td align="right">-0.0331278</td>
+<td align="left">speakerB:tone31</td>
+<td align="right">NA</td>
 </tr>
 <tr class="odd">
-<td align="left">speakerLQF:toneL</td>
-<td align="right">-0.0186999</td>
+<td align="left">speakerC:tone31</td>
+<td align="right">NA</td>
+</tr>
+<tr class="even">
+<td align="left">speakerB:tone44</td>
+<td align="right">-0.0129253</td>
+</tr>
+<tr class="odd">
+<td align="left">speakerC:tone44</td>
+<td align="right">-0.0484451</td>
+</tr>
+<tr class="even">
+<td align="left">speakerB:tone53</td>
+<td align="right">0.0242185</td>
+</tr>
+<tr class="odd">
+<td align="left">speakerC:tone53</td>
+<td align="right">-0.0041831</td>
+</tr>
+<tr class="even">
+<td align="left">speakerB:toneL</td>
+<td align="right">0.0064828</td>
+</tr>
+<tr class="odd">
+<td align="left">speakerC:toneL</td>
+<td align="right">-0.0333468</td>
 </tr>
 </tbody>
 </table>
 <pre class="r"><code>ru_model &lt;- lme4::lmer(
-  duration ~ speaker * coda + speaker * tone +
-    (1 | syllable.id) + (1 | filename),
+  mean_duration ~ speaker * coda + speaker * tone + (1 | syllable.id),
   data = subset(model_data, checkedness == 1)
 )
 
@@ -1077,67 +1111,65 @@ ru_model &lt;- lmerTest::as_lmerModLmerTest(ru_model)
 summary(ru_model)</code></pre>
 <pre><code>## Linear mixed model fit by REML. t-tests use Satterthwaite&#39;s method [
 ## lmerModLmerTest]
-## Formula: duration ~ speaker * coda + speaker * tone + (1 | syllable.id) +  
-##     (1 | filename)
+## Formula: mean_duration ~ speaker * coda + speaker * tone + (1 | syllable.id)
 ##    Data: subset(model_data, checkedness == 1)
 ## 
-## REML criterion at convergence: -1517.6
+## REML criterion at convergence: -535.8
 ## 
 ## Scaled residuals: 
 ##     Min      1Q  Median      3Q     Max 
-## -2.6353 -0.5892 -0.1201  0.4689  4.5644 
+## -2.8131 -0.4840 -0.1046  0.4006  2.5010 
 ## 
 ## Random effects:
-##  Groups      Name        Variance  Std.Dev.
-##  syllable.id (Intercept) 0.0024780 0.04978 
-##  filename    (Intercept) 0.0004758 0.02181 
-##  Residual                0.0038751 0.06225 
-## Number of obs: 639, groups:  syllable.id, 82; filename, 10
+##  Groups      Name        Variance Std.Dev.
+##  syllable.id (Intercept) 0.002111 0.04595 
+##  Residual                0.002446 0.04945 
+## Number of obs: 221, groups:  syllable.id, 83
 ## 
 ## Fixed effects:
-##                    Estimate Std. Error         df t value Pr(&gt;|t|)    
-## (Intercept)        0.153922   0.017761  28.337290   8.666 1.86e-09 ***
-## speakerLQD        -0.016113   0.021437  10.056333  -0.752  0.46947    
-## speakerLQF         0.005342   0.022294   7.217296   0.240  0.81728    
-## codap              0.115947   0.024133 103.839163   4.804 5.25e-06 ***
-## codaʔ              0.085963   0.017124 127.935378   5.020 1.69e-06 ***
-## toneL              0.020582   0.015287 127.617220   1.346  0.18056    
-## speakerLQD:codap  -0.014914   0.023449 579.872083  -0.636  0.52502    
-## speakerLQF:codap  -0.033365   0.019626 579.182139  -1.700  0.08967 .  
-## speakerLQD:codaʔ  -0.009582   0.015624 574.933206  -0.613  0.53993    
-## speakerLQF:codaʔ  -0.038239   0.014433 583.535608  -2.649  0.00828 ** 
-## speakerLQD:toneL  -0.029571   0.014500 576.288799  -2.039  0.04186 *  
-## speakerLQF:toneL  -0.009933   0.012847 574.109236  -0.773  0.43973    
+##                  Estimate Std. Error         df t value Pr(&gt;|t|)    
+## (Intercept)      0.147134   0.015062 161.731194   9.768  &lt; 2e-16 ***
+## speakerB        -0.007178   0.015868 139.705123  -0.452   0.6517    
+## speakerC        -0.016999   0.016429 135.999207  -1.035   0.3027    
+## codap            0.126940   0.026509 155.036679   4.789 3.89e-06 ***
+## codaʔ            0.088241   0.018015 160.845259   4.898 2.34e-06 ***
+## toneL            0.016314   0.015939 158.348464   1.023   0.3076    
+## speakerB:codap  -0.014384   0.029086 137.340005  -0.495   0.6217    
+## speakerC:codap  -0.019135   0.029053 135.965427  -0.659   0.5112    
+## speakerB:codaʔ  -0.017762   0.018913 137.715664  -0.939   0.3493    
+## speakerC:codaʔ  -0.012635   0.019551 136.047845  -0.646   0.5192    
+## speakerB:toneL   0.009922   0.016938 137.047002   0.586   0.5590    
+## speakerC:toneL  -0.030685   0.017447 136.905332  -1.759   0.0809 .  
 ## ---
 ## Signif. codes:  0 &#39;***&#39; 0.001 &#39;**&#39; 0.01 &#39;*&#39; 0.05 &#39;.&#39; 0.1 &#39; &#39; 1</code></pre>
 <pre><code>## Warning in abbreviate(rn, minlength = 11): abbreviate used with non-ASCII chars</code></pre>
 <pre><code>## 
 ## Correlation of Fixed Effects:</code></pre>
 <pre><code>## Warning in abbreviate(rn, minlength = 6): abbreviate used with non-ASCII chars</code></pre>
-<pre><code>##             (Intr) spkLQD spkLQF codap  codaʔ  toneL  spLQD: spLQF: sLQD:ʔ
-## speakerLQD  -0.506                                                        
-## speakerLQF  -0.495  0.405                                                 
-## codap       -0.380  0.115  0.114                                          
-## codaʔ       -0.522  0.138  0.138  0.487                                   
-## toneL       -0.180  0.051  0.049 -0.213 -0.236                            
-## spkrLQD:cdp  0.140 -0.254 -0.112 -0.347 -0.184  0.084                     
-## spkrLQF:cdp  0.185 -0.149 -0.266 -0.383 -0.223  0.091  0.385              
-## spkrLQD:cdʔ  0.190 -0.386 -0.152 -0.199 -0.428  0.114  0.459  0.241       
-## spkrLQF:cdʔ  0.212 -0.170 -0.324 -0.218 -0.476  0.124  0.216  0.488  0.500
-## spkrLQD:tnL  0.062 -0.160 -0.044  0.083  0.105 -0.413 -0.229 -0.103 -0.229
-## spkrLQF:tnL  0.072 -0.057 -0.123  0.090  0.126 -0.470 -0.096 -0.203 -0.126
-##             sLQF:ʔ sLQD:L
-## speakerLQD               
-## speakerLQF               
+<pre><code>##             (Intr) spekrB spekrC codap  codaʔ  toneL  spkrB: spkrC: spkB:ʔ
+## speakerB    -0.545                                                        
+## speakerC    -0.503  0.489                                                 
+## codap       -0.479  0.259  0.240                                          
+## codaʔ       -0.732  0.396  0.366  0.493                                   
+## toneL       -0.247  0.139  0.127 -0.220 -0.212                            
+## speakrB:cdp  0.249 -0.453 -0.223 -0.497 -0.254  0.108                     
+## speakrC:cdp  0.239 -0.232 -0.479 -0.493 -0.246  0.109  0.445              
+## speakrB:cdʔ  0.397 -0.733 -0.357 -0.266 -0.541  0.111  0.471  0.238       
+## speakrC:cdʔ  0.368 -0.358 -0.728 -0.249 -0.509  0.111  0.230  0.471  0.491
+## speakrB:tnL  0.138 -0.257 -0.124  0.111  0.109 -0.525 -0.219 -0.102 -0.198
+## speakrC:tnL  0.127 -0.124 -0.272  0.109  0.110 -0.502 -0.103 -0.165 -0.099
+##             spkC:ʔ spkB:L
+## speakerB                 
+## speakerC                 
 ## codap                    
 ## codaʔ                    
 ## toneL                    
-## spkrLQD:cdp              
-## spkrLQF:cdp              
-## spkrLQD:cdʔ              
-## spkrLQF:cdʔ              
-## spkrLQD:tnL -0.117       
-## spkrLQF:tnL -0.256  0.482</code></pre>
+## speakrB:cdp              
+## speakrC:cdp              
+## speakrB:cdʔ              
+## speakrC:cdʔ              
+## speakrB:tnL -0.099       
+## speakrC:tnL -0.186  0.479</code></pre>
 </div>
 </div>
 

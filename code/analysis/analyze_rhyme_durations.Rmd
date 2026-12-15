@@ -50,105 +50,118 @@ checked_types <- unique(rhyme[checked, c("speaker", "syllable.id")])
 unchecked <- rhyme$checkedness == 0
 unchecked_types <- unique(rhyme[unchecked, c("speaker", "syllable.id")])
 
+open <- rhyme$coda == 0
+open_types <- unique(rhyme[open, c("speaker", "syllable.id")])
+
+level_contour <- rhyme$tone == "22" | rhyme$tone == "44"
+level_contour_types <- unique(rhyme[level_contour, c("speaker", "syllable.id")])
+
 speakers <- sort(unique(rhyme$speaker))
 checked_counts <- data.frame(
   speaker = speakers,
   checked_syllables = as.integer(table(factor(checked_types$speaker, levels = speakers))),
   unchecked_syllables = as.integer(table(factor(unchecked_types$speaker, levels = speakers))),
+  open_syllables = as.integer(table(factor(open_types$speaker, levels = speakers))),
+  level_contour_syllables = as.integer(table(factor(level_contour_types$speaker, levels = speakers))),
   checked_tokens = as.integer(table(factor(rhyme$speaker[checked], levels = speakers)))
 )
 knitr::kable(checked_counts)
 ```
 
-## LXG rhyme duration comparisons
+## A rhyme duration comparisons
 
 Both comparisons use Welch t-tests with one mean duration per syllable ID. The `p` and `ʔ` codas are pooled. Open syllables have coda `0` in the CSV.
 
-```{r lxg-groups}
-lxg <- subset(syllable_means, speaker == "LXG")
-t_coda_lxg <- subset(lxg, checkedness == 1 & coda == "t")$mean_duration
+```{r A-groups}
+A <- subset(syllable_means, speaker == "A")
+t_coda_A <- subset(A, checkedness == 1 & coda == "t")$mean_duration
 # \u0294 = ʔ
-p_or_glottal_lxg <- subset(lxg, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
-open_coda_lxg <- subset(lxg, checkedness == 0 & coda == "0")$mean_duration
+p_or_glottal_A <- subset(A, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
+open_coda_A <- subset(A, checkedness == 0 & coda == "0")$mean_duration
+level_contour_A <- subset(A, tone == "44" | tone == "22")$mean_duration
 ```
 
 ### t versus p/ʔ
 
-The groups contain `r length(t_coda_lxg)` and `r length(p_or_glottal_lxg)` syllables, respectively.
+The groups contain `r length(t_coda_A)` and `r length(p_or_glottal_A)` syllables, respectively.
 
 The one-sided alternative is that the mean duration for `t` is more than 60 ms shorter than the mean for `p/ʔ`. The test uses a null boundary of −0.060 seconds for the difference in that order.
 
-```{r t-vs-p-glottal-lxg}
-t.test(t_coda_lxg, p_or_glottal_lxg, alternative = "less", mu = -0.060)
+```{r t-vs-p-glottal-A}
+t.test(t_coda_A, p_or_glottal_A, alternative = "less", mu = -0.060)
 ```
 
 ### p/ʔ versus open syllables
 
-The groups contain `r length(p_or_glottal_lxg)` and `r length(open_coda_lxg)` syllables, respectively. The alternative hypothesis is that the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
+The groups contain `r length(p_or_glottal_A)` and `r length(open_coda_A)` syllables, respectively. The alternative hypothesis is that the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
 
-```{r p-glottal-vs-open-lxg}
+```{r p-glottal-vs-open-A}
 margin <- 0.030
-lower_test <- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = "greater", mu = -margin)
-upper_test <- t.test(p_or_glottal_lxg, open_coda_lxg, alternative = "less", mu = margin)
+lower_test <- t.test(p_or_glottal_A, open_coda_A, alternative = "greater", mu = -margin)
+upper_test <- t.test(p_or_glottal_A, open_coda_A, alternative = "less", mu = margin)
 
 equivalence_results <- data.frame(
-  mean_difference = mean(p_or_glottal_lxg) - mean(open_coda_lxg),
+  mean_difference = mean(p_or_glottal_A) - mean(open_coda_A),
   p_above_lower_bound = lower_test$p.value,
   p_below_upper_bound = upper_test$p.value,
   equivalence_p_value = max(lower_test$p.value, upper_test$p.value)
 )
 knitr::kable(equivalence_results)
+
+t.test(p_or_glottal_A, open_coda_A)
 ```
 
-## LQF rhyme duration comparisons
+## B rhyme duration comparisons
 
 These comparisons use one mean duration per syllable ID, with `p` and `ʔ` pooled and coda `0` marking open syllables.
 
-```{r lqf-groups}
-lqf <- subset(syllable_means, speaker == "LQF")
-t_coda_lqf <- subset(lqf, checkedness == 1 & coda == "t")$mean_duration
+```{r B-groups}
+B <- subset(syllable_means, speaker == "B")
+t_coda_B <- subset(B, checkedness == 1 & coda == "t")$mean_duration
 # \u0294 = ʔ
-p_or_glottal_lqf <- subset(lqf, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
-open_coda_lqf <- subset(lqf, checkedness == 0 & coda == "0")$mean_duration
+p_or_glottal_B <- subset(B, checkedness == 1 & coda %in% c("p", "\u0294"))$mean_duration
+open_coda_B <- subset(B, checkedness == 0 & coda == "0")$mean_duration
 ```
 
 ### t versus p/ʔ
 
-The groups contain `r length(t_coda_lqf)` and `r length(p_or_glottal_lqf)` syllables, respectively. The one-sided Welch test asks whether the mean for `t` is more than 60 ms shorter than the mean for `p/ʔ`.
+The groups contain `r length(t_coda_B)` and `r length(p_or_glottal_B)` syllables, respectively. The one-sided Welch test asks whether the mean for `t` is more than 60 ms shorter than the mean for `p/ʔ`.
 
-```{r lqf-t-vs-p-glottal, ref.label="t-vs-p-glottal"}
-t.test(t_coda_lqf, p_or_glottal_lqf, alternative = "less", mu = -0.060)
-t.test(t_coda_lqf, p_or_glottal_lqf)
+```{r B-t-vs-p-glottal, ref.label="t-vs-p-glottal"}
+t.test(t_coda_B, p_or_glottal_B, alternative = "less", mu = -0.060)
+t.test(t_coda_B, p_or_glottal_B)
 ```
 
 ### p/ʔ versus open syllables
 
-The groups contain `r length(p_or_glottal_lqf)` and `r length(open_coda_lqf)` syllables, respectively. The equivalence test asks whether the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
+The groups contain `r length(p_or_glottal_B)` and `r length(open_coda_B)` syllables, respectively. The equivalence test asks whether the mean difference (`p/ʔ` minus open) falls strictly between −30 and +30 ms. Both one-sided Welch tests must have p-values below 0.05 to conclude equivalence.
 
-```{r lqf-p-glottal-vs-open, ref.label="p-glottal-vs-open"}
+```{r B-p-glottal-vs-open, ref.label="p-glottal-vs-open"}
 margin <- 0.030
-lower_test <- t.test(p_or_glottal_lqf, open_coda_lqf, alternative = "greater", mu = -margin)
-upper_test <- t.test(p_or_glottal_lqf, open_coda_lqf, alternative = "less", mu = margin)
+lower_test <- t.test(p_or_glottal_B, open_coda_B, alternative = "greater", mu = -margin)
+upper_test <- t.test(p_or_glottal_B, open_coda_B, alternative = "less", mu = margin)
 
 equivalence_results <- data.frame(
-  mean_difference = mean(p_or_glottal_lqf) - mean(open_coda_lqf),
+  mean_difference = mean(p_or_glottal_B) - mean(open_coda_B),
   p_above_lower_bound = lower_test$p.value,
   p_below_upper_bound = upper_test$p.value,
   equivalence_p_value = max(lower_test$p.value, upper_test$p.value)
 )
 knitr::kable(equivalence_results)
+
+t.test(p_or_glottal_B, open_coda_B)
 ```
 
 ## Linear mixed-effects model of rhyme duration
 
-The models use one mean rhyme duration in seconds per speaker and syllable ID, averaging that speaker's tokens across recording files. Each speaker–syllable mean receives equal weight. Speaker, tone, and coda enter as categorical fixed effects. A syllable ID random intercept accounts for the same syllable appearing across speakers. The reference levels are LXG, H tone, and `t` coda.
+The models use one mean rhyme duration in seconds per speaker and syllable ID, averaging that speaker's tokens across recording files. Each speaker–syllable mean receives equal weight. Speaker, tone, and coda enter as categorical fixed effects. A syllable ID random intercept accounts for the same syllable appearing across speakers. The reference levels are A, H tone, and `t` coda.
 
 In this dataset, H and L occur with a separate set of codas from the numbered tones. This overlap pattern prevents the model from estimating all tone and coda contrasts independently. The fixed-effect table shows any dropped coefficients as `NA`.
 
 ```{r rhyme-duration-mixed-model}
 model_data <- transform(
   syllable_means,
-  speaker = relevel(factor(speaker), ref = "LXG"),
+  speaker = relevel(factor(speaker), ref = "A"),
   tone = relevel(factor(tone), ref = "H"),
   coda = relevel(factor(coda), ref = "t")
 )

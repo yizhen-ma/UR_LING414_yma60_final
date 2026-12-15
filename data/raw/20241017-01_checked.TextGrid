@@ -1,0 +1,4492 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 913.84 
+tiers? <exists> 
+size = 8 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "consultant-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 381 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.14 
+            text = "" 
+        intervals [2]:
+            xmin = 0.14 
+            xmax = 3.496 
+            text = "" 
+        intervals [3]:
+            xmin = 3.496 
+            xmax = 4.68 
+            text = "" 
+        intervals [4]:
+            xmin = 4.68 
+            xmax = 6.201 
+            text = "" 
+        intervals [5]:
+            xmin = 6.201 
+            xmax = 14.633 
+            text = "" 
+        intervals [6]:
+            xmin = 14.633 
+            xmax = 15.677 
+            text = "ŋɔ22" 
+        intervals [7]:
+            xmin = 15.677 
+            xmax = 20.411 
+            text = "" 
+        intervals [8]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "ŋɔ213" 
+        intervals [9]:
+            xmin = 21.494 
+            xmax = 22.061 
+            text = "" 
+        intervals [10]:
+            xmin = 22.061 
+            xmax = 22.573 
+            text = "" 
+        intervals [11]:
+            xmin = 22.573 
+            xmax = 24.083 
+            text = "" 
+        intervals [12]:
+            xmin = 24.083 
+            xmax = 24.564 
+            text = "" 
+        intervals [13]:
+            xmin = 24.564 
+            xmax = 28.333 
+            text = "" 
+        intervals [14]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "ŋɔ22" 
+        intervals [15]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [16]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "ŋɔ213" 
+        intervals [17]:
+            xmin = 30.996 
+            xmax = 33.947 
+            text = "" 
+        intervals [18]:
+            xmin = 33.947 
+            xmax = 41.472 
+            text = "" 
+        intervals [19]:
+            xmin = 41.472 
+            xmax = 42.754 
+            text = "" 
+        intervals [20]:
+            xmin = 42.754 
+            xmax = 46.581 
+            text = "" 
+        intervals [21]:
+            xmin = 46.581 
+            xmax = 49.881 
+            text = "" 
+        intervals [22]:
+            xmin = 49.881 
+            xmax = 53.874 
+            text = "" 
+        intervals [23]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "ŋɔu22" 
+        intervals [24]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [25]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "ŋɔu22" 
+        intervals [26]:
+            xmin = 57.159 
+            xmax = 62.097 
+            text = "" 
+        intervals [27]:
+            xmin = 62.097 
+            xmax = 62.747 
+            text = "不像！" 
+        intervals [28]:
+            xmin = 62.747 
+            xmax = 66.771 
+            text = "" 
+        intervals [29]:
+            xmin = 66.771 
+            xmax = 71.007 
+            text = "'ŋɔoŋ33',有点鼻音的感觉" 
+        intervals [30]:
+            xmin = 71.007 
+            xmax = 71.222 
+            text = "" 
+        intervals [31]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "ŋɔu22" 
+        intervals [32]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [33]:
+            xmin = 94.843 
+            xmax = 95.882 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [34]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [35]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "kʰi21" 
+        intervals [36]:
+            xmin = 97.613 
+            xmax = 98.785 
+            text = "" 
+        intervals [37]:
+            xmin = 98.785 
+            xmax = 100.565 
+            text = "kʰi21 要长一点" 
+        intervals [38]:
+            xmin = 100.565 
+            xmax = 102.328 
+            text = "" 
+        intervals [39]:
+            xmin = 102.328 
+            xmax = 105.034 
+            text = "" 
+        intervals [40]:
+            xmin = 105.034 
+            xmax = 109.345 
+            text = "" 
+        intervals [41]:
+            xmin = 109.345 
+            xmax = 110.081 
+            text = "" 
+        intervals [42]:
+            xmin = 110.081 
+            xmax = 111.218 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [43]:
+            xmin = 111.218 
+            xmax = 112.26 
+            text = "" 
+        intervals [44]:
+            xmin = 112.26 
+            xmax = 116.624 
+            text = "有点像上声那样" 
+        intervals [45]:
+            xmin = 116.624 
+            xmax = 117.626 
+            text = "" 
+        intervals [46]:
+            xmin = 117.626 
+            xmax = 119.941 
+            text = "第三声那个音" 
+        intervals [47]:
+            xmin = 119.941 
+            xmax = 120.446 
+            text = "" 
+        intervals [48]:
+            xmin = 120.446 
+            xmax = 121.438 
+            text = "" 
+        intervals [49]:
+            xmin = 121.438 
+            xmax = 122.4 
+            text = "" 
+        intervals [50]:
+            xmin = 122.4 
+            xmax = 123.556 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [51]:
+            xmin = 123.556 
+            xmax = 125.021 
+            text = "" 
+        intervals [52]:
+            xmin = 125.021 
+            xmax = 127.063 
+            text = "啊，不是'tʰaŋ44 kʰik̚1‘." 
+        intervals [53]:
+            xmin = 127.063 
+            xmax = 129.339 
+            text = "" 
+        intervals [54]:
+            xmin = 129.339 
+            xmax = 130.458 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [55]:
+            xmin = 130.458 
+            xmax = 132.194 
+            text = "" 
+        intervals [56]:
+            xmin = 132.194 
+            xmax = 133.1 
+            text = "kʰi21" 
+        intervals [57]:
+            xmin = 133.1 
+            xmax = 134.637 
+            text = "" 
+        intervals [58]:
+            xmin = 134.637 
+            xmax = 137.606 
+            text = "要像这个我们拼音啊" 
+        intervals [59]:
+            xmin = 137.606 
+            xmax = 138.875 
+            text = "" 
+        intervals [60]:
+            xmin = 138.875 
+            xmax = 140.446 
+            text = "嗯，tʰaŋ44 kʰi21" 
+        intervals [61]:
+            xmin = 140.446 
+            xmax = 145.268 
+            text = "" 
+        intervals [62]:
+            xmin = 145.268 
+            xmax = 146.621 
+            text = "tʰan24 tʰiu22" 
+        intervals [63]:
+            xmin = 146.621 
+            xmax = 157.117 
+            text = "" 
+        intervals [64]:
+            xmin = 157.117 
+            xmax = 158.466 
+            text = "tʰan22 tʰiu22" 
+        intervals [65]:
+            xmin = 158.466 
+            xmax = 161.932 
+            text = "" 
+        intervals [66]:
+            xmin = 161.932 
+            xmax = 162.702 
+            text = "不一样" 
+        intervals [67]:
+            xmin = 162.702 
+            xmax = 166.447 
+            text = "" 
+        intervals [68]:
+            xmin = 166.447 
+            xmax = 168.47 
+            text = "啊就不一定了有时啊" 
+        intervals [69]:
+            xmin = 168.47 
+            xmax = 172.833 
+            text = "" 
+        intervals [70]:
+            xmin = 172.833 
+            xmax = 173.107 
+            text = "" 
+        intervals [71]:
+            xmin = 173.107 
+            xmax = 176.098 
+            text = "" 
+        intervals [72]:
+            xmin = 176.098 
+            xmax = 178.937 
+            text = "" 
+        intervals [73]:
+            xmin = 178.937 
+            xmax = 179.161 
+            text = "" 
+        intervals [74]:
+            xmin = 179.161 
+            xmax = 180.72 
+            text = "" 
+        intervals [75]:
+            xmin = 180.72 
+            xmax = 180.806 
+            text = "" 
+        intervals [76]:
+            xmin = 180.806 
+            xmax = 184.322 
+            text = "" 
+        intervals [77]:
+            xmin = 184.322 
+            xmax = 189.901 
+            text = "那个物体什么，或者相近的，人家就听不出来了" 
+        intervals [78]:
+            xmin = 189.901 
+            xmax = 195.283 
+            text = "" 
+        intervals [79]:
+            xmin = 195.283 
+            xmax = 195.852 
+            text = "" 
+        intervals [80]:
+            xmin = 195.852 
+            xmax = 202.087 
+            text = "" 
+        intervals [81]:
+            xmin = 202.087 
+            xmax = 204.365 
+            text = "tʰan24 tʰiu22 ŋuai44 hɔ24 xiu44..." 
+        intervals [82]:
+            xmin = 204.365 
+            xmax = 205.224 
+            text = "" 
+        intervals [83]:
+            xmin = 205.224 
+            xmax = 208.003 
+            text = "tʰaŋ213, tʰaŋ213, tʰiu33" 
+        intervals [84]:
+            xmin = 208.003 
+            xmax = 209.426 
+            text = "" 
+        intervals [85]:
+            xmin = 209.426 
+            xmax = 210.948 
+            text = "走就是haŋ44咯" 
+        intervals [86]:
+            xmin = 210.948 
+            xmax = 214.919 
+            text = "" 
+        intervals [87]:
+            xmin = 214.919 
+            xmax = 218.812 
+            text = "tʰan24 tʰiu22 ŋuai44 hɔ24 hiu44 haŋ22 tʰan22 tʰiu22" 
+        intervals [88]:
+            xmin = 218.812 
+            xmax = 219.296 
+            text = "" 
+        intervals [89]:
+            xmin = 219.296 
+            xmax = 221.69 
+            text = "明天我要去走田埂" 
+        intervals [90]:
+            xmin = 221.69 
+            xmax = 224.041 
+            text = "" 
+        intervals [91]:
+            xmin = 224.041 
+            xmax = 227.745 
+            text = "这些都很不好，这些的词汇啊" 
+        intervals [92]:
+            xmin = 227.745 
+            xmax = 228.066 
+            text = "" 
+        intervals [93]:
+            xmin = 228.066 
+            xmax = 229.443 
+            text = "这个亲戚啊" 
+        intervals [94]:
+            xmin = 229.443 
+            xmax = 230.424 
+            text = "" 
+        intervals [95]:
+            xmin = 230.424 
+            xmax = 231.701 
+            text = "这个称呼啊" 
+        intervals [96]:
+            xmin = 231.701 
+            xmax = 233.146 
+            text = "" 
+        intervals [97]:
+            xmin = 233.146 
+            xmax = 236.042 
+            text = "称呼因为我，对这一些厚" 
+        intervals [98]:
+            xmin = 236.042 
+            xmax = 236.289 
+            text = "" 
+        intervals [99]:
+            xmin = 236.289 
+            xmax = 238.101 
+            text = "像我们的" 
+        intervals [100]:
+            xmin = 238.101 
+            xmax = 239.128 
+            text = "" 
+        intervals [101]:
+            xmin = 239.128 
+            xmax = 242.532 
+            text = "这个都没有像曾祖父这样的" 
+        intervals [102]:
+            xmin = 242.532 
+            xmax = 245.064 
+            text = "" 
+        intervals [103]:
+            xmin = 245.064 
+            xmax = 246.807 
+            text = "不是，有是有，" 
+        intervals [104]:
+            xmin = 246.807 
+            xmax = 249.055 
+            text = "" 
+        intervals [105]:
+            xmin = 249.055 
+            xmax = 251.853 
+            text = "啊，不是，啊，没，像" 
+        intervals [106]:
+            xmin = 251.853 
+            xmax = 252.996 
+            text = "" 
+        intervals [107]:
+            xmin = 252.996 
+            xmax = 257.443 
+            text = "像只用到外婆，外公" 
+        intervals [108]:
+            xmin = 257.443 
+            xmax = 258.227 
+            text = "" 
+        intervals [109]:
+            xmin = 258.227 
+            xmax = 259.805 
+            text = "像外祖父" 
+        intervals [110]:
+            xmin = 259.805 
+            xmax = 260.452 
+            text = "" 
+        intervals [111]:
+            xmin = 260.452 
+            xmax = 265.615 
+            text = "对我来说就是，就是他，外公的那个" 
+        intervals [112]:
+            xmin = 265.615 
+            xmax = 267.222 
+            text = "" 
+        intervals [113]:
+            xmin = 267.222 
+            xmax = 268.427 
+            text = "就是外公？" 
+        intervals [114]:
+            xmin = 268.427 
+            xmax = 269.824 
+            text = "" 
+        intervals [115]:
+            xmin = 269.824 
+            xmax = 270.566 
+            text = "不是" 
+        intervals [116]:
+            xmin = 270.566 
+            xmax = 270.916 
+            text = "" 
+        intervals [117]:
+            xmin = 270.916 
+            xmax = 272 
+            text = "应该叫做" 
+        intervals [118]:
+            xmin = 272 
+            xmax = 272.727 
+            text = "" 
+        intervals [119]:
+            xmin = 272.727 
+            xmax = 276.305 
+            text = "外公的爸爸才有叫外祖父啊" 
+        intervals [120]:
+            xmin = 276.305 
+            xmax = 279.878 
+            text = "" 
+        intervals [121]:
+            xmin = 279.878 
+            xmax = 283.142 
+            text = "我没有去看，所以说我这些没有" 
+        intervals [122]:
+            xmin = 283.142 
+            xmax = 287.831 
+            text = "像这个农村哦，搞那些的" 
+        intervals [123]:
+            xmin = 287.831 
+            xmax = 292.777 
+            text = "" 
+        intervals [124]:
+            xmin = 292.777 
+            xmax = 296.632 
+            text = "不是！外公就在这，在哪个地方呢" 
+        intervals [125]:
+            xmin = 296.632 
+            xmax = 300.417 
+            text = "" 
+        intervals [126]:
+            xmin = 300.417 
+            xmax = 302.673 
+            text = "啊你看这个舅父" 
+        intervals [127]:
+            xmin = 302.673 
+            xmax = 304.004 
+            text = "" 
+        intervals [128]:
+            xmin = 304.004 
+            xmax = 307.244 
+            text = "舅父怎么讲呢？这个是舅啊，还是..." 
+        intervals [129]:
+            xmin = 307.244 
+            xmax = 308.358 
+            text = "" 
+        intervals [130]:
+            xmin = 308.358 
+            xmax = 312.411 
+            text = "啊这个是，这个都可以理解，啊这个是外公外婆，这个" 
+        intervals [131]:
+            xmin = 312.411 
+            xmax = 312.808 
+            text = "" 
+        intervals [132]:
+            xmin = 312.808 
+            xmax = 314.461 
+            text = "曾祖父" 
+        intervals [133]:
+            xmin = 314.461 
+            xmax = 318.765 
+            text = "" 
+        intervals [134]:
+            xmin = 318.765 
+            xmax = 320.549 
+            text = "啊这个，这样吗" 
+        intervals [135]:
+            xmin = 320.549 
+            xmax = 326.819 
+            text = "" 
+        intervals [136]:
+            xmin = 326.819 
+            xmax = 327.574 
+            text = "啊" 
+        intervals [137]:
+            xmin = 327.574 
+            xmax = 338.614 
+            text = "" 
+        intervals [138]:
+            xmin = 338.614 
+            xmax = 340.994 
+            text = "啊，曾祖父，这" 
+        intervals [139]:
+            xmin = 340.994 
+            xmax = 346.036 
+            text = "" 
+        intervals [140]:
+            xmin = 346.036 
+            xmax = 348.849 
+            text = "就加上一个“大”了，我们这边" 
+        intervals [141]:
+            xmin = 348.849 
+            xmax = 351.297 
+            text = "" 
+        intervals [142]:
+            xmin = 351.297 
+            xmax = 353.407 
+            text = "像这个，我这个“祖父”厚" 
+        intervals [143]:
+            xmin = 353.407 
+            xmax = 353.939 
+            text = "" 
+        intervals [144]:
+            xmin = 353.939 
+            xmax = 354.993 
+            text = "祖父就叫做" 
+        intervals [145]:
+            xmin = 354.993 
+            xmax = 355.694 
+            text = "" 
+        intervals [146]:
+            xmin = 355.694 
+            xmax = 356.619 
+            text = "a2 ta55" 
+        intervals [147]:
+            xmin = 356.619 
+            xmax = 357.282 
+            text = "" 
+        intervals [148]:
+            xmin = 357.282 
+            xmax = 359.339 
+            text = "啊，tʰuai51 aʔ2 ta55" 
+        intervals [149]:
+            xmin = 359.339 
+            xmax = 360.226 
+            text = "" 
+        intervals [150]:
+            xmin = 360.226 
+            xmax = 361.09 
+            text = "a1 ma24" 
+        intervals [151]:
+            xmin = 361.09 
+            xmax = 362.316 
+            text = "" 
+        intervals [152]:
+            xmin = 362.316 
+            xmax = 364.332 
+            text = "啊，tʰuai51 ma24，这样的" 
+        intervals [153]:
+            xmin = 364.332 
+            xmax = 367.983 
+            text = "" 
+        intervals [154]:
+            xmin = 367.983 
+            xmax = 368.738 
+            text = "a22 ma24" 
+        intervals [155]:
+            xmin = 368.738 
+            xmax = 372.189 
+            text = "" 
+        intervals [156]:
+            xmin = 372.189 
+            xmax = 374.85 
+            text = "啊，a22 ta55，这个祖父啊" 
+        intervals [157]:
+            xmin = 374.85 
+            xmax = 377.905 
+            text = "" 
+        intervals [158]:
+            xmin = 377.905 
+            xmax = 378.514 
+            text = "嗯" 
+        intervals [159]:
+            xmin = 378.514 
+            xmax = 381.17 
+            text = "" 
+        intervals [160]:
+            xmin = 381.17 
+            xmax = 382.001 
+            text = "tʰuai51 ma24" 
+        intervals [161]:
+            xmin = 382.001 
+            xmax = 382.885 
+            text = "" 
+        intervals [162]:
+            xmin = 382.885 
+            xmax = 384.474 
+            text = "tʰuai51 ta55 就可以" 
+        intervals [163]:
+            xmin = 384.474 
+            xmax = 386.13 
+            text = "" 
+        intervals [164]:
+            xmin = 386.13 
+            xmax = 389.469 
+            text = "还有父亲这里就有了，有两种说法" 
+        intervals [165]:
+            xmin = 389.469 
+            xmax = 391.106 
+            text = "" 
+        intervals [166]:
+            xmin = 391.106 
+            xmax = 392.401 
+            text = "我们这边有的说" 
+        intervals [167]:
+            xmin = 392.401 
+            xmax = 393.247 
+            text = "" 
+        intervals [168]:
+            xmin = 393.247 
+            xmax = 394.492 
+            text = "pa22, a2 pa22" 
+        intervals [169]:
+            xmin = 394.492 
+            xmax = 397.955 
+            text = "" 
+        intervals [170]:
+            xmin = 397.955 
+            xmax = 400.482 
+            text = "啊，母亲也有，ne44" 
+        intervals [171]:
+            xmin = 400.482 
+            xmax = 401.543 
+            text = "" 
+        intervals [172]:
+            xmin = 401.543 
+            xmax = 402.87 
+            text = "a2 ne44 这样" 
+        intervals [173]:
+            xmin = 402.87 
+            xmax = 408.052 
+            text = "" 
+        intervals [174]:
+            xmin = 408.052 
+            xmax = 410.254 
+            text = "啊这个，伯父是" 
+        intervals [175]:
+            xmin = 410.254 
+            xmax = 415.005 
+            text = "" 
+        intervals [176]:
+            xmin = 415.005 
+            xmax = 417.542 
+            text = "是，叫做兄弟的" 
+        intervals [177]:
+            xmin = 417.542 
+            xmax = 421.605 
+            text = "" 
+        intervals [178]:
+            xmin = 421.605 
+            xmax = 424.308 
+            text = "啊爸爸，就是爸爸的兄弟咯" 
+        intervals [179]:
+            xmin = 424.308 
+            xmax = 424.576 
+            text = "" 
+        intervals [180]:
+            xmin = 424.576 
+            xmax = 425.273 
+            text = "哥哥咯" 
+        intervals [181]:
+            xmin = 425.273 
+            xmax = 427.312 
+            text = "" 
+        intervals [182]:
+            xmin = 427.312 
+            xmax = 428.284 
+            text = "tʰuai51 pa21" 
+        intervals [183]:
+            xmin = 428.284 
+            xmax = 429.905 
+            text = "" 
+        intervals [184]:
+            xmin = 429.905 
+            xmax = 430.817 
+            text = "tʰuai51 ɳia24" 
+        intervals [185]:
+            xmin = 430.817 
+            xmax = 434.493 
+            text = "" 
+        intervals [186]:
+            xmin = 434.493 
+            xmax = 438.013 
+            text = "啊这个“叔”就是指比他小的了，对吗" 
+        intervals [187]:
+            xmin = 438.013 
+            xmax = 438.57 
+            text = "" 
+        intervals [188]:
+            xmin = 438.57 
+            xmax = 440.921 
+            text = "啊比他小的，叫做" 
+        intervals [189]:
+            xmin = 440.921 
+            xmax = 443.477 
+            text = "" 
+        intervals [190]:
+            xmin = 443.477 
+            xmax = 444.11 
+            text = "tɕe51" 
+        intervals [191]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [192]:
+            xmin = 445.832 
+            xmax = 446.415 
+            text = "tɕe51" 
+        intervals [193]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [194]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "tɕe51" 
+        intervals [195]:
+            xmin = 449.776 
+            xmax = 452.908 
+            text = "" 
+        intervals [196]:
+            xmin = 452.908 
+            xmax = 456.942 
+            text = "那这个婶子就是嫂的意思喽" 
+        intervals [197]:
+            xmin = 456.942 
+            xmax = 458.239 
+            text = "" 
+        intervals [198]:
+            xmin = 458.239 
+            xmax = 459.447 
+            text = "不是哥嫂哦？" 
+        intervals [199]:
+            xmin = 459.447 
+            xmax = 470.771 
+            text = "" 
+        intervals [200]:
+            xmin = 470.771 
+            xmax = 471.684 
+            text = "a22 mɔ22" 
+        intervals [201]:
+            xmin = 471.684 
+            xmax = 472.98 
+            text = "" 
+        intervals [202]:
+            xmin = 472.98 
+            xmax = 473.846 
+            text = "a22 mɔ22" 
+        intervals [203]:
+            xmin = 473.846 
+            xmax = 474.886 
+            text = "" 
+        intervals [204]:
+            xmin = 474.886 
+            xmax = 475.329 
+            text = "mɔ22" 
+        intervals [205]:
+            xmin = 475.329 
+            xmax = 490.58 
+            text = "" 
+        intervals [206]:
+            xmin = 490.58 
+            xmax = 494.016 
+            text = "父亲的姐妹，就是我们这个，这个叫'ku21'" 
+        intervals [207]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [208]:
+            xmin = 495.34 
+            xmax = 495.781 
+            text = "ku21" 
+        intervals [209]:
+            xmin = 495.781 
+            xmax = 499.717 
+            text = "" 
+        intervals [210]:
+            xmin = 499.717 
+            xmax = 500.49 
+            text = "不相同" 
+        intervals [211]:
+            xmin = 500.49 
+            xmax = 502.496 
+            text = "" 
+        intervals [212]:
+            xmin = 502.496 
+            xmax = 504.566 
+            text = "所以说我们喊人家的" 
+        intervals [213]:
+            xmin = 504.566 
+            xmax = 505.106 
+            text = "" 
+        intervals [214]:
+            xmin = 505.106 
+            xmax = 506.867 
+            text = "稻谷的那个比较重" 
+        intervals [215]:
+            xmin = 506.867 
+            xmax = 507.361 
+            text = "" 
+        intervals [216]:
+            xmin = 507.361 
+            xmax = 507.981 
+            text = "kuʔ5" 
+        intervals [217]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [218]:
+            xmin = 510.161 
+            xmax = 510.66 
+            text = "kuʔ5" 
+        intervals [219]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [220]:
+            xmin = 511.652 
+            xmax = 512.18 
+            text = "ku55" 
+        intervals [221]:
+            xmin = 512.18 
+            xmax = 512.856 
+            text = "" 
+        intervals [222]:
+            xmin = 512.856 
+            xmax = 514.753 
+            text = "像第四声的意思" 
+        intervals [223]:
+            xmin = 514.753 
+            xmax = 515.841 
+            text = "" 
+        intervals [224]:
+            xmin = 515.841 
+            xmax = 518.005 
+            text = "啊这个姑丈叫'ku55 tɕʰiɔŋ31'" 
+        intervals [225]:
+            xmin = 518.005 
+            xmax = 519.25 
+            text = "" 
+        intervals [226]:
+            xmin = 519.25 
+            xmax = 520.129 
+            text = "ku55 tɕʰiɔŋ21" 
+        intervals [227]:
+            xmin = 520.129 
+            xmax = 522.359 
+            text = "" 
+        intervals [228]:
+            xmin = 522.359 
+            xmax = 522.882 
+            text = "啊" 
+        intervals [229]:
+            xmin = 522.882 
+            xmax = 524.785 
+            text = "" 
+        intervals [230]:
+            xmin = 524.785 
+            xmax = 528.206 
+            text = "我们叫做，就这样，我们称呼的时候" 
+        intervals [231]:
+            xmin = 528.206 
+            xmax = 530.136 
+            text = "a ku21这样" 
+        intervals [232]:
+            xmin = 530.136 
+            xmax = 533.888 
+            text = "" 
+        intervals [233]:
+            xmin = 533.888 
+            xmax = 535.031 
+            text = "嗯，ku55 tɕʰiɔŋ31" 
+        intervals [234]:
+            xmin = 535.031 
+            xmax = 535.691 
+            text = "" 
+        intervals [235]:
+            xmin = 535.691 
+            xmax = 539.446 
+            text = "tɕʰiɔŋ31呢就是像我们，跟那个，”丈“" 
+        intervals [236]:
+            xmin = 539.446 
+            xmax = 540.56 
+            text = "" 
+        intervals [237]:
+            xmin = 540.56 
+            xmax = 545.912 
+            text = "“丈”，就没有用这个丈，就是我们木字旁那个“杖”，拐杖，也叫'tɕʰiɔŋ31'" 
+        intervals [238]:
+            xmin = 545.912 
+            xmax = 567.291 
+            text = "" 
+        intervals [239]:
+            xmin = 567.291 
+            xmax = 568.36 
+            text = "i213 ta55" 
+        intervals [240]:
+            xmin = 568.36 
+            xmax = 570.654 
+            text = "" 
+        intervals [241]:
+            xmin = 570.654 
+            xmax = 571.473 
+            text = "i21 ta55" 
+        intervals [242]:
+            xmin = 571.473 
+            xmax = 573.395 
+            text = "" 
+        intervals [243]:
+            xmin = 573.395 
+            xmax = 574.123 
+            text = "外公。" 
+        intervals [244]:
+            xmin = 574.123 
+            xmax = 575.261 
+            text = "" 
+        intervals [245]:
+            xmin = 575.261 
+            xmax = 576.823 
+            text = "外婆，这..." 
+        intervals [246]:
+            xmin = 576.823 
+            xmax = 578.749 
+            text = "" 
+        intervals [247]:
+            xmin = 578.749 
+            xmax = 581.04 
+            text = "不知道叫i21 ma24 还是什么" 
+        intervals [248]:
+            xmin = 581.04 
+            xmax = 581.41 
+            text = "" 
+        intervals [249]:
+            xmin = 581.41 
+            xmax = 582.356 
+            text = "外（祖）母这个" 
+        intervals [250]:
+            xmin = 582.356 
+            xmax = 582.92 
+            text = "" 
+        intervals [251]:
+            xmin = 582.92 
+            xmax = 586.766 
+            text = "也有人叫，现在有都用上，啊" 
+        intervals [252]:
+            xmin = 586.766 
+            xmax = 595.421 
+            text = "" 
+        intervals [253]:
+            xmin = 595.421 
+            xmax = 596.998 
+            text = "用上'ŋuɑ21 kɔŋ24'" 
+        intervals [254]:
+            xmin = 596.998 
+            xmax = 599.061 
+            text = "" 
+        intervals [255]:
+            xmin = 599.061 
+            xmax = 601.899 
+            text = "ŋuɑ21 kɔŋ24 ŋuɑ21 mɑ55就是跟" 
+        intervals [256]:
+            xmin = 601.899 
+            xmax = 601.94 
+            text = "" 
+        intervals [257]:
+            xmin = 601.94 
+            xmax = 604.677 
+            text = "汉族的叫法（一样）" 
+        intervals [258]:
+            xmin = 604.677 
+            xmax = 606.823 
+            text = "" 
+        intervals [259]:
+            xmin = 606.823 
+            xmax = 607.342 
+            text = "" 
+        intervals [260]:
+            xmin = 607.342 
+            xmax = 608.819 
+            text = "" 
+        intervals [261]:
+            xmin = 608.819 
+            xmax = 609.614 
+            text = "a2 kʰiu21" 
+        intervals [262]:
+            xmin = 609.614 
+            xmax = 610.542 
+            text = "" 
+        intervals [263]:
+            xmin = 610.542 
+            xmax = 612.816 
+            text = "啊也有人叫kʰiu21 kuŋ55" 
+        intervals [264]:
+            xmin = 612.816 
+            xmax = 623.357 
+            text = "" 
+        intervals [265]:
+            xmin = 623.357 
+            xmax = 624.462 
+            text = "kʰin44 mɔ22" 
+        intervals [266]:
+            xmin = 624.462 
+            xmax = 625.811 
+            text = "" 
+        intervals [267]:
+            xmin = 625.811 
+            xmax = 626.937 
+            text = "kʰin44 mɔ22" 
+        intervals [268]:
+            xmin = 626.937 
+            xmax = 630.24 
+            text = "" 
+        intervals [269]:
+            xmin = 630.24 
+            xmax = 631.709 
+            text = "就是舅妈咯" 
+        intervals [270]:
+            xmin = 631.709 
+            xmax = 633.626 
+            text = "" 
+        intervals [271]:
+            xmin = 633.626 
+            xmax = 634.419 
+            text = "a11 kʰiu31" 
+        intervals [272]:
+            xmin = 634.419 
+            xmax = 637.08 
+            text = "" 
+        intervals [273]:
+            xmin = 637.08 
+            xmax = 637.597 
+            text = "嗯" 
+        intervals [274]:
+            xmin = 637.597 
+            xmax = 642.633 
+            text = "" 
+        intervals [275]:
+            xmin = 642.633 
+            xmax = 643.794 
+            text = "姨母这个就" 
+        intervals [276]:
+            xmin = 643.794 
+            xmax = 649.703 
+            text = "" 
+        intervals [277]:
+            xmin = 649.703 
+            xmax = 655.072 
+            text = "是啊，但他，妈妈姐妹的母亲，你这个要嫁出去啦" 
+        intervals [278]:
+            xmin = 655.072 
+            xmax = 655.726 
+            text = "" 
+        intervals [279]:
+            xmin = 655.726 
+            xmax = 658.557 
+            text = "所以这个都很不好讲，称呼啦" 
+        intervals [280]:
+            xmin = 658.557 
+            xmax = 659.773 
+            text = "" 
+        intervals [281]:
+            xmin = 659.773 
+            xmax = 660.914 
+            text = "这个没有称呼" 
+        intervals [282]:
+            xmin = 660.914 
+            xmax = 661.34 
+            text = "" 
+        intervals [283]:
+            xmin = 661.34 
+            xmax = 662.433 
+            text = "是吗" 
+        intervals [284]:
+            xmin = 662.433 
+            xmax = 664.497 
+            text = "" 
+        intervals [285]:
+            xmin = 664.497 
+            xmax = 666.524 
+            text = "妈妈的姐妹，有啊" 
+        intervals [286]:
+            xmin = 666.524 
+            xmax = 667.716 
+            text = "" 
+        intervals [287]:
+            xmin = 667.716 
+            xmax = 669.38 
+            text = "那个就是叫，叫" 
+        intervals [288]:
+            xmin = 669.38 
+            xmax = 669.573 
+            text = "" 
+        intervals [289]:
+            xmin = 669.573 
+            xmax = 671.952 
+            text = "啊，就称她“姨”啊" 
+        intervals [290]:
+            xmin = 671.952 
+            xmax = 674.492 
+            text = "" 
+        intervals [291]:
+            xmin = 674.492 
+            xmax = 676.3 
+            text = "就是“姨”了，a21 i24咯" 
+        intervals [292]:
+            xmin = 676.3 
+            xmax = 679.628 
+            text = "" 
+        intervals [293]:
+            xmin = 679.628 
+            xmax = 682.717 
+            text = "a11, tsui22 ke22, i33 tcʰiɔŋ21, 姨丈咯" 
+        intervals [294]:
+            xmin = 682.717 
+            xmax = 683.258 
+            text = "" 
+        intervals [295]:
+            xmin = 683.258 
+            xmax = 684.177 
+            text = "没有这个" 
+        intervals [296]:
+            xmin = 684.177 
+            xmax = 685.53 
+            text = "" 
+        intervals [297]:
+            xmin = 685.53 
+            xmax = 688.31 
+            text = "姨母这个词语都没有" 
+        intervals [298]:
+            xmin = 688.31 
+            xmax = 694.627 
+            text = "" 
+        intervals [299]:
+            xmin = 694.627 
+            xmax = 698.191 
+            text = "岳父就是跟这边，你刚才说的那个" 
+        intervals [300]:
+            xmin = 698.191 
+            xmax = 698.878 
+            text = "" 
+        intervals [301]:
+            xmin = 698.878 
+            xmax = 699.932 
+            text = "不是一样吗" 
+        intervals [302]:
+            xmin = 699.932 
+            xmax = 708.167 
+            text = "" 
+        intervals [303]:
+            xmin = 708.167 
+            xmax = 708.874 
+            text = "是啊" 
+        intervals [304]:
+            xmin = 708.874 
+            xmax = 709.619 
+            text = "" 
+        intervals [305]:
+            xmin = 709.619 
+            xmax = 711.122 
+            text = "嗯那个叫" 
+        intervals [306]:
+            xmin = 711.122 
+            xmax = 713.182 
+            text = "" 
+        intervals [307]:
+            xmin = 713.182 
+            xmax = 714.458 
+            text = "tai55 kuŋ21 ia33" 
+        intervals [308]:
+            xmin = 714.458 
+            xmax = 715.583 
+            text = "" 
+        intervals [309]:
+            xmin = 715.583 
+            xmax = 716.461 
+            text = "tai55 kuŋ21 ia24" 
+        intervals [310]:
+            xmin = 716.461 
+            xmax = 717.102 
+            text = "" 
+        intervals [311]:
+            xmin = 717.102 
+            xmax = 717.915 
+            text = "tai55 kuŋ22 ɳia22" 
+        intervals [312]:
+            xmin = 717.915 
+            xmax = 721.218 
+            text = "" 
+        intervals [313]:
+            xmin = 721.218 
+            xmax = 721.56 
+            text = "啊" 
+        intervals [314]:
+            xmin = 721.56 
+            xmax = 727.08 
+            text = "" 
+        intervals [315]:
+            xmin = 727.08 
+            xmax = 727.443 
+            text = "啊" 
+        intervals [316]:
+            xmin = 727.443 
+            xmax = 740.569 
+            text = "" 
+        intervals [317]:
+            xmin = 740.569 
+            xmax = 745.434 
+            text = "这就是跟这边，跟我，跟他" 
+        intervals [318]:
+            xmin = 745.434 
+            xmax = 745.627 
+            text = "" 
+        intervals [319]:
+            xmin = 745.627 
+            xmax = 748.794 
+            text = "儿子的称呼，几乎，都是那样" 
+        intervals [320]:
+            xmin = 748.794 
+            xmax = 749.693 
+            text = "" 
+        intervals [321]:
+            xmin = 749.693 
+            xmax = 750.722 
+            text = "" 
+        intervals [322]:
+            xmin = 750.722 
+            xmax = 751.641 
+            text = "" 
+        intervals [323]:
+            xmin = 751.641 
+            xmax = 754.274 
+            text = "a21 ta55 a21 ma24就是比较尊重一点" 
+        intervals [324]:
+            xmin = 754.274 
+            xmax = 754.313 
+            text = "" 
+        intervals [325]:
+            xmin = 754.313 
+            xmax = 760.865 
+            text = "就没有叫做，对这个，儿子，跟额" 
+        intervals [326]:
+            xmin = 760.865 
+            xmax = 761.295 
+            text = "" 
+        intervals [327]:
+            xmin = 761.295 
+            xmax = 766.154 
+            text = "跟夫君一样的称呼了，就跟儿子一样了" 
+        intervals [328]:
+            xmin = 766.154 
+            xmax = 769.768 
+            text = "" 
+        intervals [329]:
+            xmin = 769.768 
+            xmax = 770.348 
+            text = "a1 ma24" 
+        intervals [330]:
+            xmin = 770.348 
+            xmax = 785.294 
+            text = "" 
+        intervals [331]:
+            xmin = 785.294 
+            xmax = 787.435 
+            text = "很少人叫，有的说" 
+        intervals [332]:
+            xmin = 787.435 
+            xmax = 793.797 
+            text = "" 
+        intervals [333]:
+            xmin = 793.797 
+            xmax = 797.789 
+            text = "夫君啊，有的跟儿子的，大儿子的名" 
+        intervals [334]:
+            xmin = 797.789 
+            xmax = 798.185 
+            text = "" 
+        intervals [335]:
+            xmin = 798.185 
+            xmax = 799.329 
+            text = "这样的叫" 
+        intervals [336]:
+            xmin = 799.329 
+            xmax = 800.146 
+            text = "" 
+        intervals [337]:
+            xmin = 800.146 
+            xmax = 802.092 
+            text = "其实就没有其他的了" 
+        intervals [338]:
+            xmin = 802.092 
+            xmax = 805.884 
+            text = "" 
+        intervals [339]:
+            xmin = 805.884 
+            xmax = 808.166 
+            text = "哦，是" 
+        intervals [340]:
+            xmin = 808.166 
+            xmax = 808.489 
+            text = "" 
+        intervals [341]:
+            xmin = 808.489 
+            xmax = 810.473 
+            text = "那个是这样lɔo24 kuŋ44" 
+        intervals [342]:
+            xmin = 810.473 
+            xmax = 810.935 
+            text = "" 
+        intervals [343]:
+            xmin = 810.935 
+            xmax = 811.66 
+            text = "lɔu24 mɔ22" 
+        intervals [344]:
+            xmin = 811.66 
+            xmax = 812.875 
+            text = "" 
+        intervals [345]:
+            xmin = 812.875 
+            xmax = 813.975 
+            text = "老公老婆" 
+        intervals [346]:
+            xmin = 813.975 
+            xmax = 819.986 
+            text = "" 
+        intervals [347]:
+            xmin = 819.986 
+            xmax = 820.892 
+            text = "a2 xĩã44" 
+        intervals [348]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [349]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "xĩã44" 
+        intervals [350]:
+            xmin = 823.18 
+            xmax = 824.598 
+            text = "" 
+        intervals [351]:
+            xmin = 824.598 
+            xmax = 827.926 
+            text = "一般，hia55就是比较不好叫" 
+        intervals [352]:
+            xmin = 827.926 
+            xmax = 829.235 
+            text = "叫a1 xĩã44" 
+        intervals [353]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [354]:
+            xmin = 830.59 
+            xmax = 831.468 
+            text = "a1 sɔu213" 
+        intervals [355]:
+            xmin = 831.468 
+            xmax = 833.194 
+            text = "" 
+        intervals [356]:
+            xmin = 833.194 
+            xmax = 835.598 
+            text = "就是哥哥的妻子咯" 
+        intervals [357]:
+            xmin = 835.598 
+            xmax = 837.601 
+            text = "" 
+        intervals [358]:
+            xmin = 837.601 
+            xmax = 838.453 
+            text = "a1 sɔu213" 
+        intervals [359]:
+            xmin = 838.453 
+            xmax = 840.424 
+            text = "" 
+        intervals [360]:
+            xmin = 840.424 
+            xmax = 841.755 
+            text = "a1 xĩã44" 
+        intervals [361]:
+            xmin = 841.755 
+            xmax = 845.206 
+            text = "" 
+        intervals [362]:
+            xmin = 845.206 
+            xmax = 846.197 
+            text = "a1 xĩã44" 
+        intervals [363]:
+            xmin = 846.197 
+            xmax = 848.875 
+            text = "" 
+        intervals [364]:
+            xmin = 848.875 
+            xmax = 849.492 
+            text = "嗯" 
+        intervals [365]:
+            xmin = 849.492 
+            xmax = 850.895 
+            text = "" 
+        intervals [366]:
+            xmin = 850.895 
+            xmax = 851.756 
+            text = "a1 tʰai21" 
+        intervals [367]:
+            xmin = 851.756 
+            xmax = 853.805 
+            text = "" 
+        intervals [368]:
+            xmin = 853.805 
+            xmax = 854.517 
+            text = "tʰai21" 
+        intervals [369]:
+            xmin = 854.517 
+            xmax = 855.508 
+            text = "" 
+        intervals [370]:
+            xmin = 855.508 
+            xmax = 859.701 
+            text = "但是只叫一个tʰai51人家就不知道叫哪个" 
+        intervals [371]:
+            xmin = 859.701 
+            xmax = 861.089 
+            text = "" 
+        intervals [372]:
+            xmin = 861.089 
+            xmax = 861.901 
+            text = "a2 tʰai22" 
+        intervals [373]:
+            xmin = 861.901 
+            xmax = 862.538 
+            text = "" 
+        intervals [374]:
+            xmin = 862.538 
+            xmax = 865.4 
+            text = "还有跟其他的同音，可能啊，比如像" 
+        intervals [375]:
+            xmin = 865.4 
+            xmax = 886.954 
+            text = "" 
+        intervals [376]:
+            xmin = 886.954 
+            xmax = 890.484 
+            text = "弟媳比他小的我们都叫名，这边" 
+        intervals [377]:
+            xmin = 890.484 
+            xmax = 892.463 
+            text = "" 
+        intervals [378]:
+            xmin = 892.463 
+            xmax = 893.802 
+            text = "就是叫名" 
+        intervals [379]:
+            xmin = 893.802 
+            xmax = 897.671 
+            text = "" 
+        intervals [380]:
+            xmin = 897.671 
+            xmax = 901.852 
+            text = "跟这个，等一下叫这个a1 mɔ22" 
+        intervals [381]:
+            xmin = 901.852 
+            xmax = 913.84 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "word-She-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 170 
+        intervals [1]:
+            xmin = 0 
+            xmax = 14.633 
+            text = "" 
+        intervals [2]:
+            xmin = 14.633 
+            xmax = 15.677 
+            text = "ŋɔ22" 
+        intervals [3]:
+            xmin = 15.677 
+            xmax = 20.411 
+            text = "" 
+        intervals [4]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "ŋɔ213" 
+        intervals [5]:
+            xmin = 21.494 
+            xmax = 28.333 
+            text = "" 
+        intervals [6]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "ŋɔ22" 
+        intervals [7]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [8]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "ŋɔ213" 
+        intervals [9]:
+            xmin = 30.996 
+            xmax = 53.874 
+            text = "" 
+        intervals [10]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "ŋɔu22" 
+        intervals [11]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [12]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "ŋɔu22" 
+        intervals [13]:
+            xmin = 57.159 
+            xmax = 66.792 
+            text = "" 
+        intervals [14]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "ŋɔu22" 
+        intervals [15]:
+            xmin = 67.778 
+            xmax = 71.222 
+            text = "" 
+        intervals [16]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "ŋɔu22" 
+        intervals [17]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [18]:
+            xmin = 94.843 
+            xmax = 95.882 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [19]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [20]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "kʰi21" 
+        intervals [21]:
+            xmin = 97.613 
+            xmax = 110.081 
+            text = "" 
+        intervals [22]:
+            xmin = 110.081 
+            xmax = 111.218 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [23]:
+            xmin = 111.218 
+            xmax = 122.4 
+            text = "" 
+        intervals [24]:
+            xmin = 122.4 
+            xmax = 123.556 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [25]:
+            xmin = 123.556 
+            xmax = 129.339 
+            text = "" 
+        intervals [26]:
+            xmin = 129.339 
+            xmax = 130.458 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [27]:
+            xmin = 130.458 
+            xmax = 132.194 
+            text = "" 
+        intervals [28]:
+            xmin = 132.194 
+            xmax = 133.1 
+            text = "kʰi21" 
+        intervals [29]:
+            xmin = 133.1 
+            xmax = 139.435 
+            text = "" 
+        intervals [30]:
+            xmin = 139.435 
+            xmax = 140.305 
+            text = "tʰaŋ44 kʰi21" 
+        intervals [31]:
+            xmin = 140.305 
+            xmax = 145.268 
+            text = "" 
+        intervals [32]:
+            xmin = 145.268 
+            xmax = 146.621 
+            text = "tʰan24 tʰiu22" 
+        intervals [33]:
+            xmin = 146.621 
+            xmax = 157.117 
+            text = "" 
+        intervals [34]:
+            xmin = 157.117 
+            xmax = 158.466 
+            text = "tʰan22 tʰiu22" 
+        intervals [35]:
+            xmin = 158.466 
+            xmax = 202.087 
+            text = "" 
+        intervals [36]:
+            xmin = 202.087 
+            xmax = 202.795 
+            text = "tʰan24 tʰiu22" 
+        intervals [37]:
+            xmin = 202.795 
+            xmax = 203.099 
+            text = " ŋuai44" 
+        intervals [38]:
+            xmin = 203.099 
+            xmax = 203.318 
+            text = " hɔ24" 
+        intervals [39]:
+            xmin = 203.318 
+            xmax = 203.919 
+            text = "xiu44" 
+        intervals [40]:
+            xmin = 203.919 
+            xmax = 214.919 
+            text = "" 
+        intervals [41]:
+            xmin = 214.919 
+            xmax = 216.014 
+            text = "tʰan24 tʰiu22" 
+        intervals [42]:
+            xmin = 216.014 
+            xmax = 216.323 
+            text = " ŋuai44" 
+        intervals [43]:
+            xmin = 216.323 
+            xmax = 216.681 
+            text = " hɔ24 " 
+        intervals [44]:
+            xmin = 216.681 
+            xmax = 217.384 
+            text = "hiu44" 
+        intervals [45]:
+            xmin = 217.384 
+            xmax = 217.879 
+            text = "haŋ22" 
+        intervals [46]:
+            xmin = 217.879 
+            xmax = 218.659 
+            text = "tʰan22 tʰiu22" 
+        intervals [47]:
+            xmin = 218.659 
+            xmax = 355.694 
+            text = "" 
+        intervals [48]:
+            xmin = 355.694 
+            xmax = 356.619 
+            text = "a2 ta55" 
+        intervals [49]:
+            xmin = 356.619 
+            xmax = 358.024 
+            text = "" 
+        intervals [50]:
+            xmin = 358.024 
+            xmax = 359.179 
+            text = "tʰuai51 a2 ta55" 
+        intervals [51]:
+            xmin = 359.179 
+            xmax = 360.226 
+            text = "" 
+        intervals [52]:
+            xmin = 360.226 
+            xmax = 361.09 
+            text = "a1 ma24" 
+        intervals [53]:
+            xmin = 361.09 
+            xmax = 363.012 
+            text = "" 
+        intervals [54]:
+            xmin = 363.012 
+            xmax = 363.805 
+            text = "tʰuai51 ma24" 
+        intervals [55]:
+            xmin = 363.805 
+            xmax = 367.983 
+            text = "" 
+        intervals [56]:
+            xmin = 367.983 
+            xmax = 368.738 
+            text = "a22 ma24" 
+        intervals [57]:
+            xmin = 368.738 
+            xmax = 372.667 
+            text = "" 
+        intervals [58]:
+            xmin = 372.667 
+            xmax = 373.51 
+            text = "a22 ta44" 
+        intervals [59]:
+            xmin = 373.51 
+            xmax = 381.17 
+            text = "" 
+        intervals [60]:
+            xmin = 381.17 
+            xmax = 382.001 
+            text = "tʰuai51 ma24" 
+        intervals [61]:
+            xmin = 382.001 
+            xmax = 382.885 
+            text = "" 
+        intervals [62]:
+            xmin = 382.885 
+            xmax = 383.566 
+            text = "tʰuai51 ta55" 
+        intervals [63]:
+            xmin = 383.566 
+            xmax = 393.247 
+            text = "" 
+        intervals [64]:
+            xmin = 393.247 
+            xmax = 393.805 
+            text = "pa33" 
+        intervals [65]:
+            xmin = 393.805 
+            xmax = 394.492 
+            text = "a2 pa22" 
+        intervals [66]:
+            xmin = 394.492 
+            xmax = 399.552 
+            text = "" 
+        intervals [67]:
+            xmin = 399.552 
+            xmax = 400.438 
+            text = "ne44" 
+        intervals [68]:
+            xmin = 400.438 
+            xmax = 401.577 
+            text = "" 
+        intervals [69]:
+            xmin = 401.577 
+            xmax = 402.228 
+            text = "a2 ne44" 
+        intervals [70]:
+            xmin = 402.228 
+            xmax = 427.359 
+            text = "" 
+        intervals [71]:
+            xmin = 427.359 
+            xmax = 428.282 
+            text = "ẗʰuai51 pa21" 
+        intervals [72]:
+            xmin = 428.282 
+            xmax = 429.905 
+            text = "" 
+        intervals [73]:
+            xmin = 429.905 
+            xmax = 430.817 
+            text = "tʰuai51 ɳia24" 
+        intervals [74]:
+            xmin = 430.817 
+            xmax = 443.477 
+            text = "" 
+        intervals [75]:
+            xmin = 443.477 
+            xmax = 444.11 
+            text = "tɕe51" 
+        intervals [76]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [77]:
+            xmin = 445.832 
+            xmax = 446.415 
+            text = "tɕe51" 
+        intervals [78]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [79]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "tɕe51" 
+        intervals [80]:
+            xmin = 449.776 
+            xmax = 470.771 
+            text = "" 
+        intervals [81]:
+            xmin = 470.771 
+            xmax = 471.684 
+            text = "a22 mɔ22" 
+        intervals [82]:
+            xmin = 471.684 
+            xmax = 472.98 
+            text = "" 
+        intervals [83]:
+            xmin = 472.98 
+            xmax = 473.846 
+            text = "a22 mɔ22" 
+        intervals [84]:
+            xmin = 473.846 
+            xmax = 474.886 
+            text = "" 
+        intervals [85]:
+            xmin = 474.886 
+            xmax = 475.329 
+            text = "mɔ22" 
+        intervals [86]:
+            xmin = 475.329 
+            xmax = 493.302 
+            text = "" 
+        intervals [87]:
+            xmin = 493.302 
+            xmax = 494.016 
+            text = "ku21" 
+        intervals [88]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [89]:
+            xmin = 495.34 
+            xmax = 495.781 
+            text = "ku21" 
+        intervals [90]:
+            xmin = 495.781 
+            xmax = 507.361 
+            text = "" 
+        intervals [91]:
+            xmin = 507.361 
+            xmax = 507.981 
+            text = "kuʔ5" 
+        intervals [92]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [93]:
+            xmin = 510.161 
+            xmax = 510.66 
+            text = "kuʔ5" 
+        intervals [94]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [95]:
+            xmin = 511.652 
+            xmax = 512.18 
+            text = "ku55" 
+        intervals [96]:
+            xmin = 512.18 
+            xmax = 517.08 
+            text = "" 
+        intervals [97]:
+            xmin = 517.08 
+            xmax = 517.859 
+            text = "ku55 tɕʰiɔŋ21" 
+        intervals [98]:
+            xmin = 517.859 
+            xmax = 519.25 
+            text = "" 
+        intervals [99]:
+            xmin = 519.25 
+            xmax = 520.129 
+            text = "ku55 tɕʰiɔŋ31" 
+        intervals [100]:
+            xmin = 520.129 
+            xmax = 528.696 
+            text = "" 
+        intervals [101]:
+            xmin = 528.696 
+            xmax = 529.374 
+            text = "a2 ku22" 
+        intervals [102]:
+            xmin = 529.374 
+            xmax = 534.264 
+            text = "" 
+        intervals [103]:
+            xmin = 534.264 
+            xmax = 534.982 
+            text = "ku55 tɕʰiɔŋ21" 
+        intervals [104]:
+            xmin = 534.982 
+            xmax = 545.481 
+            text = "" 
+        intervals [105]:
+            xmin = 545.481 
+            xmax = 545.796 
+            text = "tɕʰiɔŋ31" 
+        intervals [106]:
+            xmin = 545.796 
+            xmax = 567.291 
+            text = "" 
+        intervals [107]:
+            xmin = 567.291 
+            xmax = 568.36 
+            text = "i213 ta55" 
+        intervals [108]:
+            xmin = 568.36 
+            xmax = 570.654 
+            text = "" 
+        intervals [109]:
+            xmin = 570.654 
+            xmax = 571.473 
+            text = "i21 ta55" 
+        intervals [110]:
+            xmin = 571.473 
+            xmax = 579.555 
+            text = "" 
+        intervals [111]:
+            xmin = 579.555 
+            xmax = 580.011 
+            text = "i21 ma24" 
+        intervals [112]:
+            xmin = 580.011 
+            xmax = 595.851 
+            text = "" 
+        intervals [113]:
+            xmin = 595.851 
+            xmax = 596.925 
+            text = "ŋuɑ21 kɔŋ24" 
+        intervals [114]:
+            xmin = 596.925 
+            xmax = 599.061 
+            text = "" 
+        intervals [115]:
+            xmin = 599.061 
+            xmax = 599.765 
+            text = "ŋuɑ21 kɔŋ24" 
+        intervals [116]:
+            xmin = 599.765 
+            xmax = 600.343 
+            text = "ŋuɑ21 mɑ55" 
+        intervals [117]:
+            xmin = 600.343 
+            xmax = 608.819 
+            text = "" 
+        intervals [118]:
+            xmin = 608.819 
+            xmax = 609.566 
+            text = "a2 kʰiu21" 
+        intervals [119]:
+            xmin = 609.566 
+            xmax = 611.713 
+            text = "" 
+        intervals [120]:
+            xmin = 611.713 
+            xmax = 612.796 
+            text = "kʰiu21 kuŋ55" 
+        intervals [121]:
+            xmin = 612.796 
+            xmax = 623.357 
+            text = "" 
+        intervals [122]:
+            xmin = 623.357 
+            xmax = 624.462 
+            text = "kʰin44 mɔ22" 
+        intervals [123]:
+            xmin = 624.462 
+            xmax = 625.811 
+            text = "" 
+        intervals [124]:
+            xmin = 625.811 
+            xmax = 626.937 
+            text = "kʰin44 mɔ22" 
+        intervals [125]:
+            xmin = 626.937 
+            xmax = 633.626 
+            text = "" 
+        intervals [126]:
+            xmin = 633.626 
+            xmax = 634.419 
+            text = "a11 kʰiu31" 
+        intervals [127]:
+            xmin = 634.419 
+            xmax = 675.614 
+            text = "" 
+        intervals [128]:
+            xmin = 675.614 
+            xmax = 676.01 
+            text = "a21 i24" 
+        intervals [129]:
+            xmin = 676.01 
+            xmax = 680.356 
+            text = "" 
+        intervals [130]:
+            xmin = 680.356 
+            xmax = 680.685 
+            text = "tsui22 ke22" 
+        intervals [131]:
+            xmin = 680.685 
+            xmax = 680.828 
+            text = "" 
+        intervals [132]:
+            xmin = 680.828 
+            xmax = 681.473 
+            text = "i33 tcʰiɔŋ21" 
+        intervals [133]:
+            xmin = 681.473 
+            xmax = 713.231 
+            text = "" 
+        intervals [134]:
+            xmin = 713.231 
+            xmax = 714.458 
+            text = "tai55 kuŋ21 ia33" 
+        intervals [135]:
+            xmin = 714.458 
+            xmax = 715.583 
+            text = "" 
+        intervals [136]:
+            xmin = 715.583 
+            xmax = 716.461 
+            text = "tai55 kuŋ21 ia24" 
+        intervals [137]:
+            xmin = 716.461 
+            xmax = 717.102 
+            text = "" 
+        intervals [138]:
+            xmin = 717.102 
+            xmax = 717.915 
+            text = "tai55 kuŋ22 ɳia22" 
+        intervals [139]:
+            xmin = 717.915 
+            xmax = 751.641 
+            text = "" 
+        intervals [140]:
+            xmin = 751.641 
+            xmax = 752.234 
+            text = "a21 ta55" 
+        intervals [141]:
+            xmin = 752.234 
+            xmax = 752.598 
+            text = "a21 ma24" 
+        intervals [142]:
+            xmin = 752.598 
+            xmax = 769.912 
+            text = "" 
+        intervals [143]:
+            xmin = 769.912 
+            xmax = 770.278 
+            text = "a1 ma24" 
+        intervals [144]:
+            xmin = 770.278 
+            xmax = 809.531 
+            text = "" 
+        intervals [145]:
+            xmin = 809.531 
+            xmax = 810.404 
+            text = "lɔu24 kuŋ44" 
+        intervals [146]:
+            xmin = 810.404 
+            xmax = 810.935 
+            text = "" 
+        intervals [147]:
+            xmin = 810.935 
+            xmax = 811.66 
+            text = "lɔu24 mɔ22" 
+        intervals [148]:
+            xmin = 811.66 
+            xmax = 820.016 
+            text = "" 
+        intervals [149]:
+            xmin = 820.016 
+            xmax = 820.892 
+            text = "a2 xĩã44" 
+        intervals [150]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [151]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "xĩã44" 
+        intervals [152]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [153]:
+            xmin = 825.631 
+            xmax = 826.067 
+            text = "xĩã44" 
+        intervals [154]:
+            xmin = 826.067 
+            xmax = 828.456 
+            text = "" 
+        intervals [155]:
+            xmin = 828.456 
+            xmax = 829.235 
+            text = "a1 xĩã44" 
+        intervals [156]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [157]:
+            xmin = 830.59 
+            xmax = 831.468 
+            text = "a1 sɔu213" 
+        intervals [158]:
+            xmin = 831.468 
+            xmax = 837.601 
+            text = "" 
+        intervals [159]:
+            xmin = 837.601 
+            xmax = 838.453 
+            text = "a1 sɔu24" 
+        intervals [160]:
+            xmin = 838.453 
+            xmax = 840.882 
+            text = "" 
+        intervals [161]:
+            xmin = 840.882 
+            xmax = 841.634 
+            text = "a1 xĩã44" 
+        intervals [162]:
+            xmin = 841.634 
+            xmax = 845.259 
+            text = "" 
+        intervals [163]:
+            xmin = 845.259 
+            xmax = 846.136 
+            text = "a1 xĩã44" 
+        intervals [164]:
+            xmin = 846.136 
+            xmax = 850.895 
+            text = "" 
+        intervals [165]:
+            xmin = 850.895 
+            xmax = 851.756 
+            text = "a1 tʰai21" 
+        intervals [166]:
+            xmin = 851.756 
+            xmax = 853.805 
+            text = "" 
+        intervals [167]:
+            xmin = 853.805 
+            xmax = 854.517 
+            text = "tʰai21" 
+        intervals [168]:
+            xmin = 854.517 
+            xmax = 861.109 
+            text = "" 
+        intervals [169]:
+            xmin = 861.109 
+            xmax = 861.82 
+            text = "a2 tʰai21" 
+        intervals [170]:
+            xmin = 861.82 
+            xmax = 913.84 
+            text = "" 
+    item [3]:
+        class = "TextTier" 
+        name = "rhyme-A" 
+        xmin = 0 
+        xmax = 913.84 
+        points: size = 8 
+        points [1]:
+            number = 427.92511280528305 
+            mark = "s" 
+        points [2]:
+            number = 428.05159320854983 
+            mark = "e" 
+        points [3]:
+            number = 443.58202678907685 
+            mark = "s" 
+        points [4]:
+            number = 443.91555769762584 
+            mark = "e" 
+        points [5]:
+            number = 445.98113585520815 
+            mark = "s" 
+        points [6]:
+            number = 446.2056571186542 
+            mark = "e" 
+        points [7]:
+            number = 449.3088825679886 
+            mark = "s" 
+        points [8]:
+            number = 449.56047845437956 
+            mark = "e" 
+    item [4]:
+        class = "IntervalTier" 
+        name = "def-word-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 170 
+        intervals [1]:
+            xmin = 0 
+            xmax = 14.633 
+            text = "" 
+        intervals [2]:
+            xmin = 14.633 
+            xmax = 15.677 
+            text = "tooth" 
+        intervals [3]:
+            xmin = 15.677 
+            xmax = 20.411 
+            text = "" 
+        intervals [4]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "roof tile" 
+        intervals [5]:
+            xmin = 21.494 
+            xmax = 28.333 
+            text = "" 
+        intervals [6]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "tooth" 
+        intervals [7]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [8]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "roof tile" 
+        intervals [9]:
+            xmin = 30.996 
+            xmax = 53.874 
+            text = "" 
+        intervals [10]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "cow" 
+        intervals [11]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [12]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "cow" 
+        intervals [13]:
+            xmin = 57.159 
+            xmax = 66.792 
+            text = "" 
+        intervals [14]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "cow" 
+        intervals [15]:
+            xmin = 67.778 
+            xmax = 71.222 
+            text = "" 
+        intervals [16]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "cow" 
+        intervals [17]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [18]:
+            xmin = 94.843 
+            xmax = 95.882 
+            text = "weather" 
+        intervals [19]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [20]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "air" 
+        intervals [21]:
+            xmin = 97.613 
+            xmax = 110.081 
+            text = "" 
+        intervals [22]:
+            xmin = 110.081 
+            xmax = 111.218 
+            text = "weather" 
+        intervals [23]:
+            xmin = 111.218 
+            xmax = 122.4 
+            text = "" 
+        intervals [24]:
+            xmin = 122.4 
+            xmax = 123.556 
+            text = "weather" 
+        intervals [25]:
+            xmin = 123.556 
+            xmax = 129.339 
+            text = "" 
+        intervals [26]:
+            xmin = 129.339 
+            xmax = 130.458 
+            text = "weather" 
+        intervals [27]:
+            xmin = 130.458 
+            xmax = 132.194 
+            text = "" 
+        intervals [28]:
+            xmin = 132.194 
+            xmax = 133.1 
+            text = "air" 
+        intervals [29]:
+            xmin = 133.1 
+            xmax = 139.435 
+            text = "" 
+        intervals [30]:
+            xmin = 139.435 
+            xmax = 140.305 
+            text = "weather" 
+        intervals [31]:
+            xmin = 140.305 
+            xmax = 145.268 
+            text = "" 
+        intervals [32]:
+            xmin = 145.268 
+            xmax = 146.621 
+            text = "tomorrow" 
+        intervals [33]:
+            xmin = 146.621 
+            xmax = 157.117 
+            text = "" 
+        intervals [34]:
+            xmin = 157.117 
+            xmax = 158.466 
+            text = "ridge (of field)" 
+        intervals [35]:
+            xmin = 158.466 
+            xmax = 202.087 
+            text = "" 
+        intervals [36]:
+            xmin = 202.087 
+            xmax = 202.795 
+            text = "tomorrow" 
+        intervals [37]:
+            xmin = 202.795 
+            xmax = 203.099 
+            text = "I" 
+        intervals [38]:
+            xmin = 203.099 
+            xmax = 203.318 
+            text = "want to" 
+        intervals [39]:
+            xmin = 203.318 
+            xmax = 203.919 
+            text = "go" 
+        intervals [40]:
+            xmin = 203.919 
+            xmax = 214.919 
+            text = "" 
+        intervals [41]:
+            xmin = 214.919 
+            xmax = 216.014 
+            text = "tomorrow" 
+        intervals [42]:
+            xmin = 216.014 
+            xmax = 216.323 
+            text = "I" 
+        intervals [43]:
+            xmin = 216.323 
+            xmax = 216.681 
+            text = "want" 
+        intervals [44]:
+            xmin = 216.681 
+            xmax = 217.384 
+            text = "to go" 
+        intervals [45]:
+            xmin = 217.384 
+            xmax = 217.879 
+            text = "walk" 
+        intervals [46]:
+            xmin = 217.879 
+            xmax = 218.659 
+            text = "ridge of field" 
+        intervals [47]:
+            xmin = 218.659 
+            xmax = 355.694 
+            text = "" 
+        intervals [48]:
+            xmin = 355.694 
+            xmax = 356.619 
+            text = "grandfather (paternal)" 
+        intervals [49]:
+            xmin = 356.619 
+            xmax = 358.024 
+            text = "" 
+        intervals [50]:
+            xmin = 358.024 
+            xmax = 359.179 
+            text = "great grandfather (paternal)" 
+        intervals [51]:
+            xmin = 359.179 
+            xmax = 360.226 
+            text = "" 
+        intervals [52]:
+            xmin = 360.226 
+            xmax = 361.09 
+            text = "grandmother (paternal)" 
+        intervals [53]:
+            xmin = 361.09 
+            xmax = 363.012 
+            text = "" 
+        intervals [54]:
+            xmin = 363.012 
+            xmax = 363.805 
+            text = "great grandmother (paternal)" 
+        intervals [55]:
+            xmin = 363.805 
+            xmax = 367.983 
+            text = "" 
+        intervals [56]:
+            xmin = 367.983 
+            xmax = 368.738 
+            text = "grandmother (paternal)" 
+        intervals [57]:
+            xmin = 368.738 
+            xmax = 372.667 
+            text = "" 
+        intervals [58]:
+            xmin = 372.667 
+            xmax = 373.51 
+            text = "grandfather (paternal)" 
+        intervals [59]:
+            xmin = 373.51 
+            xmax = 381.17 
+            text = "" 
+        intervals [60]:
+            xmin = 381.17 
+            xmax = 382.001 
+            text = "great grandmother (paternal)" 
+        intervals [61]:
+            xmin = 382.001 
+            xmax = 382.885 
+            text = "" 
+        intervals [62]:
+            xmin = 382.885 
+            xmax = 383.566 
+            text = "great grandfather (paternal)" 
+        intervals [63]:
+            xmin = 383.566 
+            xmax = 393.247 
+            text = "" 
+        intervals [64]:
+            xmin = 393.247 
+            xmax = 393.805 
+            text = "father" 
+        intervals [65]:
+            xmin = 393.805 
+            xmax = 394.492 
+            text = "father" 
+        intervals [66]:
+            xmin = 394.492 
+            xmax = 399.552 
+            text = "" 
+        intervals [67]:
+            xmin = 399.552 
+            xmax = 400.438 
+            text = "mother" 
+        intervals [68]:
+            xmin = 400.438 
+            xmax = 401.577 
+            text = "" 
+        intervals [69]:
+            xmin = 401.577 
+            xmax = 402.228 
+            text = "mother" 
+        intervals [70]:
+            xmin = 402.228 
+            xmax = 427.359 
+            text = "" 
+        intervals [71]:
+            xmin = 427.359 
+            xmax = 428.282 
+            text = "uncle (father's older brother)" 
+        intervals [72]:
+            xmin = 428.282 
+            xmax = 429.905 
+            text = "" 
+        intervals [73]:
+            xmin = 429.905 
+            xmax = 430.817 
+            text = "aunt-in-law (father's older brother's wife)" 
+        intervals [74]:
+            xmin = 430.817 
+            xmax = 443.477 
+            text = "" 
+        intervals [75]:
+            xmin = 443.477 
+            xmax = 444.11 
+            text = "uncle (father's younger brother)" 
+        intervals [76]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [77]:
+            xmin = 445.832 
+            xmax = 446.415 
+            text = "uncle (father's younger brother)" 
+        intervals [78]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [79]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "uncle (father's younger brother)" 
+        intervals [80]:
+            xmin = 449.776 
+            xmax = 470.771 
+            text = "" 
+        intervals [81]:
+            xmin = 470.771 
+            xmax = 471.684 
+            text = "aunt-in-law (father's younger brother's wife)" 
+        intervals [82]:
+            xmin = 471.684 
+            xmax = 472.98 
+            text = "" 
+        intervals [83]:
+            xmin = 472.98 
+            xmax = 473.846 
+            text = "aunt-in-law (father's younger brother's wife)" 
+        intervals [84]:
+            xmin = 473.846 
+            xmax = 474.886 
+            text = "" 
+        intervals [85]:
+            xmin = 474.886 
+            xmax = 475.329 
+            text = "?" 
+        intervals [86]:
+            xmin = 475.329 
+            xmax = 493.302 
+            text = "" 
+        intervals [87]:
+            xmin = 493.302 
+            xmax = 494.016 
+            text = "aunt (paternal)" 
+        intervals [88]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [89]:
+            xmin = 495.34 
+            xmax = 495.781 
+            text = "aunt (paternal)" 
+        intervals [90]:
+            xmin = 495.781 
+            xmax = 507.361 
+            text = "" 
+        intervals [91]:
+            xmin = 507.361 
+            xmax = 507.981 
+            text = "paddy" 
+        intervals [92]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [93]:
+            xmin = 510.161 
+            xmax = 510.66 
+            text = "paddy" 
+        intervals [94]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [95]:
+            xmin = 511.652 
+            xmax = 512.18 
+            text = "paddy" 
+        intervals [96]:
+            xmin = 512.18 
+            xmax = 517.08 
+            text = "" 
+        intervals [97]:
+            xmin = 517.08 
+            xmax = 517.859 
+            text = "uncle-in-law (father's sister's husband)" 
+        intervals [98]:
+            xmin = 517.859 
+            xmax = 519.25 
+            text = "" 
+        intervals [99]:
+            xmin = 519.25 
+            xmax = 520.129 
+            text = "uncle-in-law (father's sister's husband)" 
+        intervals [100]:
+            xmin = 520.129 
+            xmax = 528.696 
+            text = "" 
+        intervals [101]:
+            xmin = 528.696 
+            xmax = 529.374 
+            text = "aunt (paternal)" 
+        intervals [102]:
+            xmin = 529.374 
+            xmax = 534.264 
+            text = "" 
+        intervals [103]:
+            xmin = 534.264 
+            xmax = 534.982 
+            text = "uncle-in-law (father's sister's husband)" 
+        intervals [104]:
+            xmin = 534.982 
+            xmax = 545.481 
+            text = "" 
+        intervals [105]:
+            xmin = 545.481 
+            xmax = 545.796 
+            text = "crutch" 
+        intervals [106]:
+            xmin = 545.796 
+            xmax = 567.291 
+            text = "" 
+        intervals [107]:
+            xmin = 567.291 
+            xmax = 568.36 
+            text = "grandfather (maternal)" 
+        intervals [108]:
+            xmin = 568.36 
+            xmax = 570.654 
+            text = "" 
+        intervals [109]:
+            xmin = 570.654 
+            xmax = 571.473 
+            text = "grandfather (maternal)" 
+        intervals [110]:
+            xmin = 571.473 
+            xmax = 579.555 
+            text = "" 
+        intervals [111]:
+            xmin = 579.555 
+            xmax = 580.011 
+            text = "grandmother (maternal)?" 
+        intervals [112]:
+            xmin = 580.011 
+            xmax = 595.851 
+            text = "" 
+        intervals [113]:
+            xmin = 595.851 
+            xmax = 596.925 
+            text = "grandfather (maternal)" 
+        intervals [114]:
+            xmin = 596.925 
+            xmax = 599.061 
+            text = "" 
+        intervals [115]:
+            xmin = 599.061 
+            xmax = 599.765 
+            text = "grandfather (paternal)" 
+        intervals [116]:
+            xmin = 599.765 
+            xmax = 600.343 
+            text = "grandmother (maternal)" 
+        intervals [117]:
+            xmin = 600.343 
+            xmax = 608.819 
+            text = "" 
+        intervals [118]:
+            xmin = 608.819 
+            xmax = 609.566 
+            text = "uncle (maternal)" 
+        intervals [119]:
+            xmin = 609.566 
+            xmax = 611.713 
+            text = "" 
+        intervals [120]:
+            xmin = 611.713 
+            xmax = 612.796 
+            text = "uncle (maternal)" 
+        intervals [121]:
+            xmin = 612.796 
+            xmax = 623.357 
+            text = "" 
+        intervals [122]:
+            xmin = 623.357 
+            xmax = 624.462 
+            text = "aunt-in-law (maternal)" 
+        intervals [123]:
+            xmin = 624.462 
+            xmax = 625.811 
+            text = "" 
+        intervals [124]:
+            xmin = 625.811 
+            xmax = 626.937 
+            text = "aunt-in-law (maternal)" 
+        intervals [125]:
+            xmin = 626.937 
+            xmax = 633.626 
+            text = "" 
+        intervals [126]:
+            xmin = 633.626 
+            xmax = 634.419 
+            text = "uncle (maternal)" 
+        intervals [127]:
+            xmin = 634.419 
+            xmax = 675.614 
+            text = "" 
+        intervals [128]:
+            xmin = 675.614 
+            xmax = 676.01 
+            text = "aunt (maternal)" 
+        intervals [129]:
+            xmin = 676.01 
+            xmax = 680.356 
+            text = "" 
+        intervals [130]:
+            xmin = 680.356 
+            xmax = 680.685 
+            text = "this" 
+        intervals [131]:
+            xmin = 680.685 
+            xmax = 680.828 
+            text = "" 
+        intervals [132]:
+            xmin = 680.828 
+            xmax = 681.473 
+            text = "uncle-in-law (maternal)" 
+        intervals [133]:
+            xmin = 681.473 
+            xmax = 713.231 
+            text = "" 
+        intervals [134]:
+            xmin = 713.231 
+            xmax = 714.458 
+            text = "father-in-law (man's wife's father)" 
+        intervals [135]:
+            xmin = 714.458 
+            xmax = 715.583 
+            text = "" 
+        intervals [136]:
+            xmin = 715.583 
+            xmax = 716.461 
+            text = "father-in-law (man's wife's father)" 
+        intervals [137]:
+            xmin = 716.461 
+            xmax = 717.102 
+            text = "" 
+        intervals [138]:
+            xmin = 717.102 
+            xmax = 717.915 
+            text = "mother-in-law (man's wife's mother)" 
+        intervals [139]:
+            xmin = 717.915 
+            xmax = 751.641 
+            text = "" 
+        intervals [140]:
+            xmin = 751.641 
+            xmax = 752.234 
+            text = "father" 
+        intervals [141]:
+            xmin = 752.234 
+            xmax = 752.598 
+            text = "mother" 
+        intervals [142]:
+            xmin = 752.598 
+            xmax = 769.912 
+            text = "" 
+        intervals [143]:
+            xmin = 769.912 
+            xmax = 770.278 
+            text = "mother" 
+        intervals [144]:
+            xmin = 770.278 
+            xmax = 809.531 
+            text = "" 
+        intervals [145]:
+            xmin = 809.531 
+            xmax = 810.404 
+            text = "husband" 
+        intervals [146]:
+            xmin = 810.404 
+            xmax = 810.935 
+            text = "" 
+        intervals [147]:
+            xmin = 810.935 
+            xmax = 811.66 
+            text = "wife" 
+        intervals [148]:
+            xmin = 811.66 
+            xmax = 820.016 
+            text = "" 
+        intervals [149]:
+            xmin = 820.016 
+            xmax = 820.892 
+            text = "brother (older)" 
+        intervals [150]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [151]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "brother (older)" 
+        intervals [152]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [153]:
+            xmin = 825.631 
+            xmax = 826.067 
+            text = "brother (older)" 
+        intervals [154]:
+            xmin = 826.067 
+            xmax = 828.456 
+            text = "" 
+        intervals [155]:
+            xmin = 828.456 
+            xmax = 829.235 
+            text = "brother (older)" 
+        intervals [156]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [157]:
+            xmin = 830.59 
+            xmax = 831.468 
+            text = "sister-in-law (older brother's wife)" 
+        intervals [158]:
+            xmin = 831.468 
+            xmax = 837.601 
+            text = "" 
+        intervals [159]:
+            xmin = 837.601 
+            xmax = 838.453 
+            text = "sister-in-law (older brother's wife)" 
+        intervals [160]:
+            xmin = 838.453 
+            xmax = 840.882 
+            text = "" 
+        intervals [161]:
+            xmin = 840.882 
+            xmax = 841.634 
+            text = "brother (older)" 
+        intervals [162]:
+            xmin = 841.634 
+            xmax = 845.259 
+            text = "" 
+        intervals [163]:
+            xmin = 845.259 
+            xmax = 846.136 
+            text = "brother (older)" 
+        intervals [164]:
+            xmin = 846.136 
+            xmax = 850.895 
+            text = "" 
+        intervals [165]:
+            xmin = 850.895 
+            xmax = 851.756 
+            text = "brother (younger)" 
+        intervals [166]:
+            xmin = 851.756 
+            xmax = 853.805 
+            text = "" 
+        intervals [167]:
+            xmin = 853.805 
+            xmax = 854.517 
+            text = "brother (younger)" 
+        intervals [168]:
+            xmin = 854.517 
+            xmax = 861.109 
+            text = "" 
+        intervals [169]:
+            xmin = 861.109 
+            xmax = 861.82 
+            text = "brother (younger)" 
+        intervals [170]:
+            xmin = 861.82 
+            xmax = 913.84 
+            text = "" 
+    item [5]:
+        class = "IntervalTier" 
+        name = "def-syl-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 128 
+        intervals [1]:
+            xmin = 0 
+            xmax = 14.633 
+            text = "" 
+        intervals [2]:
+            xmin = 14.633 
+            xmax = 15.623421214533874 
+            text = "ŋɔ22" 
+        intervals [3]:
+            xmin = 15.623421214533874 
+            xmax = 20.411 
+            text = "" 
+        intervals [4]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "ŋɔ213" 
+        intervals [5]:
+            xmin = 21.494 
+            xmax = 28.333 
+            text = "" 
+        intervals [6]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "ŋɔ22" 
+        intervals [7]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [8]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "ŋɔ213" 
+        intervals [9]:
+            xmin = 30.996 
+            xmax = 53.874 
+            text = "" 
+        intervals [10]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "ŋɔu22" 
+        intervals [11]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [12]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "ŋɔu22" 
+        intervals [13]:
+            xmin = 57.159 
+            xmax = 66.792 
+            text = "" 
+        intervals [14]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "ŋɔu22" 
+        intervals [15]:
+            xmin = 67.778 
+            xmax = 71.222 
+            text = "" 
+        intervals [16]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "ŋɔu22" 
+        intervals [17]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [18]:
+            xmin = 94.843 
+            xmax = 95.28495430343442 
+            text = "tʰaŋ44" 
+        intervals [19]:
+            xmin = 95.28495430343442 
+            xmax = 95.6431850114903 
+            text = "kʰi21" 
+        intervals [20]:
+            xmin = 95.6431850114903 
+            xmax = 95.882 
+            text = "" 
+        intervals [21]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [22]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "kʰi21" 
+        intervals [23]:
+            xmin = 97.613 
+            xmax = 110.081 
+            text = "" 
+        intervals [24]:
+            xmin = 110.081 
+            xmax = 110.59791847993269 
+            text = "tʰaŋ44" 
+        intervals [25]:
+            xmin = 110.59791847993269 
+            xmax = 111.218 
+            text = "kʰi21" 
+        intervals [26]:
+            xmin = 111.218 
+            xmax = 122.4 
+            text = "" 
+        intervals [27]:
+            xmin = 122.4 
+            xmax = 122.92420313947596 
+            text = "tʰaŋ44" 
+        intervals [28]:
+            xmin = 122.92420313947596 
+            xmax = 123.556 
+            text = "kʰi21" 
+        intervals [29]:
+            xmin = 123.556 
+            xmax = 129.339 
+            text = "" 
+        intervals [30]:
+            xmin = 129.339 
+            xmax = 129.82415394696366 
+            text = "tʰaŋ44" 
+        intervals [31]:
+            xmin = 129.82415394696366 
+            xmax = 130.458 
+            text = "kʰi21" 
+        intervals [32]:
+            xmin = 130.458 
+            xmax = 132.194 
+            text = "" 
+        intervals [33]:
+            xmin = 132.194 
+            xmax = 133.1 
+            text = "kʰi21" 
+        intervals [34]:
+            xmin = 133.1 
+            xmax = 139.435 
+            text = "" 
+        intervals [35]:
+            xmin = 139.435 
+            xmax = 139.79233576559787 
+            text = "tʰaŋ44" 
+        intervals [36]:
+            xmin = 139.79233576559787 
+            xmax = 140.305 
+            text = "kʰi21" 
+        intervals [37]:
+            xmin = 140.305 
+            xmax = 145.268 
+            text = "" 
+        intervals [38]:
+            xmin = 145.268 
+            xmax = 145.81500663316083 
+            text = "tʰan24" 
+        intervals [39]:
+            xmin = 145.81500663316083 
+            xmax = 146.621 
+            text = "tʰiu22" 
+        intervals [40]:
+            xmin = 146.621 
+            xmax = 157.117 
+            text = "" 
+        intervals [41]:
+            xmin = 157.117 
+            xmax = 157.7832084978467 
+            text = "tʰan22" 
+        intervals [42]:
+            xmin = 157.7832084978467 
+            xmax = 158.466 
+            text = "tʰiu22" 
+        intervals [43]:
+            xmin = 158.466 
+            xmax = 202.087 
+            text = "" 
+        intervals [44]:
+            xmin = 202.087 
+            xmax = 202.4692515245006 
+            text = "tʰan24" 
+        intervals [45]:
+            xmin = 202.4692515245006 
+            xmax = 202.795 
+            text = "tʰiu22" 
+        intervals [46]:
+            xmin = 202.795 
+            xmax = 203.318 
+            text = "" 
+        intervals [47]:
+            xmin = 203.318 
+            xmax = 203.919 
+            text = "xiu44" 
+        intervals [48]:
+            xmin = 203.919 
+            xmax = 372.667 
+            text = "" 
+        intervals [49]:
+            xmin = 372.667 
+            xmax = 372.9589644863745 
+            text = "a22" 
+        intervals [50]:
+            xmin = 372.9589644863745 
+            xmax = 373.51 
+            text = "ta44" 
+        intervals [51]:
+            xmin = 373.51 
+            xmax = 381.17 
+            text = "" 
+        intervals [52]:
+            xmin = 381.17 
+            xmax = 381.517641039827 
+            text = "tʰuai51" 
+        intervals [53]:
+            xmin = 381.517641039827 
+            xmax = 382.001 
+            text = "ma24" 
+        intervals [54]:
+            xmin = 382.001 
+            xmax = 399.552 
+            text = "" 
+        intervals [55]:
+            xmin = 399.552 
+            xmax = 399.6099100816083 
+            text = "" 
+        intervals [56]:
+            xmin = 399.6099100816083 
+            xmax = 400.30799901111027 
+            text = "ne44" 
+        intervals [57]:
+            xmin = 400.30799901111027 
+            xmax = 427.359 
+            text = "" 
+        intervals [58]:
+            xmin = 427.359 
+            xmax = 427.8898905309062 
+            text = "tʰuai51" 
+        intervals [59]:
+            xmin = 427.8898905309062 
+            xmax = 428.282 
+            text = "z0057" 
+        intervals [60]:
+            xmin = 428.282 
+            xmax = 429.905 
+            text = "" 
+        intervals [61]:
+            xmin = 429.905 
+            xmax = 430.2865266285466 
+            text = "tʰuai51" 
+        intervals [62]:
+            xmin = 430.2865266285466 
+            xmax = 430.817 
+            text = "nia24" 
+        intervals [63]:
+            xmin = 430.817 
+            xmax = 443.477 
+            text = "" 
+        intervals [64]:
+            xmin = 443.477 
+            xmax = 444.11 
+            text = "z0058" 
+        intervals [65]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [66]:
+            xmin = 445.832 
+            xmax = 446.415 
+            text = "z0057" 
+        intervals [67]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [68]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "z0057" 
+        intervals [69]:
+            xmin = 449.776 
+            xmax = 493.302 
+            text = "" 
+        intervals [70]:
+            xmin = 493.302 
+            xmax = 494.016 
+            text = "ku21" 
+        intervals [71]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [72]:
+            xmin = 495.34 
+            xmax = 495.781 
+            text = "ku21" 
+        intervals [73]:
+            xmin = 495.781 
+            xmax = 507.361 
+            text = "" 
+        intervals [74]:
+            xmin = 507.361 
+            xmax = 507.981 
+            text = "kuʔ5" 
+        intervals [75]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [76]:
+            xmin = 510.161 
+            xmax = 510.66 
+            text = "kuʔ5" 
+        intervals [77]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [78]:
+            xmin = 511.652 
+            xmax = 512.18 
+            text = "kuʔ5" 
+        intervals [79]:
+            xmin = 512.18 
+            xmax = 567.291 
+            text = "" 
+        intervals [80]:
+            xmin = 567.291 
+            xmax = 567.8533464402685 
+            text = "i213" 
+        intervals [81]:
+            xmin = 567.8533464402685 
+            xmax = 568.36 
+            text = "ta55" 
+        intervals [82]:
+            xmin = 568.36 
+            xmax = 570.654 
+            text = "" 
+        intervals [83]:
+            xmin = 570.654 
+            xmax = 571.0177154191698 
+            text = "i21" 
+        intervals [84]:
+            xmin = 571.0177154191698 
+            xmax = 571.473 
+            text = "ta55" 
+        intervals [85]:
+            xmin = 571.473 
+            xmax = 611.713 
+            text = "" 
+        intervals [86]:
+            xmin = 611.713 
+            xmax = 612.1964928511328 
+            text = "kʰiu21" 
+        intervals [87]:
+            xmin = 612.1964928511328 
+            xmax = 612.796 
+            text = "kuŋ55" 
+        intervals [88]:
+            xmin = 612.796 
+            xmax = 623.357 
+            text = "" 
+        intervals [89]:
+            xmin = 623.357 
+            xmax = 623.848373988944 
+            text = "kʰin44" 
+        intervals [90]:
+            xmin = 623.848373988944 
+            xmax = 624.462 
+            text = "mɔ22" 
+        intervals [91]:
+            xmin = 624.462 
+            xmax = 625.811 
+            text = "" 
+        intervals [92]:
+            xmin = 625.811 
+            xmax = 626.3176444783222 
+            text = "kʰin44" 
+        intervals [93]:
+            xmin = 626.3176444783222 
+            xmax = 626.937 
+            text = "mɔ22" 
+        intervals [94]:
+            xmin = 626.937 
+            xmax = 680.828 
+            text = "" 
+        intervals [95]:
+            xmin = 680.828 
+            xmax = 681.0438378985415 
+            text = "i22" 
+        intervals [96]:
+            xmin = 681.0438378985415 
+            xmax = 681.473 
+            text = "tɕʰiɔŋ21" 
+        intervals [97]:
+            xmin = 681.473 
+            xmax = 809.531 
+            text = "" 
+        intervals [98]:
+            xmin = 809.531 
+            xmax = 809.8849686898342 
+            text = "lɔu24" 
+        intervals [99]:
+            xmin = 809.8849686898342 
+            xmax = 810.404 
+            text = "kuŋ44" 
+        intervals [100]:
+            xmin = 810.404 
+            xmax = 820.016 
+            text = "" 
+        intervals [101]:
+            xmin = 820.016 
+            xmax = 820.2219531260967 
+            text = "a22" 
+        intervals [102]:
+            xmin = 820.2219531260967 
+            xmax = 820.824450215123 
+            text = "xĩã44" 
+        intervals [103]:
+            xmin = 820.824450215123 
+            xmax = 820.892 
+            text = "" 
+        intervals [104]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [105]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "xĩã44" 
+        intervals [106]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [107]:
+            xmin = 825.631 
+            xmax = 826.067 
+            text = "xĩã44" 
+        intervals [108]:
+            xmin = 826.067 
+            xmax = 828.456 
+            text = "" 
+        intervals [109]:
+            xmin = 828.456 
+            xmax = 828.6170788841198 
+            text = "a1" 
+        intervals [110]:
+            xmin = 828.6170788841198 
+            xmax = 829.235 
+            text = "xĩã44" 
+        intervals [111]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [112]:
+            xmin = 830.59 
+            xmax = 830.7480885125269 
+            text = "a1" 
+        intervals [113]:
+            xmin = 830.7480885125269 
+            xmax = 831.468 
+            text = "sɔu213" 
+        intervals [114]:
+            xmin = 831.468 
+            xmax = 837.601 
+            text = "" 
+        intervals [115]:
+            xmin = 837.601 
+            xmax = 837.7534427710624 
+            text = "a1" 
+        intervals [116]:
+            xmin = 837.7534427710624 
+            xmax = 838.453 
+            text = "sɔu213" 
+        intervals [117]:
+            xmin = 838.453 
+            xmax = 840.882 
+            text = "" 
+        intervals [118]:
+            xmin = 840.882 
+            xmax = 841.0263961578931 
+            text = "a1" 
+        intervals [119]:
+            xmin = 841.0263961578931 
+            xmax = 841.5546296441386 
+            text = "xĩã44" 
+        intervals [120]:
+            xmin = 841.5546296441386 
+            xmax = 841.634 
+            text = "" 
+        intervals [121]:
+            xmin = 841.634 
+            xmax = 845.259 
+            text = "" 
+        intervals [122]:
+            xmin = 845.259 
+            xmax = 845.4119519825244 
+            text = "a1" 
+        intervals [123]:
+            xmin = 845.4119519825244 
+            xmax = 846.136 
+            text = "xĩã44" 
+        intervals [124]:
+            xmin = 846.136 
+            xmax = 850.895 
+            text = "" 
+        intervals [125]:
+            xmin = 850.895 
+            xmax = 851.05164958947 
+            text = "a1" 
+        intervals [126]:
+            xmin = 851.05164958947 
+            xmax = 851.5717761342473 
+            text = "tʰai21" 
+        intervals [127]:
+            xmin = 851.5717761342473 
+            xmax = 851.756 
+            text = "" 
+        intervals [128]:
+            xmin = 851.756 
+            xmax = 913.84 
+            text = "" 
+    item [6]:
+        class = "IntervalTier" 
+        name = "def-character-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 90 
+        intervals [1]:
+            xmin = 0 
+            xmax = 14.633 
+            text = "" 
+        intervals [2]:
+            xmin = 14.633 
+            xmax = 15.623421214533874 
+            text = "tooth" 
+        intervals [3]:
+            xmin = 15.623421214533874 
+            xmax = 20.411 
+            text = "" 
+        intervals [4]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "tile" 
+        intervals [5]:
+            xmin = 21.494 
+            xmax = 28.333 
+            text = "" 
+        intervals [6]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "tooth" 
+        intervals [7]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [8]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "tile" 
+        intervals [9]:
+            xmin = 30.996 
+            xmax = 53.874 
+            text = "" 
+        intervals [10]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "cow" 
+        intervals [11]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [12]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "cow" 
+        intervals [13]:
+            xmin = 57.159 
+            xmax = 66.792 
+            text = "" 
+        intervals [14]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "cow" 
+        intervals [15]:
+            xmin = 67.778 
+            xmax = 71.222 
+            text = "" 
+        intervals [16]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "cow" 
+        intervals [17]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [18]:
+            xmin = 94.843 
+            xmax = 95.28495430343442 
+            text = "" 
+        intervals [19]:
+            xmin = 95.28495430343442 
+            xmax = 95.6431850114903 
+            text = "" 
+        intervals [20]:
+            xmin = 95.6431850114903 
+            xmax = 95.882 
+            text = "" 
+        intervals [21]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [22]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "air" 
+        intervals [23]:
+            xmin = 97.613 
+            xmax = 110.081 
+            text = "" 
+        intervals [24]:
+            xmin = 110.081 
+            xmax = 110.59791847993269 
+            text = "" 
+        intervals [25]:
+            xmin = 110.59791847993269 
+            xmax = 111.218 
+            text = "" 
+        intervals [26]:
+            xmin = 111.218 
+            xmax = 122.4 
+            text = "" 
+        intervals [27]:
+            xmin = 122.4 
+            xmax = 122.92420313947596 
+            text = "" 
+        intervals [28]:
+            xmin = 122.92420313947596 
+            xmax = 123.556 
+            text = "" 
+        intervals [29]:
+            xmin = 123.556 
+            xmax = 129.339 
+            text = "" 
+        intervals [30]:
+            xmin = 129.339 
+            xmax = 129.82415394696366 
+            text = "" 
+        intervals [31]:
+            xmin = 129.82415394696366 
+            xmax = 130.458 
+            text = "" 
+        intervals [32]:
+            xmin = 130.458 
+            xmax = 132.194 
+            text = "" 
+        intervals [33]:
+            xmin = 132.194 
+            xmax = 133.1 
+            text = "air" 
+        intervals [34]:
+            xmin = 133.1 
+            xmax = 139.435 
+            text = "" 
+        intervals [35]:
+            xmin = 139.435 
+            xmax = 139.79233576559787 
+            text = "" 
+        intervals [36]:
+            xmin = 139.79233576559787 
+            xmax = 140.305 
+            text = "" 
+        intervals [37]:
+            xmin = 140.305 
+            xmax = 145.268 
+            text = "" 
+        intervals [38]:
+            xmin = 145.268 
+            xmax = 145.81500663316083 
+            text = "" 
+        intervals [39]:
+            xmin = 145.81500663316083 
+            xmax = 146.621 
+            text = "" 
+        intervals [40]:
+            xmin = 146.621 
+            xmax = 157.117 
+            text = "" 
+        intervals [41]:
+            xmin = 157.117 
+            xmax = 157.7832084978467 
+            text = "" 
+        intervals [42]:
+            xmin = 157.7832084978467 
+            xmax = 158.466 
+            text = "" 
+        intervals [43]:
+            xmin = 158.466 
+            xmax = 399.6099100816083 
+            text = "" 
+        intervals [44]:
+            xmin = 399.6099100816083 
+            xmax = 400.30799901111027 
+            text = "mother" 
+        intervals [45]:
+            xmin = 400.30799901111027 
+            xmax = 443.477 
+            text = "" 
+        intervals [46]:
+            xmin = 443.477 
+            xmax = 444.11 
+            text = "uncle (father's younger brother)" 
+        intervals [47]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [48]:
+            xmin = 445.832 
+            xmax = 446.415 
+            text = "uncle (father's younger brother)" 
+        intervals [49]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [50]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "uncle (father's younger brother)" 
+        intervals [51]:
+            xmin = 449.776 
+            xmax = 493.302 
+            text = "" 
+        intervals [52]:
+            xmin = 493.302 
+            xmax = 494.016 
+            text = "aunt (paternal)" 
+        intervals [53]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [54]:
+            xmin = 495.34 
+            xmax = 495.781 
+            text = "aunt" 
+        intervals [55]:
+            xmin = 495.781 
+            xmax = 507.361 
+            text = "" 
+        intervals [56]:
+            xmin = 507.361 
+            xmax = 507.981 
+            text = "paddy" 
+        intervals [57]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [58]:
+            xmin = 510.161 
+            xmax = 510.66 
+            text = "paddy" 
+        intervals [59]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [60]:
+            xmin = 511.652 
+            xmax = 512.18 
+            text = "paddy" 
+        intervals [61]:
+            xmin = 512.18 
+            xmax = 567.291 
+            text = "" 
+        intervals [62]:
+            xmin = 567.291 
+            xmax = 568.36 
+            text = "" 
+        intervals [63]:
+            xmin = 568.36 
+            xmax = 625.811 
+            text = "" 
+        intervals [64]:
+            xmin = 625.811 
+            xmax = 626.3176444783222 
+            text = "" 
+        intervals [65]:
+            xmin = 626.3176444783222 
+            xmax = 820.016 
+            text = "" 
+        intervals [66]:
+            xmin = 820.016 
+            xmax = 820.2219531260967 
+            text = "阿" 
+        intervals [67]:
+            xmin = 820.2219531260967 
+            xmax = 820.824450215123 
+            text = "brother (older)" 
+        intervals [68]:
+            xmin = 820.824450215123 
+            xmax = 820.892 
+            text = "" 
+        intervals [69]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [70]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "brother (older)" 
+        intervals [71]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [72]:
+            xmin = 825.631 
+            xmax = 826.067 
+            text = "brother (older)" 
+        intervals [73]:
+            xmin = 826.067 
+            xmax = 828.456 
+            text = "" 
+        intervals [74]:
+            xmin = 828.456 
+            xmax = 828.6170788841198 
+            text = "阿" 
+        intervals [75]:
+            xmin = 828.6170788841198 
+            xmax = 829.235 
+            text = "brother (older)" 
+        intervals [76]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [77]:
+            xmin = 830.59 
+            xmax = 830.7480885125269 
+            text = "阿" 
+        intervals [78]:
+            xmin = 830.7480885125269 
+            xmax = 831.468 
+            text = "sister-in-law (older brother's wife)" 
+        intervals [79]:
+            xmin = 831.468 
+            xmax = 840.882 
+            text = "" 
+        intervals [80]:
+            xmin = 840.882 
+            xmax = 841.0263961578931 
+            text = "阿" 
+        intervals [81]:
+            xmin = 841.0263961578931 
+            xmax = 841.5546296441386 
+            text = "brother (older)" 
+        intervals [82]:
+            xmin = 841.5546296441386 
+            xmax = 841.634 
+            text = "" 
+        intervals [83]:
+            xmin = 841.634 
+            xmax = 845.259 
+            text = "" 
+        intervals [84]:
+            xmin = 845.259 
+            xmax = 845.4119519825244 
+            text = "阿" 
+        intervals [85]:
+            xmin = 845.4119519825244 
+            xmax = 846.136 
+            text = "brother (older)" 
+        intervals [86]:
+            xmin = 846.136 
+            xmax = 850.895 
+            text = "" 
+        intervals [87]:
+            xmin = 850.895 
+            xmax = 851.05164958947 
+            text = "阿" 
+        intervals [88]:
+            xmin = 851.05164958947 
+            xmax = 851.5717761342473 
+            text = "brother (younger)" 
+        intervals [89]:
+            xmin = 851.5717761342473 
+            xmax = 851.756 
+            text = "" 
+        intervals [90]:
+            xmin = 851.756 
+            xmax = 913.84 
+            text = "" 
+    item [7]:
+        class = "IntervalTier" 
+        name = "phoneme-She-A" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 105 
+        intervals [1]:
+            xmin = 0 
+            xmax = 14.633 
+            text = "" 
+        intervals [2]:
+            xmin = 14.633 
+            xmax = 15.623421214533874 
+            text = "ŋɔ22" 
+        intervals [3]:
+            xmin = 15.623421214533874 
+            xmax = 20.411 
+            text = "" 
+        intervals [4]:
+            xmin = 20.411 
+            xmax = 21.494 
+            text = "ŋɔ213" 
+        intervals [5]:
+            xmin = 21.494 
+            xmax = 28.333 
+            text = "" 
+        intervals [6]:
+            xmin = 28.333 
+            xmax = 29.402 
+            text = "ŋɔ22" 
+        intervals [7]:
+            xmin = 29.402 
+            xmax = 29.875 
+            text = "" 
+        intervals [8]:
+            xmin = 29.875 
+            xmax = 30.996 
+            text = "ŋɔ213" 
+        intervals [9]:
+            xmin = 30.996 
+            xmax = 53.874 
+            text = "" 
+        intervals [10]:
+            xmin = 53.874 
+            xmax = 55.193 
+            text = "ŋɔu22" 
+        intervals [11]:
+            xmin = 55.193 
+            xmax = 56.285 
+            text = "" 
+        intervals [12]:
+            xmin = 56.285 
+            xmax = 57.159 
+            text = "ŋɔu22" 
+        intervals [13]:
+            xmin = 57.159 
+            xmax = 66.792 
+            text = "" 
+        intervals [14]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "ŋɔu22" 
+        intervals [15]:
+            xmin = 67.778 
+            xmax = 71.222 
+            text = "" 
+        intervals [16]:
+            xmin = 71.222 
+            xmax = 71.9 
+            text = "ŋɔu22" 
+        intervals [17]:
+            xmin = 71.9 
+            xmax = 94.843 
+            text = "" 
+        intervals [18]:
+            xmin = 94.843 
+            xmax = 94.93523841696222 
+            text = "tʰ" 
+        intervals [19]:
+            xmin = 94.93523841696222 
+            xmax = 95.11283326713593 
+            text = "a" 
+        intervals [20]:
+            xmin = 95.11283326713593 
+            xmax = 95.28495430343442 
+            text = "n" 
+        intervals [21]:
+            xmin = 95.28495430343442 
+            xmax = 95.42362425493992 
+            text = "kʰ" 
+        intervals [22]:
+            xmin = 95.42362425493992 
+            xmax = 95.6431850114903 
+            text = "i21" 
+        intervals [23]:
+            xmin = 95.6431850114903 
+            xmax = 95.882 
+            text = "" 
+        intervals [24]:
+            xmin = 95.882 
+            xmax = 96.904 
+            text = "" 
+        intervals [25]:
+            xmin = 96.904 
+            xmax = 97.16615609845469 
+            text = "kʰ" 
+        intervals [26]:
+            xmin = 97.16615609845469 
+            xmax = 97.42513405155256 
+            text = "i" 
+        intervals [27]:
+            xmin = 97.42513405155256 
+            xmax = 97.613 
+            text = "" 
+        intervals [28]:
+            xmin = 97.613 
+            xmax = 132.194 
+            text = "" 
+        intervals [29]:
+            xmin = 132.194 
+            xmax = 132.50248042577445 
+            text = "kʰ" 
+        intervals [30]:
+            xmin = 132.50248042577445 
+            xmax = 132.88326961584391 
+            text = "i" 
+        intervals [31]:
+            xmin = 132.88326961584391 
+            xmax = 133.1 
+            text = "" 
+        intervals [32]:
+            xmin = 133.1 
+            xmax = 399.552 
+            text = "" 
+        intervals [33]:
+            xmin = 399.552 
+            xmax = 399.6099100816083 
+            text = "" 
+        intervals [34]:
+            xmin = 399.6099100816083 
+            xmax = 400.30799901111027 
+            text = "ne44" 
+        intervals [35]:
+            xmin = 400.30799901111027 
+            xmax = 443.477 
+            text = "" 
+        intervals [36]:
+            xmin = 443.477 
+            xmax = 443.5843298897112 
+            text = "tɕ" 
+        intervals [37]:
+            xmin = 443.5843298897112 
+            xmax = 443.9296736324732 
+            text = "e" 
+        intervals [38]:
+            xmin = 443.9296736324732 
+            xmax = 444.11 
+            text = "" 
+        intervals [39]:
+            xmin = 444.11 
+            xmax = 445.832 
+            text = "" 
+        intervals [40]:
+            xmin = 445.832 
+            xmax = 445.98955078125005 
+            text = "tɕ" 
+        intervals [41]:
+            xmin = 445.98955078125005 
+            xmax = 446.27314772591563 
+            text = "e" 
+        intervals [42]:
+            xmin = 446.27314772591563 
+            xmax = 446.415 
+            text = "" 
+        intervals [43]:
+            xmin = 446.415 
+            xmax = 449.134 
+            text = "" 
+        intervals [44]:
+            xmin = 449.134 
+            xmax = 449.31350796992626 
+            text = "tɕ" 
+        intervals [45]:
+            xmin = 449.31350796992626 
+            xmax = 449.6126518104011 
+            text = "e" 
+        intervals [46]:
+            xmin = 449.6126518104011 
+            xmax = 449.776 
+            text = "" 
+        intervals [47]:
+            xmin = 449.776 
+            xmax = 493.302 
+            text = "" 
+        intervals [48]:
+            xmin = 493.302 
+            xmax = 493.40634582096834 
+            text = "k" 
+        intervals [49]:
+            xmin = 493.40634582096834 
+            xmax = 493.81385256134183 
+            text = "u" 
+        intervals [50]:
+            xmin = 493.81385256134183 
+            xmax = 494.016 
+            text = "" 
+        intervals [51]:
+            xmin = 494.016 
+            xmax = 495.34 
+            text = "" 
+        intervals [52]:
+            xmin = 495.34 
+            xmax = 495.43878271523954 
+            text = "k" 
+        intervals [53]:
+            xmin = 495.43878271523954 
+            xmax = 495.68247543382665 
+            text = "u" 
+        intervals [54]:
+            xmin = 495.68247543382665 
+            xmax = 495.781 
+            text = "" 
+        intervals [55]:
+            xmin = 495.781 
+            xmax = 507.361 
+            text = "" 
+        intervals [56]:
+            xmin = 507.361 
+            xmax = 507.45233427728715 
+            text = "k" 
+        intervals [57]:
+            xmin = 507.45233427728715 
+            xmax = 507.80655460154884 
+            text = "u" 
+        intervals [58]:
+            xmin = 507.80655460154884 
+            xmax = 507.981 
+            text = "" 
+        intervals [59]:
+            xmin = 507.981 
+            xmax = 510.161 
+            text = "" 
+        intervals [60]:
+            xmin = 510.161 
+            xmax = 510.22340953740223 
+            text = "k" 
+        intervals [61]:
+            xmin = 510.22340953740223 
+            xmax = 510.55582007047985 
+            text = "u" 
+        intervals [62]:
+            xmin = 510.55582007047985 
+            xmax = 510.66 
+            text = "" 
+        intervals [63]:
+            xmin = 510.66 
+            xmax = 511.652 
+            text = "" 
+        intervals [64]:
+            xmin = 511.652 
+            xmax = 511.7591437101911 
+            text = "k" 
+        intervals [65]:
+            xmin = 511.7591437101911 
+            xmax = 512.0651293789808 
+            text = "u" 
+        intervals [66]:
+            xmin = 512.0651293789808 
+            xmax = 512.18 
+            text = "" 
+        intervals [67]:
+            xmin = 512.18 
+            xmax = 820.016 
+            text = "" 
+        intervals [68]:
+            xmin = 820.016 
+            xmax = 820.2219531260967 
+            text = "a" 
+        intervals [69]:
+            xmin = 820.2219531260967 
+            xmax = 820.3101373081544 
+            text = "x" 
+        intervals [70]:
+            xmin = 820.3101373081544 
+            xmax = 820.824450215123 
+            text = "ĩã" 
+        intervals [71]:
+            xmin = 820.824450215123 
+            xmax = 820.892 
+            text = "" 
+        intervals [72]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [73]:
+            xmin = 822.383 
+            xmax = 822.6285994493586 
+            text = "x" 
+        intervals [74]:
+            xmin = 822.6285994493586 
+            xmax = 823.18 
+            text = "ĩã44" 
+        intervals [75]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [76]:
+            xmin = 825.631 
+            xmax = 825.6869513067709 
+            text = "x" 
+        intervals [77]:
+            xmin = 825.6869513067709 
+            xmax = 826.067 
+            text = "ĩã44" 
+        intervals [78]:
+            xmin = 826.067 
+            xmax = 828.456 
+            text = "" 
+        intervals [79]:
+            xmin = 828.456 
+            xmax = 828.6170788841198 
+            text = "a" 
+        intervals [80]:
+            xmin = 828.6170788841198 
+            xmax = 828.7083205950705 
+            text = "x" 
+        intervals [81]:
+            xmin = 828.7083205950705 
+            xmax = 829.1637071524276 
+            text = "ĩã44" 
+        intervals [82]:
+            xmin = 829.1637071524276 
+            xmax = 829.235 
+            text = "" 
+        intervals [83]:
+            xmin = 829.235 
+            xmax = 830.59 
+            text = "" 
+        intervals [84]:
+            xmin = 830.59 
+            xmax = 830.7480885125269 
+            text = "a" 
+        intervals [85]:
+            xmin = 830.7480885125269 
+            xmax = 830.9675247677071 
+            text = "s" 
+        intervals [86]:
+            xmin = 830.9675247677071 
+            xmax = 831.348505803711 
+            text = "ɔu" 
+        intervals [87]:
+            xmin = 831.348505803711 
+            xmax = 831.468 
+            text = "" 
+        intervals [88]:
+            xmin = 831.468 
+            xmax = 840.882 
+            text = "" 
+        intervals [89]:
+            xmin = 840.882 
+            xmax = 841.0263961578931 
+            text = "a" 
+        intervals [90]:
+            xmin = 841.0263961578931 
+            xmax = 841.1358875925421 
+            text = "x" 
+        intervals [91]:
+            xmin = 841.1358875925421 
+            xmax = 841.5546296441386 
+            text = "ĩã" 
+        intervals [92]:
+            xmin = 841.5546296441386 
+            xmax = 841.634 
+            text = "" 
+        intervals [93]:
+            xmin = 841.634 
+            xmax = 845.259 
+            text = "" 
+        intervals [94]:
+            xmin = 845.259 
+            xmax = 845.3155760846302 
+            text = "" 
+        intervals [95]:
+            xmin = 845.3155760846302 
+            xmax = 845.4119519825244 
+            text = "a" 
+        intervals [96]:
+            xmin = 845.4119519825244 
+            xmax = 845.5810228434019 
+            text = "x" 
+        intervals [97]:
+            xmin = 845.5810228434019 
+            xmax = 846.027656290215 
+            text = "ĩã" 
+        intervals [98]:
+            xmin = 846.027656290215 
+            xmax = 846.136 
+            text = "" 
+        intervals [99]:
+            xmin = 846.136 
+            xmax = 850.895 
+            text = "" 
+        intervals [100]:
+            xmin = 850.895 
+            xmax = 850.9527065981038 
+            text = "" 
+        intervals [101]:
+            xmin = 850.9527065981038 
+            xmax = 851.05164958947 
+            text = "a" 
+        intervals [102]:
+            xmin = 851.05164958947 
+            xmax = 851.287923290164 
+            text = "tʰ" 
+        intervals [103]:
+            xmin = 851.287923290164 
+            xmax = 851.5717761342473 
+            text = "ai" 
+        intervals [104]:
+            xmin = 851.5717761342473 
+            xmax = 851.756 
+            text = "" 
+        intervals [105]:
+            xmin = 851.756 
+            xmax = 913.84 
+            text = "" 
+    item [8]:
+        class = "IntervalTier" 
+        name = "notes" 
+        xmin = 0 
+        xmax = 913.84 
+        intervals: size = 59 
+        intervals [1]:
+            xmin = 0 
+            xmax = 66.792 
+            text = "" 
+        intervals [2]:
+            xmin = 66.792 
+            xmax = 67.778 
+            text = "Consultant says there is a nasal at the end. I don't hear it in other utterances" 
+        intervals [3]:
+            xmin = 67.778 
+            xmax = 96.904 
+            text = "" 
+        intervals [4]:
+            xmin = 96.904 
+            xmax = 97.613 
+            text = "21 or 22? Consultant says the syllable is prolonged" 
+        intervals [5]:
+            xmin = 97.613 
+            xmax = 157.117 
+            text = "" 
+        intervals [6]:
+            xmin = 157.117 
+            xmax = 158.466 
+            text = "tʰeo or tʰiu?" 
+        intervals [7]:
+            xmin = 158.466 
+            xmax = 203.318 
+            text = "" 
+        intervals [8]:
+            xmin = 203.318 
+            xmax = 203.919 
+            text = "hiu or iu" 
+        intervals [9]:
+            xmin = 203.919 
+            xmax = 214.902 
+            text = "" 
+        intervals [10]:
+            xmin = 214.902 
+            xmax = 218.846 
+            text = "Not sure of the tone, since in a continuous sentence" 
+        intervals [11]:
+            xmin = 218.846 
+            xmax = 222.981 
+            text = "" 
+        intervals [12]:
+            xmin = 222.981 
+            xmax = 223.759 
+            text = "Start with words for relatives" 
+        intervals [13]:
+            xmin = 223.759 
+            xmax = 399.552 
+            text = "" 
+        intervals [14]:
+            xmin = 399.552 
+            xmax = 400.438 
+            text = "44" 
+        intervals [15]:
+            xmin = 400.438 
+            xmax = 427.359 
+            text = "" 
+        intervals [16]:
+            xmin = 427.359 
+            xmax = 428.282 
+            text = "pa or ta? pa51 or pa31?" 
+        intervals [17]:
+            xmin = 428.282 
+            xmax = 447.378 
+            text = "" 
+        intervals [18]:
+            xmin = 447.378 
+            xmax = 448.772 
+            text = "See if the glide is noticeable" 
+        intervals [19]:
+            xmin = 448.772 
+            xmax = 449.134 
+            text = "" 
+        intervals [20]:
+            xmin = 449.134 
+            xmax = 449.776 
+            text = "the [j] glide is visible" 
+        intervals [21]:
+            xmin = 449.776 
+            xmax = 470.771 
+            text = "" 
+        intervals [22]:
+            xmin = 470.771 
+            xmax = 471.684 
+            text = "mɔ22 or mɔ42?" 
+        intervals [23]:
+            xmin = 471.684 
+            xmax = 474.886 
+            text = "" 
+        intervals [24]:
+            xmin = 474.886 
+            xmax = 475.329 
+            text = "creaky voice?" 
+        intervals [25]:
+            xmin = 475.329 
+            xmax = 510.1282851054509 
+            text = "" 
+        intervals [26]:
+            xmin = 510.1282851054509 
+            xmax = 518.6103258553062 
+            text = "why ku21 when isolation, but ku55 tɕʰiɔŋ21?" 
+        intervals [27]:
+            xmin = 518.6103258553062 
+            xmax = 567.291 
+            text = "" 
+        intervals [28]:
+            xmin = 567.291 
+            xmax = 568.36 
+            text = "i21 or i213?" 
+        intervals [29]:
+            xmin = 568.36 
+            xmax = 579.555 
+            text = "" 
+        intervals [30]:
+            xmin = 579.555 
+            xmax = 580.011 
+            text = "consultant not sure this word exists" 
+        intervals [31]:
+            xmin = 580.011 
+            xmax = 608.819 
+            text = "" 
+        intervals [32]:
+            xmin = 608.819 
+            xmax = 609.566 
+            text = "51 or 31?" 
+        intervals [33]:
+            xmin = 609.566 
+            xmax = 611.713 
+            text = "" 
+        intervals [34]:
+            xmin = 611.713 
+            xmax = 612.796 
+            text = "koŋ55 or kuŋ55?" 
+        intervals [35]:
+            xmin = 612.796 
+            xmax = 623.357 
+            text = "" 
+        intervals [36]:
+            xmin = 623.357 
+            xmax = 624.462 
+            text = "the vowel?" 
+        intervals [37]:
+            xmin = 624.462 
+            xmax = 633.626 
+            text = "" 
+        intervals [38]:
+            xmin = 633.626 
+            xmax = 634.419 
+            text = "tone?" 
+        intervals [39]:
+            xmin = 634.419 
+            xmax = 680.828 
+            text = "" 
+        intervals [40]:
+            xmin = 680.828 
+            xmax = 681.473 
+            text = "tone sandhi?" 
+        intervals [41]:
+            xmin = 681.473 
+            xmax = 713.182 
+            text = "" 
+        intervals [42]:
+            xmin = 713.182 
+            xmax = 714.458 
+            text = "Not sure the tone of ia" 
+        intervals [43]:
+            xmin = 714.458 
+            xmax = 809.531 
+            text = "" 
+        intervals [44]:
+            xmin = 809.531 
+            xmax = 810.404 
+            text = "kuŋ33 or kuŋ55?" 
+        intervals [45]:
+            xmin = 810.404 
+            xmax = 810.935 
+            text = "" 
+        intervals [46]:
+            xmin = 810.935 
+            xmax = 811.66 
+            text = "not sure about the vowel and tone" 
+        intervals [47]:
+            xmin = 811.66 
+            xmax = 820.016 
+            text = "" 
+        intervals [48]:
+            xmin = 820.016 
+            xmax = 820.892 
+            text = "nasalized, borrowed from Southern Min" 
+        intervals [49]:
+            xmin = 820.892 
+            xmax = 822.383 
+            text = "" 
+        intervals [50]:
+            xmin = 822.383 
+            xmax = 823.18 
+            text = "borrowed from Southern Min" 
+        intervals [51]:
+            xmin = 823.18 
+            xmax = 825.631 
+            text = "" 
+        intervals [52]:
+            xmin = 825.631 
+            xmax = 826.067 
+            text = "consultant said monosyllable xĩã44 is hard to utter" 
+        intervals [53]:
+            xmin = 826.067 
+            xmax = 840.424 
+            text = "" 
+        intervals [54]:
+            xmin = 840.424 
+            xmax = 841.755 
+            text = "borrowed from Southern Min" 
+        intervals [55]:
+            xmin = 841.755 
+            xmax = 845.259 
+            text = "" 
+        intervals [56]:
+            xmin = 845.259 
+            xmax = 846.136 
+            text = "Confirmed: there is nasal" 
+        intervals [57]:
+            xmin = 846.136 
+            xmax = 902.214 
+            text = "" 
+        intervals [58]:
+            xmin = 902.214 
+            xmax = 902.872 
+            text = "someone else called for the consultant" 
+        intervals [59]:
+            xmin = 902.872 
+            xmax = 913.84 
+            text = "" 

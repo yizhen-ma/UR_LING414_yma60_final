@@ -1,0 +1,66 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1202.56 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "TextTier" 
+        name = "rhyme-B" 
+        xmin = 0 
+        xmax = 1202.56 
+        points: size = 6 
+        points [1]:
+            number = 1065.6552884586235 
+            mark = "s" 
+        points [2]:
+            number = 1065.8895118852638 
+            mark = "e" 
+        points [3]:
+            number = 1072.4667776825675 
+            mark = "s" 
+        points [4]:
+            number = 1072.6642243230685 
+            mark = "e" 
+        points [5]:
+            number = 1100.8495445041478 
+            mark = "s" 
+        points [6]:
+            number = 1101.1543244997758 
+            mark = "e" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "def-syl-B" 
+        xmin = 0 
+        xmax = 1202.56 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0 
+            xmax = 1065.5020857141546 
+            text = "" 
+        intervals [2]:
+            xmin = 1065.5020857141546 
+            xmax = 1065.8895118852638 
+            text = "z0097" 
+        intervals [3]:
+            xmin = 1065.8895118852638 
+            xmax = 1072.335925471111 
+            text = "" 
+        intervals [4]:
+            xmin = 1072.335925471111 
+            xmax = 1072.6642243230685 
+            text = "z0097" 
+        intervals [5]:
+            xmin = 1072.6642243230685 
+            xmax = 1100.781273785127 
+            text = "" 
+        intervals [6]:
+            xmin = 1100.781273785127 
+            xmax = 1101.1543244997758 
+            text = "z0098" 
+        intervals [7]:
+            xmin = 1101.1543244997758 
+            xmax = 1202.56 
+            text = "" 

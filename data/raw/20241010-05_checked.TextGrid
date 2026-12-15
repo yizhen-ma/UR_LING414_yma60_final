@@ -8,7 +8,7 @@ size = 2
 item []: 
     item [1]:
         class = "TextTier" 
-        name = "rhyme-LQF" 
+        name = "rhyme-B" 
         xmin = 0 
         xmax = 1041.54 
         points: size = 26 
@@ -92,7 +92,7 @@ item []:
             mark = "e" 
     item [2]:
         class = "IntervalTier" 
-        name = "def-syl-LQF" 
+        name = "def-syl-B" 
         xmin = 0 
         xmax = 1041.54 
         intervals: size = 27 

@@ -1,0 +1,306 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 929.8 
+tiers? <exists> 
+size = 8 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "consultant-A" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 929.8 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "word-She-A" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0 
+            xmax = 18.385504093355472 
+            text = "" 
+        intervals [2]:
+            xmin = 18.385504093355472 
+            xmax = 50.06954800404147 
+            text = "" 
+        intervals [3]:
+            xmin = 50.06954800404147 
+            xmax = 52.53710975879291 
+            text = "" 
+        intervals [4]:
+            xmin = 52.53710975879291 
+            xmax = 52.56717114385981 
+            text = "" 
+        intervals [5]:
+            xmin = 52.56717114385981 
+            xmax = 55.57379823613849 
+            text = "" 
+        intervals [6]:
+            xmin = 55.57379823613849 
+            xmax = 55.60678094702694 
+            text = "" 
+        intervals [7]:
+            xmin = 55.60678094702694 
+            xmax = 929.8 
+            text = "" 
+    item [3]:
+        class = "TextTier" 
+        name = "rhyme-A" 
+        xmin = 0 
+        xmax = 929.8 
+        points: size = 30 
+        points [1]:
+            number = 18.461220925308087 
+            mark = "s" 
+        points [2]:
+            number = 18.68837142116593 
+            mark = "e" 
+        points [3]:
+            number = 20.886705060313773 
+            mark = "s" 
+        points [4]:
+            number = 21.15245147375785 
+            mark = "e" 
+        points [5]:
+            number = 23.986930636338393 
+            mark = "s" 
+        points [6]:
+            number = 24.351993933252785 
+            mark = "e" 
+        points [7]:
+            number = 50.10488662285052 
+            mark = "s" 
+        points [8]:
+            number = 50.50209269826428 
+            mark = "e" 
+        points [9]:
+            number = 52.56717114385981 
+            mark = "s" 
+        points [10]:
+            number = 52.968900562481124 
+            mark = "e" 
+        points [11]:
+            number = 55.60678094702694 
+            mark = "s" 
+        points [12]:
+            number = 56.03060878194351 
+            mark = "e" 
+        points [13]:
+            number = 493.80288282088384 
+            mark = "s" 
+        points [14]:
+            number = 494.2434376020367 
+            mark = "e" 
+        points [15]:
+            number = 494.3460621476219 
+            mark = "s" 
+        points [16]:
+            number = 494.6068427168925 
+            mark = "e" 
+        points [17]:
+            number = 496.45590612887634 
+            mark = "s" 
+        points [18]:
+            number = 496.75576199177954 
+            mark = "e" 
+        points [19]:
+            number = 496.8565232691999 
+            mark = "s" 
+        points [20]:
+            number = 497.1217616259794 
+            mark = "e" 
+        points [21]:
+            number = 500.2068997357501 
+            mark = "s" 
+        points [22]:
+            number = 500.77579004010835 
+            mark = "e" 
+        points [23]:
+            number = 501.00564470853595 
+            mark = "s" 
+        points [24]:
+            number = 501.42512947841624 
+            mark = "e" 
+        points [25]:
+            number = 815.6759972738769 
+            mark = "s" 
+        points [26]:
+            number = 816.1550783196863 
+            mark = "e" 
+        points [27]:
+            number = 818.8635191523059 
+            mark = "s" 
+        points [28]:
+            number = 819.1861761066494 
+            mark = "e" 
+        points [29]:
+            number = 823.9212907144636 
+            mark = "s" 
+        points [30]:
+            number = 824.3554210371477 
+            mark = "e" 
+    item [4]:
+        class = "IntervalTier" 
+        name = "def-syl-A" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 28 
+        intervals [1]:
+            xmin = 0 
+            xmax = 18.385504093355472 
+            text = "" 
+        intervals [2]:
+            xmin = 18.385504093355472 
+            xmax = 18.68837142116593 
+            text = "s0070" 
+        intervals [3]:
+            xmin = 18.68837142116593 
+            xmax = 20.813528511684243 
+            text = "" 
+        intervals [4]:
+            xmin = 20.813528511684243 
+            xmax = 21.15245147375785 
+            text = "s0070" 
+        intervals [5]:
+            xmin = 21.15245147375785 
+            xmax = 23.899045027821966 
+            text = "" 
+        intervals [6]:
+            xmin = 23.899045027821966 
+            xmax = 24.351993933252785 
+            text = "s0070" 
+        intervals [7]:
+            xmin = 24.351993933252785 
+            xmax = 50.06954800404147 
+            text = "" 
+        intervals [8]:
+            xmin = 50.06954800404147 
+            xmax = 50.50209269826428 
+            text = "s0029" 
+        intervals [9]:
+            xmin = 50.50209269826428 
+            xmax = 52.53710975879291 
+            text = "" 
+        intervals [10]:
+            xmin = 52.53710975879291 
+            xmax = 52.968900562481124 
+            text = "s0029" 
+        intervals [11]:
+            xmin = 52.968900562481124 
+            xmax = 55.57379823613849 
+            text = "" 
+        intervals [12]:
+            xmin = 55.57379823613849 
+            xmax = 56.03060878194351 
+            text = "s0029" 
+        intervals [13]:
+            xmin = 56.03060878194351 
+            xmax = 493.6822091199594 
+            text = "" 
+        intervals [14]:
+            xmin = 493.6822091199594 
+            xmax = 494.32098709288437 
+            text = "s0072" 
+        intervals [15]:
+            xmin = 494.32098709288437 
+            xmax = 494.6068427168925 
+            text = "s0071" 
+        intervals [16]:
+            xmin = 494.6068427168925 
+            xmax = 496.35571038932085 
+            text = "" 
+        intervals [17]:
+            xmin = 496.35571038932085 
+            xmax = 496.8103433767249 
+            text = "s0072" 
+        intervals [18]:
+            xmin = 496.8103433767249 
+            xmax = 497.1217616259794 
+            text = "s0071" 
+        intervals [19]:
+            xmin = 497.1217616259794 
+            xmax = 500.10154967938746 
+            text = "" 
+        intervals [20]:
+            xmin = 500.10154967938746 
+            xmax = 500.9405192191481 
+            text = "s0072" 
+        intervals [21]:
+            xmin = 500.9405192191481 
+            xmax = 501.52856407920865 
+            text = "s0071" 
+        intervals [22]:
+            xmin = 501.52856407920865 
+            xmax = 815.4836568540077 
+            text = "" 
+        intervals [23]:
+            xmin = 815.4836568540077 
+            xmax = 816.1704183531727 
+            text = "z0012" 
+        intervals [24]:
+            xmin = 816.1704183531727 
+            xmax = 818.5421528257798 
+            text = "" 
+        intervals [25]:
+            xmin = 818.5421528257798 
+            xmax = 819.1861761066494 
+            text = "z0012" 
+        intervals [26]:
+            xmin = 819.1861761066494 
+            xmax = 823.7379662517757 
+            text = "" 
+        intervals [27]:
+            xmin = 823.7379662517757 
+            xmax = 824.3554210371477 
+            text = "z0012" 
+        intervals [28]:
+            xmin = 824.3554210371477 
+            xmax = 929.8 
+            text = "" 
+    item [5]:
+        class = "IntervalTier" 
+        name = "word-She-MYZ" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 929.8 
+            text = "" 
+    item [6]:
+        class = "IntervalTier" 
+        name = "character-She-A" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 929.8 
+            text = "" 
+    item [7]:
+        class = "IntervalTier" 
+        name = "def-character-A" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 929.8 
+            text = "" 
+    item [8]:
+        class = "IntervalTier" 
+        name = "notes" 
+        xmin = 0 
+        xmax = 929.8 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 929.8 
+            text = "" 
