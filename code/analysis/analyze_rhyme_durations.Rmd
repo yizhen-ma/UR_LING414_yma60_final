@@ -23,7 +23,7 @@ mean_and_count <- function(durations) {
 }
 
 syllable_means <- aggregate(
-  duration ~ speaker + syllable.id + checkedness + coda,
+  duration ~ speaker + syllable.id + checkedness + tone + coda,
   data = rhyme,
   FUN = mean_and_count
 )
@@ -141,20 +141,20 @@ knitr::kable(equivalence_results)
 
 ## Linear mixed-effects model of rhyme duration
 
-The model uses individual rhyme durations in seconds. Speaker, tone, and coda enter as categorical fixed effects. Random intercepts account for repeated tokens of the same syllable ID and for tokens from the same recording file. The reference levels are LXG, H tone, and `t` coda.
+The models use one mean rhyme duration in seconds per speaker and syllable ID, averaging that speaker's tokens across recording files. Each speaker–syllable mean receives equal weight. Speaker, tone, and coda enter as categorical fixed effects. A syllable ID random intercept accounts for the same syllable appearing across speakers. The reference levels are LXG, H tone, and `t` coda.
 
 In this dataset, H and L occur with a separate set of codas from the numbered tones. This overlap pattern prevents the model from estimating all tone and coda contrasts independently. The fixed-effect table shows any dropped coefficients as `NA`.
 
 ```{r rhyme-duration-mixed-model}
 model_data <- transform(
-  rhyme,
+  syllable_means,
   speaker = relevel(factor(speaker), ref = "LXG"),
   tone = relevel(factor(tone), ref = "H"),
   coda = relevel(factor(coda), ref = "t")
 )
 
 rhyme_model <- lme4::lmer(
-  duration ~ speaker + tone + coda + (1 | syllable.id) + (1 | filename),
+  mean_duration ~ speaker + tone + coda + (1 | syllable.id),
   data = model_data
 )
 
@@ -201,8 +201,7 @@ knitr::kable(
 
 ```{r}
 ru_model <- lme4::lmer(
-  duration ~ speaker * coda + speaker * tone +
-    (1 | syllable.id) + (1 | filename),
+  mean_duration ~ speaker * coda + speaker * tone + (1 | syllable.id),
   data = subset(model_data, checkedness == 1)
 )
 

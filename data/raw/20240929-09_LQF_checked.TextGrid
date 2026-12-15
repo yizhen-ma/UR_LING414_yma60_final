@@ -1,0 +1,508 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1308.58 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "TextTier" 
+        name = "rhyme-LQF" 
+        xmin = 0 
+        xmax = 1308.58 
+        points: size = 72 
+        points [1]:
+            number = 21.96245202316538 
+            mark = "s" 
+        points [2]:
+            number = 22.19854311438958 
+            mark = "e" 
+        points [3]:
+            number = 22.2320425259822 
+            mark = "s" 
+        points [4]:
+            number = 22.664344456534618 
+            mark = "e" 
+        points [5]:
+            number = 34.26934698454147 
+            mark = "s" 
+        points [6]:
+            number = 34.68707572526348 
+            mark = "e" 
+        points [7]:
+            number = 35.643641582604936 
+            mark = "s" 
+        points [8]:
+            number = 36.02908909422848 
+            mark = "e" 
+        points [9]:
+            number = 41.83527570058722 
+            mark = "s" 
+        points [10]:
+            number = 42.00539116187465 
+            mark = "e" 
+        points [11]:
+            number = 54.821351090462784 
+            mark = "s" 
+        points [12]:
+            number = 54.96605451045146 
+            mark = "e" 
+        points [13]:
+            number = 101.48606843211438 
+            mark = "s" 
+        points [14]:
+            number = 101.65229267150204 
+            mark = "e" 
+        points [15]:
+            number = 279.62124997920967 
+            mark = "s" 
+        points [16]:
+            number = 279.9421350326363 
+            mark = "e" 
+        points [17]:
+            number = 281.01257107912414 
+            mark = "s" 
+        points [18]:
+            number = 281.0913736815005 
+            mark = "e" 
+        points [19]:
+            number = 281.4408460920392 
+            mark = "s" 
+        points [20]:
+            number = 281.7577696015963 
+            mark = "e" 
+        points [21]:
+            number = 289.0813617286804 
+            mark = "s" 
+        points [22]:
+            number = 289.1423909180208 
+            mark = "e" 
+        points [23]:
+            number = 289.5146689729972 
+            mark = "s" 
+        points [24]:
+            number = 289.83608937018994 
+            mark = "e" 
+        points [25]:
+            number = 326.68474946616 
+            mark = "s" 
+        points [26]:
+            number = 326.906917547234 
+            mark = "e" 
+        points [27]:
+            number = 326.93589599259144 
+            mark = "s" 
+        points [28]:
+            number = 327.3754024138466 
+            mark = "e" 
+        points [29]:
+            number = 327.74017242732714 
+            mark = "s" 
+        points [30]:
+            number = 328.0144945014761 
+            mark = "e" 
+        points [31]:
+            number = 328.0361922926517 
+            mark = "s" 
+        points [32]:
+            number = 328.46394874725695 
+            mark = "e" 
+        points [33]:
+            number = 329.9620722149025 
+            mark = "s" 
+        points [34]:
+            number = 330.3878823560135 
+            mark = "e" 
+        points [35]:
+            number = 330.45885071286534 
+            mark = "s" 
+        points [36]:
+            number = 330.8588541787575 
+            mark = "e" 
+        points [37]:
+            number = 336.31006815970784 
+            mark = "s" 
+        points [38]:
+            number = 336.8265981353522 
+            mark = "e" 
+        points [39]:
+            number = 338.39768149290467 
+            mark = "s" 
+        points [40]:
+            number = 338.76877859912435 
+            mark = "e" 
+        points [41]:
+            number = 367.3218232495194 
+            mark = "s" 
+        points [42]:
+            number = 367.704598236704 
+            mark = "e" 
+        points [43]:
+            number = 389.89175072714886 
+            mark = "s" 
+        points [44]:
+            number = 390.33453704707 
+            mark = "e" 
+        points [45]:
+            number = 391.31543221820215 
+            mark = "s" 
+        points [46]:
+            number = 391.6984234624417 
+            mark = "e" 
+        points [47]:
+            number = 392.3902298363117 
+            mark = "s" 
+        points [48]:
+            number = 392.7836014191867 
+            mark = "e" 
+        points [49]:
+            number = 625.3962385013916 
+            mark = "s" 
+        points [50]:
+            number = 625.8231299277772 
+            mark = "e" 
+        points [51]:
+            number = 627.3116824790741 
+            mark = "s" 
+        points [52]:
+            number = 627.7148577151049 
+            mark = "e" 
+        points [53]:
+            number = 628.6761251654656 
+            mark = "s" 
+        points [54]:
+            number = 629.0379953040092 
+            mark = "e" 
+        points [55]:
+            number = 633.9711229736703 
+            mark = "s" 
+        points [56]:
+            number = 634.2116008187263 
+            mark = "e" 
+        points [57]:
+            number = 655.0150714407584 
+            mark = "s" 
+        points [58]:
+            number = 655.1058994038192 
+            mark = "e" 
+        points [59]:
+            number = 657.7492729303202 
+            mark = "s" 
+        points [60]:
+            number = 657.8409659216005 
+            mark = "e" 
+        points [61]:
+            number = 658.931021369562 
+            mark = "s" 
+        points [62]:
+            number = 659.0919887040974 
+            mark = "e" 
+        points [63]:
+            number = 659.5554115394037 
+            mark = "s" 
+        points [64]:
+            number = 659.6450140458201 
+            mark = "e" 
+        points [65]:
+            number = 761.4654982260743 
+            mark = "s" 
+        points [66]:
+            number = 761.6401978835962 
+            mark = "e" 
+        points [67]:
+            number = 761.7335488456309 
+            mark = "s" 
+        points [68]:
+            number = 761.8922454810898 
+            mark = "e" 
+        points [69]:
+            number = 985.8972232621198 
+            mark = "s" 
+        points [70]:
+            number = 986.0258962097892 
+            mark = "e" 
+        points [71]:
+            number = 993.070058826794 
+            mark = "" 
+        points [72]:
+            number = 993.2207899940638 
+            mark = "e" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "def-syl-LQF" 
+        xmin = 0 
+        xmax = 1308.58 
+        intervals: size = 68 
+        intervals [1]:
+            xmin = 0 
+            xmax = 21.898643620131814 
+            text = "" 
+        intervals [2]:
+            xmin = 21.898643620131814 
+            xmax = 22.216090425223808 
+            text = "z0001" 
+        intervals [3]:
+            xmin = 22.216090425223808 
+            xmax = 22.67710613714133 
+            text = "s0024" 
+        intervals [4]:
+            xmin = 22.67710613714133 
+            xmax = 34.250556418349824 
+            text = "" 
+        intervals [5]:
+            xmin = 34.250556418349824 
+            xmax = 34.68707572526348 
+            text = "s0024" 
+        intervals [6]:
+            xmin = 34.68707572526348 
+            xmax = 35.599475721898074 
+            text = "" 
+        intervals [7]:
+            xmin = 35.599475721898074 
+            xmax = 36.02908909422848 
+            text = "s0024" 
+        intervals [8]:
+            xmin = 36.02908909422848 
+            xmax = 41.81266740606288 
+            text = "" 
+        intervals [9]:
+            xmin = 41.81266740606288 
+            xmax = 42.00539116187465 
+            text = "z0002" 
+        intervals [10]:
+            xmin = 42.00539116187465 
+            xmax = 54.74763425386478 
+            text = "" 
+        intervals [11]:
+            xmin = 54.74763425386478 
+            xmax = 54.96605451045146 
+            text = "z0002" 
+        intervals [12]:
+            xmin = 54.96605451045146 
+            xmax = 101.45571444057403 
+            text = "" 
+        intervals [13]:
+            xmin = 101.45571444057403 
+            xmax = 101.65229267150204 
+            text = "z0002" 
+        intervals [14]:
+            xmin = 101.65229267150204 
+            xmax = 279.5836688468264 
+            text = "" 
+        intervals [15]:
+            xmin = 279.5836688468264 
+            xmax = 279.9421350326363 
+            text = "s0049" 
+        intervals [16]:
+            xmin = 279.9421350326363 
+            xmax = 280.9269160765411 
+            text = "" 
+        intervals [17]:
+            xmin = 280.9269160765411 
+            xmax = 281.0913736815005 
+            text = "z0047" 
+        intervals [18]:
+            xmin = 281.0913736815005 
+            xmax = 281.42028889141926 
+            text = "" 
+        intervals [19]:
+            xmin = 281.42028889141926 
+            xmax = 281.7577696015963 
+            text = "s0049" 
+        intervals [20]:
+            xmin = 281.7577696015963 
+            xmax = 288.9979551699152 
+            text = "" 
+        intervals [21]:
+            xmin = 288.9979551699152 
+            xmax = 289.1423909180208 
+            text = "z0047" 
+        intervals [22]:
+            xmin = 289.1423909180208 
+            xmax = 289.478051459393 
+            text = "" 
+        intervals [23]:
+            xmin = 289.478051459393 
+            xmax = 289.83608937018994 
+            text = "s0049" 
+        intervals [24]:
+            xmin = 289.83608937018994 
+            xmax = 326.5386498041494 
+            text = "" 
+        intervals [25]:
+            xmin = 326.5386498041494 
+            xmax = 326.906917547234 
+            text = "s0050" 
+        intervals [26]:
+            xmin = 326.906917547234 
+            xmax = 327.3754024138466 
+            text = "s0051" 
+        intervals [27]:
+            xmin = 327.3754024138466 
+            xmax = 327.52939388447817 
+            text = "" 
+        intervals [28]:
+            xmin = 327.52939388447817 
+            xmax = 328.0144945014761 
+            text = "s0050" 
+        intervals [29]:
+            xmin = 328.0144945014761 
+            xmax = 328.46394874725695 
+            text = "s0051" 
+        intervals [30]:
+            xmin = 328.46394874725695 
+            xmax = 329.89110385805066 
+            text = "" 
+        intervals [31]:
+            xmin = 329.89110385805066 
+            xmax = 330.3878823560135 
+            text = "s0050" 
+        intervals [32]:
+            xmin = 330.3878823560135 
+            xmax = 330.8588541787575 
+            text = "s0051" 
+        intervals [33]:
+            xmin = 330.8588541787575 
+            xmax = 336.1409551427709 
+            text = "" 
+        intervals [34]:
+            xmin = 336.1409551427709 
+            xmax = 336.8265981353522 
+            text = "s0052" 
+        intervals [35]:
+            xmin = 336.8265981353522 
+            xmax = 338.2374350152189 
+            text = "" 
+        intervals [36]:
+            xmin = 338.2374350152189 
+            xmax = 338.76877859912435 
+            text = "s0052" 
+        intervals [37]:
+            xmin = 338.76877859912435 
+            xmax = 367.1752009662927 
+            text = "" 
+        intervals [38]:
+            xmin = 367.1752009662927 
+            xmax = 367.704598236704 
+            text = "s0052" 
+        intervals [39]:
+            xmin = 367.704598236704 
+            xmax = 389.8805053602937 
+            text = "" 
+        intervals [40]:
+            xmin = 389.8805053602937 
+            xmax = 390.33453704707 
+            text = "s0053" 
+        intervals [41]:
+            xmin = 390.33453704707 
+            xmax = 391.30234866638034 
+            text = "" 
+        intervals [42]:
+            xmin = 391.30234866638034 
+            xmax = 391.6984234624417 
+            text = "s0053" 
+        intervals [43]:
+            xmin = 391.6984234624417 
+            xmax = 392.3681716167112 
+            text = "" 
+        intervals [44]:
+            xmin = 392.3681716167112 
+            xmax = 392.7836014191867 
+            text = "s0053" 
+        intervals [45]:
+            xmin = 392.7836014191867 
+            xmax = 625.2729719800949 
+            text = "" 
+        intervals [46]:
+            xmin = 625.2729719800949 
+            xmax = 625.8231299277772 
+            text = "s0054" 
+        intervals [47]:
+            xmin = 625.8231299277772 
+            xmax = 627.1846314593165 
+            text = "" 
+        intervals [48]:
+            xmin = 627.1846314593165 
+            xmax = 627.7148577151049 
+            text = "s0054" 
+        intervals [49]:
+            xmin = 627.7148577151049 
+            xmax = 628.5867389161042 
+            text = "" 
+        intervals [50]:
+            xmin = 628.5867389161042 
+            xmax = 629.0379953040092 
+            text = "s0054" 
+        intervals [51]:
+            xmin = 629.0379953040092 
+            xmax = 633.8880802645862 
+            text = "" 
+        intervals [52]:
+            xmin = 633.8880802645862 
+            xmax = 634.2116008187263 
+            text = "s0054" 
+        intervals [53]:
+            xmin = 634.2116008187263 
+            xmax = 654.979028598274 
+            text = "" 
+        intervals [54]:
+            xmin = 654.979028598274 
+            xmax = 655.1058994038192 
+            text = "z0102" 
+        intervals [55]:
+            xmin = 655.1058994038192 
+            xmax = 657.7302423094884 
+            text = "" 
+        intervals [56]:
+            xmin = 657.7302423094884 
+            xmax = 657.8409659216005 
+            text = "z0102" 
+        intervals [57]:
+            xmin = 657.8409659216005 
+            xmax = 658.9069807936248 
+            text = "" 
+        intervals [58]:
+            xmin = 658.9069807936248 
+            xmax = 659.0919887040974 
+            text = "z0102" 
+        intervals [59]:
+            xmin = 659.0919887040974 
+            xmax = 659.506249102255 
+            text = "" 
+        intervals [60]:
+            xmin = 659.506249102255 
+            xmax = 659.6450140458201 
+            text = "z0102" 
+        intervals [61]:
+            xmin = 659.6450140458201 
+            xmax = 761.3894838712746 
+            text = "" 
+        intervals [62]:
+            xmin = 761.3894838712746 
+            xmax = 761.6401978835962 
+            text = "z0006" 
+        intervals [63]:
+            xmin = 761.6401978835962 
+            xmax = 761.8975798217775 
+            text = "z0004" 
+        intervals [64]:
+            xmin = 761.8975798217775 
+            xmax = 985.8604595627856 
+            text = "" 
+        intervals [65]:
+            xmin = 985.8604595627856 
+            xmax = 986.0258962097892 
+            text = "z0007" 
+        intervals [66]:
+            xmin = 986.0258962097892 
+            xmax = 993.0406478673267 
+            text = "" 
+        intervals [67]:
+            xmin = 993.0406478673267 
+            xmax = 993.2207899940638 
+            text = "z0007" 
+        intervals [68]:
+            xmin = 993.2207899940638 
+            xmax = 1308.58 
+            text = "" 
