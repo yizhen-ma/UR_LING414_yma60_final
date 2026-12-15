@@ -32,7 +32,7 @@ item []:
             mark = "e" 
     item [2]:
         class = "IntervalTier" 
-        name = "def-syl_LQF" 
+        name = "def-syl-LQF" 
         xmin = 0 
         xmax = 1202.56 
         intervals: size = 7 

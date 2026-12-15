@@ -80,7 +80,7 @@ item []:
             mark = "e" 
     item [2]:
         class = "IntervalTier" 
-        name = "def-syl_LXG" 
+        name = "def-syl-LXG" 
         xmin = 0 
         xmax = 675.26 
         intervals: size = 23 
