@@ -4,6 +4,16 @@ output:
   html_document: default
   pdf_document: default
 ---
+```{r packages}
+library(dplyr)
+library(ggplot2)
+library(lmerTest)
+library(broom.mixed)
+library(knitr)
+library(emmeans)
+library(kableExtra)
+library(performance)
+```
 
 ```{r load-data}
 rhyme <- read.csv(
@@ -214,11 +224,133 @@ knitr::kable(
 
 ```{r}
 ru_model <- lme4::lmer(
-  mean_duration ~ speaker * coda + speaker * tone + (1 | syllable.id),
+  mean_duration ~ speaker * coda + speaker * tone + tone:coda + (1 | syllable.id),
   data = subset(model_data, checkedness == 1)
 )
 
 ru_model <- lmerTest::as_lmerModLmerTest(ru_model)
 
 summary(ru_model)
+```
+
+```{r model-diagnositcs}
+
+```
+
+
+```{r coefficient-table}
+coef_table <- tidy(
+  ru_model,
+  effects = "fixed",
+  conf.int = TRUE,
+  conf.level = 0.95
+) |>
+  mutate(
+    # Convert seconds to milliseconds
+    estimate = estimate * 1000,
+    std.error = std.error * 1000,
+    conf.low = conf.low * 1000,
+    conf.high = conf.high * 1000,
+
+    # Format confidence intervals
+    CI = sprintf("[%.2f, %.2f]", conf.low, conf.high),
+
+    # Significance markers
+    Significance = case_when(
+      p.value < 0.001 ~ "***",
+      p.value < 0.01  ~ "**",
+      p.value < 0.05  ~ "*",
+      TRUE ~ ""
+    ),
+
+    # Format p-values
+    p.value = format.pval(
+      p.value, digits = 3, eps = 0.001
+    )
+  ) |>
+  select(
+    Predictor = term,
+    Estimate = estimate,
+    SE = std.error,
+    CI,
+    df,
+    t = statistic,
+    p = p.value,
+    Significance
+  )
+
+knitr::kable(
+  coef_table,
+  digits = 2,
+  caption = "Fixed-effect coefficient estimates of the linear mixed-effects model."
+)
+```
+
+```{r pairwise-comparison}
+coda_emm <- emmeans(
+  ru_model,
+  ~ coda,
+  lmer.df = "satterthwaite"
+)
+
+coda_pairs <- pairs(
+  coda_emm,
+  adjust = "tukey"
+)
+
+summary(coda_pairs, infer = c(TRUE, TRUE))
+
+coda_emm_tone <- emmeans(
+  ru_model,
+  ~ coda | tone,
+  lmer.df = "satterthwaite"
+)
+
+coda_pairs_tone <- pairs(
+  coda_emm_tone,
+  adjust = "tukey"
+)
+
+summary(coda_pairs_tone, infer = c(TRUE, TRUE))
+
+```
+
+```{r tone-by-coda}
+tone_emm_coda <- emmeans(
+  ru_model,
+  ~ tone | coda,
+  lmer.df = "satterthwaite"
+)
+
+tone_pairs_coda <- pairs(
+  tone_emm_coda,
+  reverse = TRUE
+)
+
+summary(
+  tone_pairs_coda,
+  infer = c(TRUE, TRUE),
+  by = NULL,
+  adjust = "holm"
+)
+```
+```{r}
+coda_emm_speaker <- emmeans(
+  ru_model,
+  ~ coda | speaker,
+  lmer.df = "satterthwaite"
+)
+
+coda_pairs_speaker <- pairs(
+  coda_emm_speaker,
+  adjust = "tukey"
+)
+
+summary(
+  coda_pairs_speaker,
+  infer = c(TRUE, TRUE)
+)
+```
+
+```{r}
 ```

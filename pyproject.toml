@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ling414-rhyme-duration"
+version = "0.1.0"
+description = "Extract syllable rhyme durations from Praat TextGrid annotations for LING 414."
+readme = "README.md"
+dependencies = [
+    "praat-parselmouth",
+    "tgt",
+]
+
+# Run the preprocessing script from the repository checkout.
+[tool.setuptools]
+packages = []
