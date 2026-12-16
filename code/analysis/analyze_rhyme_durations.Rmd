@@ -234,7 +234,15 @@ summary(ru_model)
 ```
 
 ```{r model-diagnositcs}
+VarCorr(ru_model)
 
+nobs(ru_model)
+
+lme4::ngrps(ru_model)
+
+r2_nakagawa(ru_model)
+
+icc(ru_model)
 ```
 
 
